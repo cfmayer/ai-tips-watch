@@ -5,8 +5,66 @@
   <link rel="self" type="application/atom+xml" href="https://cfmayer.github.io/ai-tips-watch/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/"/>
   <id>https://cfmayer.github.io/ai-tips-watch/</id>
-  <updated>2026-11-27T05:02:02-07:00</updated>
+  <updated>2026-11-28T05:02:21-07:00</updated>
   <author><name>Grok Bot Tips Watch</name></author>
+  <entry>
+    <title>Testing &amp; verification › Code review agents: Keep human approval on core packages with agentic codeowners</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2126387506036040180"/>
+    <link rel="related" href="https://x.com/poteto/status/2126387506036040180"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2126387506036040180</id>
+    <published>2026-11-27T18:47:42.000Z</published>
+    <updated>2026-11-28T05:02:21-07:00</updated>
+    <author><name>@poteto</name></author>
+    <category term="edition-2026-11-28"/>
+    <summary>• Keep human approval on core packages with agentic codeowners: When most agent PRs merge without human review, set agentic codeowners on core packages and infra so changes there still require human approval before merging. (Source: https://x.com/poteto/status/2126387506036040180)</summary>
+  </entry>
+  <entry>
+    <title>Agent skills &amp; setup › Skill packs &amp; updates: Let agents edit skills, but eval anything beyond a stale fix</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2126374995098288438"/>
+    <link rel="related" href="https://x.com/poteto/status/2126374995098288438"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2126374995098288438</id>
+    <published>2026-11-27T17:57:59.000Z</published>
+    <updated>2026-11-28T05:02:21-07:00</updated>
+    <author><name>@poteto</name></author>
+    <category term="edition-2026-11-28"/>
+    <summary>• Let agents edit skills, but eval anything beyond a stale fix: Letting an agent modify a skill is fine when it&#x27;s just updating something that has gone stale; for any other change, make it run an eval first. (Source: https://x.com/poteto/status/2126374995098288438)</summary>
+  </entry>
+  <entry>
+    <title>Software factories › Security &amp; identity: Proactive Defense: How our Software Factory Secures Itself</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2126369126629433769"/>
+    <link rel="related" href="https://x.com/0xblacklight/status/2126369126629433769"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2126369126629433769</id>
+    <published>2026-11-27T17:34:40.000Z</published>
+    <updated>2026-11-28T05:02:21-07:00</updated>
+    <author><name>@EnoReyes</name></author>
+    <category term="edition-2026-11-28"/>
+    <summary>Article by @0xblacklight, shared by Eno Reyes: how Factory uses Droids and a webhook automation to monitor third-party scripts for supply-chain compromises, triage changes, escalate to humans, and learn from past alarms.
+• Watch third-party scripts with a cheap deterministic diff job: Third-party &lt;script&gt; tags (tag managers, HubSpot, Salesforce) can change upstream at any time and often can&#x27;t be pinned with Subresource Integrity checksums, so monitor them instead. Rather than running an agent constantly, use a scheduled GitHub Actions job (about every ten minutes) that curls each script with a browser-like user-agent, stores checksums and previous versions, and diffs against the last known-safe baseline.
+• Send only the diff to a cloud agent for triage: When the job detects a change, POST the script info and diff to a webhook automation that wakes an agent on a cloud computer (not someone&#x27;s laptop). Give it only the diff plus where to fetch the full script, so large bundles don&#x27;t fill its context. It marks the change benign, pings the code owner in Slack for a look, or in the worst case opens a PR to quarantine or remove the script and chases down reviewers.
+• Let a long-running security workstream learn from past alarms: Have the agent keep notes on past triage decisions and on which human-requested responses worked, so over time clearly benign signals never bother a human while unclear or concerning ones always do. The general pattern: deterministic sensors detect, alarms go to cloud agents for triage, escalation or remediation, and persistent environments let the workstream improve. (Source: https://x.com/0xblacklight/status/2126369126629433769)</summary>
+  </entry>
+  <entry>
+    <title>Software factories › Concepts &amp; adoption: In a software factory you work in public before the PR</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2126360429379354897"/>
+    <link rel="related" href="https://x.com/zachlloydtweets/status/2126360429379354897"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2126360429379354897</id>
+    <published>2026-11-27T17:00:06.000Z</published>
+    <updated>2026-11-28T05:02:21-07:00</updated>
+    <author><name>@zachlloydtweets</name></author>
+    <category term="edition-2026-11-28"/>
+    <summary>• In a software factory you work in public before the PR: Expect work to become public from the start rather than at PR time: factory work runs on standardized, shared skills and tools (still tweakable) that teammates can see. Use that to collaborate at the creation stage, see what everyone is working on, and learn how the best developers on your team use agents; it can feel uncomfortable at first. (Source: https://x.com/zachlloydtweets/status/2126360429379354897)</summary>
+  </entry>
+  <entry>
+    <title>Grok Bot › Shopping &amp; travel: Have your gift-shopping bot check X for deals</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2126359694432411945"/>
+    <link rel="related" href="https://x.com/Baconbrix/status/2126359694432411945"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2126359694432411945</id>
+    <published>2026-11-27T16:57:11.000Z</published>
+    <updated>2026-11-28T05:02:21-07:00</updated>
+    <author><name>@Baconbrix</name></author>
+    <category term="edition-2026-11-28"/>
+    <summary>• Have your gift-shopping bot check X for deals: If Grok Bot is periodically checking for deals on gifts, ask it to also check X for deals and discounts. (Source: https://x.com/Baconbrix/status/2126359694432411945)</summary>
+  </entry>
   <entry>
     <title>Software factories › Security &amp; identity: AI security is alignment plus &quot;power&quot;: what tools and permissions agents get</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2126122883743358991"/>
@@ -683,82 +741,5 @@
     <summary>Demo: asking Grok Bot for specific flights and themed hotel options, and picking from bookable choices in chat.
 • Give travel bookings loose preferences, not exact specs: Grok Bot can book seats, rebook a missed connection, help with refunds, or watch for upgrades, often triggered automatically from email. Pro tip: state loose preferences (for example, that you prefer aisle seats and don&#x27;t mind waiting longer) rather than exact details and it generally finds better options.
 • 0:19 Give travel requests themes and dates: Ask for specific flights (e.g. nonstop SFO to LAX) and pick from options in chat (00:05), or give themed preferences and dates (e.g. a desert hotel near Joshua Tree) to get bookable hotel options. (Source: https://x.com/bot/status/2123121401762918718)</summary>
-  </entry>
-  <entry>
-    <title>Agent skills &amp; setup › Alignment &amp; domain docs: Watch me work: building a 21,000-line PR with /grill-with-docs and /retro</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2123098316867051991"/>
-    <link rel="related" href="https://x.com/mattpocockuk/status/2123098316867051991"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2123098316867051991</id>
-    <published>2026-11-18T16:57:38.657000Z</published>
-    <updated>2026-11-19T18:28:17-07:00</updated>
-    <author><name>@mattpocockuk</name></author>
-    <category term="edition-2026-11-19"/>
-    <summary>Matt Pocock builds a thumbnail-editor feature for his Course Video Manager app with Claude Code in VS Code. He aligns with the agent first (/grill-with-docs), pins down domain language in GLOSSARY.md plus an ADR, compacts the planning chat into a spec and tickets, runs /implement-spec to get one large PR, then runs /retro so the agent reviews its own work against project standards (it flags ignored rules, too many comments, and a PR too big to review) and splits it into smaller stacked PRs that he reviews and merges one at a time. Matt also offers a free email course on his skills (aihero.dev/skills/subscribe).
-• Prefer soft deletes when replacing an old system: Use a soft delete (e.g. an archived flag) instead of hard-deleting data, so you can revert.
-• 3:08 Choose the approach by change size: One-shot tiny changes; for big features, start with an alignment phase on domain language.
-• 4:43 Grill first: let the agent question you before coding: A command like /grill-with-docs makes the agent ask you questions before it writes any code.
-• 10:29 Keep a GLOSSARY.md of project terms: Agents write better code when they know your domain&#x27;s nouns and verbs.
-• 16:18 Record ADRs so agents don&#x27;t undo past decisions: Architectural Decision Records tell the agent why past decisions were made.
-• 26:30 Compact the planning chat into a spec and tickets: Before implementing, compact a long planning chat (/compact) into a clean spec and a list of tickets, then run /implement-spec.
-• 58:33 Run /retro after a big generation: The agent reviews its own code against your standards for rule violations, scope creep and excess complexity.
-• 1:01:03 Split a huge PR into stacked PRs: Have the agent break a big PR into smaller stacked PRs (e.g. schema, backend, UI) and review them one by one. (Source: https://x.com/mattpocockuk/status/2123098316867051991)</summary>
-  </entry>
-  <entry>
-    <title>Models &amp; evaluation › Benchmarking &amp; evaluation: Emergent Behaviors with Gabe Orlanski, creator of SlopCodeBench: AI That Works #81 (X broadcast)</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-broadcast-2WXPoPRqBdVEPZ"/>
-    <link rel="related" href="https://x.com/i/broadcasts/2WXPoPRqBdVEPZ"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-broadcast-2WXPoPRqBdVEPZ</id>
-    <published>2026-11-17T18:19:26.644000Z</published>
-    <updated>2026-11-19T18:28:17-07:00</updated>
-    <author><name>@dexhorthy</name></author>
-    <category term="edition-2026-11-19"/>
-    <summary>@dexhorthy hosts Gabe Orlanski (creator of SlopCodeBench, University of Wisconsin) and Vaibhav (@vaibcode, BoundaryML founder). SlopCodeBench tests agents on iterative, multi-checkpoint tasks: agents solve isolated steps but fail to refactor or centralize code as requirements grow, piling on workarounds. Gabe&#x27;s post &quot;Slop is Moving Up the Stack&quot; adds that agents rewrite libraries instead of using provided ones, and LibraryDesignBench shows agent-designed libraries are hard for other agents to use. Recurring anti-patterns: Go-style (value, error) returns in Python, catch-and-reraise at every layer, and type(x) == T instead of isinstance().
-• 10:20 Evaluate agents on multi-step iterative tasks: One-shot tests miss it: watch whether agents refactor and centralize code as requirements grow, or pile on workarounds.
-• 14:50 Watch for library avoidance: Agents often rewrite provided libraries from scratch instead of using them.
-• 17:00 Judge an agent-designed API by whether other agents can use it: LibraryDesignBench finds agent-designed libraries are often hard for other agents to use.
-• 21:20 Python anti-patterns agents produce: Watch for Go-style (value, error) tuple returns in Python (21:20), catch-and-reraise at every layer instead of letting exceptions bubble up (22:20), and type(x) == T instead of isinstance() (24:25).
-• 32:50 For big refactors, delete and reimplement from a new plan: For a big refactor or library swap, delete the old code and tests, have the agent write a new plan, and reimplement from scratch rather than editing in place. (Source: https://x.com/i/broadcasts/2WXPoPRqBdVEPZ)</summary>
-  </entry>
-  <entry>
-    <title>Cursor › Voice prompts: Cursor: voice prompts straight to the agent (demo)</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2122419926208249898"/>
-    <link rel="related" href="https://x.com/ericzakariasson/status/2122419926208249898"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2122419926208249898</id>
-    <published>2026-11-16T20:01:57.720000Z</published>
-    <updated>2026-11-19T18:28:17-07:00</updated>
-    <author><name>@ericzakariasson</name></author>
-    <category term="edition-2026-11-19"/>
-    <summary>Demo of dictating prompts to the Cursor agent with the mic button: live transcription, editing before sending, and use for follow-ups.
-• Send voice prompts straight to the agent: New in Cursor: voice prompts can go directly to the agent, without a separate click to dictate and another to send. Built by a self-described voice-prompting power user.
-• 0:07 Edit dictated prompts before sending, including follow-ups: Click the mic in the agent prompt box to dictate (text transcribes live); cancel or stop recording and edit before sending. It works for follow-ups too, e.g. &#x27;Write a unit test for the dark mode toggle&#x27; (00:22). (Source: https://x.com/ericzakariasson/status/2122419926208249898)</summary>
-  </entry>
-  <entry>
-    <title>Prompting › Steering &amp; context: LIVE: Writing code that doesn&#x27;t suck with the creators of Pi (with @badlogicgames and @mitsuhiko)</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-yt-ZBTegd8DUZM"/>
-    <link rel="related" href="https://www.youtube.com/watch?v=ZBTegd8DUZM"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-yt-ZBTegd8DUZM</id>
-    <published>2026-11-16T13:47:15.163000Z</published>
-    <updated>2026-11-19T18:28:17-07:00</updated>
-    <author><name>@mattpocockuk</name></author>
-    <category term="edition-2026-11-19"/>
-    <summary>Matt Pocock talks with Armin Ronacher (@mitsuhiko) and Mario Zechner (@badlogicgames), the creators of Pi, about where coding agents help and where they don&#x27;t. Agents are strong tactically (fast code, reliable bug triage) but weak at system design, architecture and ambiguous problems. Use the time agents save on drudgery for quality rather than more features, and keep humans on domain knowledge, trade-offs and oversight.
-• 7:35 Use a field&#x27;s precise domain terms in prompts: Precise domain vocabulary pulls the relevant knowledge out of the model.
-• 8:12 Tell the model which trade-offs matter: The model&#x27;s first correct solution is rarely the best one; state the trade-offs that matter for your problem.
-• 8:41 Give agents straight-line tasks toward a verifiable goal: Agents are strong tactically but weak at ambiguous design work that needs judgment; hand them clear tasks with a verifiable goal.
-• 9:08 Avoid nuance in the APIs and codebases agents work in: Ambiguity leads agents to poor choices and slop.
-• 12:20 Spend the time agents save on quality: Use the time saved on drudgery to raise quality, not just to ship more features.
-• 28:30 Re-check agent code&#x27;s assumptions as data grows: Trade-offs chosen early (e.g. for an empty database) can break as data grows; revisit them over time. (Source: https://www.youtube.com/watch?v=ZBTegd8DUZM)</summary>
-  </entry>
-  <entry>
-    <title>Prompting › Steering &amp; context: Intra-turn interaction: AI UX beyond turn-taking (via @liu_xingyu)</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2121015724374397183"/>
-    <link rel="related" href="https://x.com/liu_xingyu/status/2121015724374397183"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2121015724374397183</id>
-    <published>2026-11-15T00:10:08.468000Z</published>
-    <updated>2026-11-19T18:28:17-07:00</updated>
-    <author><name>@swyx</name></author>
-    <category term="edition-2026-11-19"/>
-    <summary>Intra-turn, feedforward UX: the AI surfaces its assumptions as editable widgets before generating, so you can steer without extra chat turns.
-• 0:04 Surface assumptions as editable widgets before generating: Feedforward UX: the AI shows its assumptions (e.g. kids&#x27; ages, interests) as editable controls before writing the plan, offers preselected style/color dropdowns for creative assets (00:26), and &#x27;leaving blanks&#x27; templates for missing details like guest count or tone (00:41), so you steer without extra chat turns. (Source: https://x.com/liu_xingyu/status/2121015724374397183)</summary>
   </entry>
 </feed>

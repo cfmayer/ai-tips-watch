@@ -6,7 +6,7 @@
   "scope_short": "Grok Bot, Cursor, agent skills, prompting and AI coding workflows",
   "scope_about": "Grok Bot and other AI tools (coding agents, Cursor, Claude Code, Codex, agent skills, prompting and workflows)"
  },
- "last_run": "2026-11-27T05:02:02-07:00",
+ "last_run": "2026-11-28T05:02:21-07:00",
  "window": {
   "start": "2026-11-12",
   "end": "2026-11-19"
@@ -107,6 +107,14 @@
    "window": "2026-11-26T12:10:00Z/2026-11-27T12:05:00Z",
    "tips_added": 3,
    "sources_added": 2,
+   "source_summaries_updated": 0
+  },
+  {
+   "at": "2026-11-28T05:02:21-07:00",
+   "edition": "2026-11-28",
+   "window": "2026-11-27T12:02:00Z/2026-11-28T12:05:00Z",
+   "tips_added": 7,
+   "sources_added": 5,
    "source_summaries_updated": 0
   }
  ],
@@ -4593,6 +4601,153 @@
    ],
    "tip": "Treat an agent's toolset and permissions as the other half of AI security: open internet access and file read/write widen what it can do, and delegated account access (letting it \"act as\" a human) raises the risk most. Beyond sandboxing, decide how agents are granted digital power, trace their actions, choose what identities they assume, and plan how to shut them down.",
    "edition": "2026-11-27"
+  },
+  {
+   "id": "x-2126369126629433769-diff-trigger",
+   "source_id": "x-2126369126629433769",
+   "author": "EnoReyes",
+   "source_url": "https://x.com/0xblacklight/status/2126369126629433769",
+   "source_type": "article",
+   "posted_at": "2026-11-27T17:34:40.000Z",
+   "date": "2026-11-27",
+   "topic": "Software factories",
+   "subcategory": "Security & identity",
+   "title": "Watch third-party scripts with a cheap deterministic diff job",
+   "tags": [
+    "security",
+    "supply chain",
+    "github actions",
+    "scripts"
+   ],
+   "credit": "Article by @0xblacklight",
+   "tip": "Third-party <script> tags (tag managers, HubSpot, Salesforce) can change upstream at any time and often can't be pinned with Subresource Integrity checksums, so monitor them instead. Rather than running an agent constantly, use a scheduled GitHub Actions job (about every ten minutes) that curls each script with a browser-like user-agent, stores checksums and previous versions, and diffs against the last known-safe baseline.",
+   "added_at": "2026-11-28T05:02:21-07:00",
+   "edition": "2026-11-28"
+  },
+  {
+   "id": "x-2126369126629433769-webhook-triage",
+   "source_id": "x-2126369126629433769",
+   "author": "EnoReyes",
+   "source_url": "https://x.com/0xblacklight/status/2126369126629433769",
+   "source_type": "article",
+   "posted_at": "2026-11-27T17:34:40.000Z",
+   "date": "2026-11-27",
+   "topic": "Software factories",
+   "subcategory": "Security & identity",
+   "title": "Send only the diff to a cloud agent for triage",
+   "tags": [
+    "security",
+    "webhook",
+    "triage",
+    "cloud agents"
+   ],
+   "credit": "Article by @0xblacklight",
+   "tip": "When the job detects a change, POST the script info and diff to a webhook automation that wakes an agent on a cloud computer (not someone's laptop). Give it only the diff plus where to fetch the full script, so large bundles don't fill its context. It marks the change benign, pings the code owner in Slack for a look, or in the worst case opens a PR to quarantine or remove the script and chases down reviewers.",
+   "added_at": "2026-11-28T05:02:21-07:00",
+   "edition": "2026-11-28"
+  },
+  {
+   "id": "x-2126369126629433769-learn",
+   "source_id": "x-2126369126629433769",
+   "author": "EnoReyes",
+   "source_url": "https://x.com/0xblacklight/status/2126369126629433769",
+   "source_type": "article",
+   "posted_at": "2026-11-27T17:34:40.000Z",
+   "date": "2026-11-27",
+   "topic": "Software factories",
+   "subcategory": "Security & identity",
+   "title": "Let a long-running security workstream learn from past alarms",
+   "tags": [
+    "security",
+    "memory",
+    "escalation"
+   ],
+   "credit": "Article by @0xblacklight",
+   "tip": "Have the agent keep notes on past triage decisions and on which human-requested responses worked, so over time clearly benign signals never bother a human while unclear or concerning ones always do. The general pattern: deterministic sensors detect, alarms go to cloud agents for triage, escalation or remediation, and persistent environments let the workstream improve.",
+   "added_at": "2026-11-28T05:02:21-07:00",
+   "edition": "2026-11-28"
+  },
+  {
+   "id": "x-2126360429379354897-public",
+   "source_id": "x-2126360429379354897",
+   "author": "zachlloydtweets",
+   "source_url": "https://x.com/zachlloydtweets/status/2126360429379354897",
+   "source_type": "post",
+   "posted_at": "2026-11-27T17:00:06.000Z",
+   "date": "2026-11-27",
+   "topic": "Software factories",
+   "subcategory": "Concepts & adoption",
+   "title": "In a software factory you work in public before the PR",
+   "tags": [
+    "collaboration",
+    "visibility",
+    "skills"
+   ],
+   "tip": "Expect work to become public from the start rather than at PR time: factory work runs on standardized, shared skills and tools (still tweakable) that teammates can see. Use that to collaborate at the creation stage, see what everyone is working on, and learn how the best developers on your team use agents; it can feel uncomfortable at first.",
+   "added_at": "2026-11-28T05:02:21-07:00",
+   "edition": "2026-11-28"
+  },
+  {
+   "id": "x-2126387506036040180-codeowners",
+   "source_id": "x-2126387506036040180",
+   "author": "poteto",
+   "source_url": "https://x.com/poteto/status/2126387506036040180",
+   "source_type": "post",
+   "posted_at": "2026-11-27T18:47:42.000Z",
+   "date": "2026-11-27",
+   "topic": "Testing & verification",
+   "subcategory": "Code review agents",
+   "title": "Keep human approval on core packages with agentic codeowners",
+   "tags": [
+    "code review",
+    "codeowners",
+    "merge"
+   ],
+   "tip": "When most agent PRs merge without human review, set agentic codeowners on core packages and infra so changes there still require human approval before merging.",
+   "added_at": "2026-11-28T05:02:21-07:00",
+   "edition": "2026-11-28"
+  },
+  {
+   "id": "x-2126374995098288438-skill-eval",
+   "source_id": "x-2126374995098288438",
+   "author": "poteto",
+   "source_url": "https://x.com/poteto/status/2126374995098288438",
+   "source_type": "post",
+   "posted_at": "2026-11-27T17:57:59.000Z",
+   "date": "2026-11-27",
+   "topic": "Agent skills & setup",
+   "subcategory": "Skill packs & updates",
+   "title": "Let agents edit skills, but eval anything beyond a stale fix",
+   "tags": [
+    "skills",
+    "evals",
+    "maintenance"
+   ],
+   "tip": "Letting an agent modify a skill is fine when it's just updating something that has gone stale; for any other change, make it run an eval first.",
+   "added_at": "2026-11-28T05:02:21-07:00",
+   "edition": "2026-11-28"
+  },
+  {
+   "id": "x-2126359694432411945-deals",
+   "source_id": "x-2126359694432411945",
+   "author": "Baconbrix",
+   "source_url": "https://x.com/Baconbrix/status/2126359694432411945",
+   "source_type": "post",
+   "posted_at": "2026-11-27T16:57:11.000Z",
+   "date": "2026-11-27",
+   "topic": "Grok Bot",
+   "subcategory": "Shopping & travel",
+   "title": "Have your gift-shopping bot check X for deals",
+   "tags": [
+    "shopping",
+    "deals",
+    "holidays",
+    "x"
+   ],
+   "credit": "Replying to @burcs",
+   "tip": "If Grok Bot is periodically checking for deals on gifts, ask it to also check X for deals and discounts.",
+   "added_at": "2026-11-28T05:02:21-07:00",
+   "edition": "2026-11-28"
   }
  ],
  "sources": [
@@ -6001,6 +6156,58 @@
    "date": "2026-11-27",
    "added_at": "2026-11-27T05:10:00-07:00",
    "edition": "2026-11-27"
+  },
+  {
+   "id": "x-2126369126629433769",
+   "type": "article",
+   "title": "Proactive Defense: How our Software Factory Secures Itself",
+   "author": "EnoReyes",
+   "url": "https://x.com/0xblacklight/status/2126369126629433769",
+   "posted_in": "https://x.com/EnoReyes/status/2126389727796572407",
+   "date": "2026-11-27",
+   "summary": "Article by @0xblacklight, shared by Eno Reyes: how Factory uses Droids and a webhook automation to monitor third-party scripts for supply-chain compromises, triage changes, escalate to humans, and learn from past alarms.",
+   "added_at": "2026-11-28T05:02:21-07:00",
+   "edition": "2026-11-28"
+  },
+  {
+   "id": "x-2126360429379354897",
+   "type": "post",
+   "title": null,
+   "author": "zachlloydtweets",
+   "url": "https://x.com/zachlloydtweets/status/2126360429379354897",
+   "date": "2026-11-27",
+   "added_at": "2026-11-28T05:02:21-07:00",
+   "edition": "2026-11-28"
+  },
+  {
+   "id": "x-2126387506036040180",
+   "type": "post",
+   "title": null,
+   "author": "poteto",
+   "url": "https://x.com/poteto/status/2126387506036040180",
+   "date": "2026-11-27",
+   "added_at": "2026-11-28T05:02:21-07:00",
+   "edition": "2026-11-28"
+  },
+  {
+   "id": "x-2126374995098288438",
+   "type": "post",
+   "title": null,
+   "author": "poteto",
+   "url": "https://x.com/poteto/status/2126374995098288438",
+   "date": "2026-11-27",
+   "added_at": "2026-11-28T05:02:21-07:00",
+   "edition": "2026-11-28"
+  },
+  {
+   "id": "x-2126359694432411945",
+   "type": "post",
+   "title": null,
+   "author": "Baconbrix",
+   "url": "https://x.com/Baconbrix/status/2126359694432411945",
+   "date": "2026-11-27",
+   "added_at": "2026-11-28T05:02:21-07:00",
+   "edition": "2026-11-28"
   }
  ],
  "schema_version": 2
