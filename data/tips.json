@@ -6,7 +6,7 @@
   "scope_short": "Grok Bot, Cursor, agent skills, prompting and AI coding workflows",
   "scope_about": "Grok Bot and other AI tools (coding agents, Cursor, Claude Code, Codex, agent skills, prompting and workflows)"
  },
- "last_run": "2026-11-28T05:02:21-07:00",
+ "last_run": "2026-11-29T05:06:26-07:00",
  "window": {
   "start": "2026-11-12",
   "end": "2026-11-19"
@@ -115,6 +115,14 @@
    "window": "2026-11-27T12:02:00Z/2026-11-28T12:05:00Z",
    "tips_added": 7,
    "sources_added": 5,
+   "source_summaries_updated": 0
+  },
+  {
+   "at": "2026-11-29T05:06:26-07:00",
+   "edition": "2026-11-29",
+   "window": "2026-11-28T12:05:00Z/2026-11-29T12:05:00Z",
+   "tips_added": 15,
+   "sources_added": 6,
    "source_summaries_updated": 0
   }
  ],
@@ -4748,6 +4756,325 @@
    "tip": "If Grok Bot is periodically checking for deals on gifts, ask it to also check X for deals and discounts.",
    "added_at": "2026-11-28T05:02:21-07:00",
    "edition": "2026-11-28"
+  },
+  {
+   "id": "x-2126754224843473374",
+   "source_id": "x-2126754224843473374",
+   "author": "poteto",
+   "source_url": "https://x.com/poteto/status/2126754224843473374",
+   "source_type": "post",
+   "posted_at": "2026-11-28T19:04:00Z",
+   "date": "2026-11-28",
+   "topic": "Prompting",
+   "subcategory": "Prompt templates",
+   "title": "Make your prompts a little delusional",
+   "tags": [
+    "ambition",
+    "prompts",
+    "property tests",
+    "formal verification"
+   ],
+   "tip": "Ask agents for outsized goals instead of small edits. Examples: \"make this 100x faster\", \"delete half the codebase without breaking anything\", \"turn every bug we've ever fixed into a property test\", and \"find all implicit invariants, formally prove them or find counterexamples\".",
+   "added_at": "2026-11-29T05:06:26-07:00",
+   "edition": "2026-11-29"
+  },
+  {
+   "id": "x-2126798286883307749-0",
+   "source_id": "x-2126798286883307749",
+   "author": "dexhorthy",
+   "source_url": "https://x.com/dexhorthy/status/2126798286883307749",
+   "source_type": "video",
+   "posted_at": "2026-11-28T22:00:00Z",
+   "date": "2026-11-28",
+   "topic": "Software factories",
+   "subcategory": "Architecture & orchestration",
+   "title": "Stop relaying agent answers through Slack",
+   "tags": [
+    "forge",
+    "collaboration",
+    "slack",
+    "context"
+   ],
+   "tip": "A common loop today: you ask your agent, need a peer's input, paste the answer into Slack, your coworker pastes it into their agent, and the reply comes back by copy-paste. Dex compares this to mailing git patches around before GitHub and argues for one AI-native forge that keeps chat sessions, plans, specs, designs, decisions and commits together, so people can see why code was built, not just the code.",
+   "video_timestamp": "0:00",
+   "added_at": "2026-11-29T05:06:26-07:00",
+   "edition": "2026-11-29"
+  },
+  {
+   "id": "x-2126798286883307749-38",
+   "source_id": "x-2126798286883307749",
+   "author": "dexhorthy",
+   "source_url": "https://x.com/dexhorthy/status/2126798286883307749",
+   "source_type": "video",
+   "posted_at": "2026-11-28T22:00:00Z",
+   "date": "2026-11-28",
+   "topic": "Software factories",
+   "subcategory": "Architecture & orchestration",
+   "title": "Buy the commodity layers, build what is unique to you",
+   "tags": [
+    "build vs buy",
+    "harness",
+    "infrastructure",
+    "verification"
+   ],
+   "tip": "Think of a factory as layers: infrastructure (VMs, containers, sandboxes), dev environment, agent harness, and a control plane for dispatching work, automation, permissions and spend. You can buy commodity infrastructure and off-the-shelf harnesses, but parts like verifying your own code depend on your engineers' knowledge of your repos, so no vendor can sell them. A software factory is a way of working, not a black box you buy.",
+   "video_timestamp": "0:38",
+   "added_at": "2026-11-29T05:06:26-07:00",
+   "edition": "2026-11-29"
+  },
+  {
+   "id": "x-2126768093628071967-193",
+   "source_id": "x-2126768093628071967",
+   "author": "dexhorthy",
+   "source_url": "https://x.com/dexhorthy/status/2126768093628071967",
+   "source_type": "video",
+   "posted_at": "2026-11-28T20:00:00Z",
+   "date": "2026-11-28",
+   "topic": "Models & evaluation",
+   "subcategory": "Benchmarking & evaluation",
+   "title": "Evaluate agents on iterative work, not one upfront spec",
+   "tags": [
+    "evals",
+    "checkpoints",
+    "benchmarks",
+    "slopcodebench"
+   ],
+   "tip": "Most benchmarks hand the model the whole spec at once. Real work comes in checkpoints: add feature 4 without breaking features 1 to 3. Agents often wreck their own codebase over several rounds because they don't anticipate later needs, so test them with a sequence of changes to the same code.",
+   "video_timestamp": "3:13",
+   "added_at": "2026-11-29T05:06:26-07:00",
+   "edition": "2026-11-29"
+  },
+  {
+   "id": "x-2126768093628071967-548",
+   "source_id": "x-2126768093628071967",
+   "author": "dexhorthy",
+   "source_url": "https://x.com/dexhorthy/status/2126768093628071967",
+   "source_type": "video",
+   "posted_at": "2026-11-28T20:00:00Z",
+   "date": "2026-11-28",
+   "topic": "Models & evaluation",
+   "subcategory": "Benchmarking & evaluation",
+   "title": "Small benchmark codebases still expose design weaknesses",
+   "tags": [
+    "codebase size",
+    "design",
+    "evals"
+   ],
+   "tip": "The hardest benchmark problems are only about 10k to 20k lines of code. If models already struggle with good design at that size, expect bigger trouble, such as sprawling refactors touching many places, in real product codebases of 50k to 100k+ lines.",
+   "video_timestamp": "9:08",
+   "added_at": "2026-11-29T05:06:26-07:00",
+   "edition": "2026-11-29"
+  },
+  {
+   "id": "x-2126768093628071967-647",
+   "source_id": "x-2126768093628071967",
+   "author": "dexhorthy",
+   "source_url": "https://x.com/dexhorthy/status/2126768093628071967",
+   "source_type": "video",
+   "posted_at": "2026-11-28T20:00:00Z",
+   "date": "2026-11-28",
+   "topic": "Code quality",
+   "subcategory": "Codebase structure",
+   "title": "Check whether the agent refactors toward shared abstractions",
+   "tags": [
+    "abstraction",
+    "refactoring",
+    "centralize"
+   ],
+   "tip": "A good engineer at checkpoint 3 refactors and centralizes the code from checkpoint 1 so the next unknown change is easy. Agents rarely do this on their own, so look for it in review and ask for it explicitly.",
+   "video_timestamp": "10:47",
+   "added_at": "2026-11-29T05:06:26-07:00",
+   "edition": "2026-11-29"
+  },
+  {
+   "id": "x-2126768093628071967-785",
+   "source_id": "x-2126768093628071967",
+   "author": "dexhorthy",
+   "source_url": "https://x.com/dexhorthy/status/2126768093628071967",
+   "source_type": "video",
+   "posted_at": "2026-11-28T20:00:00Z",
+   "date": "2026-11-28",
+   "topic": "Code quality",
+   "subcategory": "Review & judgment",
+   "title": "Cleaner lines do not mean a healthier codebase",
+   "tags": [
+    "structural erosion",
+    "review",
+    "slop"
+   ],
+   "tip": "Newer models write cleaner code line by line (less verbosity, fewer obvious anti-patterns), but structural erosion of the overall architecture persists across iterations. In review, look past tidy individual lines and judge the program's structure.",
+   "video_timestamp": "13:05",
+   "added_at": "2026-11-29T05:06:26-07:00",
+   "edition": "2026-11-29"
+  },
+  {
+   "id": "x-2126768093628071967-915",
+   "source_id": "x-2126768093628071967",
+   "author": "dexhorthy",
+   "source_url": "https://x.com/dexhorthy/status/2126768093628071967",
+   "source_type": "video",
+   "posted_at": "2026-11-28T20:00:00Z",
+   "date": "2026-11-28",
+   "topic": "Code quality",
+   "subcategory": "Anti-patterns & fixes",
+   "title": "Agents rewrite libraries instead of using them",
+   "tags": [
+    "libraries",
+    "dependencies",
+    "reuse"
+   ],
+   "tip": "The most surprising finding: agents avoid installing libraries that would make the job easier and reimplement them from scratch, even when told to use a specific library, which tends to add bugs. Check new code for hand-rolled copies of functionality a dependency already provides.",
+   "video_timestamp": "15:15",
+   "added_at": "2026-11-29T05:06:26-07:00",
+   "edition": "2026-11-29"
+  },
+  {
+   "id": "x-2126768093628071967-1066",
+   "source_id": "x-2126768093628071967",
+   "author": "dexhorthy",
+   "source_url": "https://x.com/dexhorthy/status/2126768093628071967",
+   "source_type": "video",
+   "posted_at": "2026-11-28T20:00:00Z",
+   "date": "2026-11-28",
+   "topic": "Prompting",
+   "subcategory": "Prompt templates",
+   "title": "Ask for code that downstream agents can use",
+   "tags": [
+    "api design",
+    "libraries",
+    "ergonomics"
+   ],
+   "tip": "When agents write libraries for other agents, they often ship tests but no runnable examples, templates or README. Explicitly prompting them to write programs that downstream agents would prefer to use produced simpler, more concise and more usable code.",
+   "video_timestamp": "17:46",
+   "added_at": "2026-11-29T05:06:26-07:00",
+   "edition": "2026-11-29"
+  },
+  {
+   "id": "x-2126768093628071967-1259",
+   "source_id": "x-2126768093628071967",
+   "author": "dexhorthy",
+   "source_url": "https://x.com/dexhorthy/status/2126768093628071967",
+   "source_type": "video",
+   "posted_at": "2026-11-28T20:00:00Z",
+   "date": "2026-11-28",
+   "topic": "Code quality",
+   "subcategory": "Lint rules & bans",
+   "title": "Lint for AI-specific Python anti-patterns",
+   "tags": [
+    "lint",
+    "python",
+    "exceptions",
+    "anti-patterns"
+   ],
+   "tip": "Patterns worth catching automatically: Go-style (value, error) tuple returns in Python, broad except Exception blocks that silently swallow errors, type(x) == T instead of isinstance(), and old Python 2 idioms like % string formatting or class X(object).",
+   "video_timestamp": "20:59",
+   "added_at": "2026-11-29T05:06:26-07:00",
+   "edition": "2026-11-29"
+  },
+  {
+   "id": "x-2126768093628071967-1988",
+   "source_id": "x-2126768093628071967",
+   "author": "dexhorthy",
+   "source_url": "https://x.com/dexhorthy/status/2126768093628071967",
+   "source_type": "video",
+   "posted_at": "2026-11-28T20:00:00Z",
+   "date": "2026-11-28",
+   "topic": "Workflows",
+   "subcategory": "Planning & process",
+   "title": "For rewrites, delete the old code in the first commit",
+   "tags": [
+    "rewrites",
+    "deletion",
+    "commits"
+   ],
+   "tip": "When rewriting a feature with an agent, first rip out the old code and commit that, then reimplement. Otherwise the agent biases toward keeping the old code around by accident.",
+   "video_timestamp": "33:08",
+   "added_at": "2026-11-29T05:06:26-07:00",
+   "edition": "2026-11-29"
+  },
+  {
+   "id": "x-2126728149132357769-health",
+   "source_id": "x-2126728149132357769",
+   "author": "Baconbrix",
+   "source_url": "https://x.com/Baconbrix/status/2126728149132357769",
+   "source_type": "post",
+   "posted_at": "2026-11-28T17:21:00Z",
+   "date": "2026-11-28",
+   "topic": "Grok Bot",
+   "subcategory": "Personal admin & money",
+   "title": "Give Grok Bot a health goal and let it gather the data",
+   "tags": [
+    "health",
+    "apple watch",
+    "vo2 max",
+    "connectors"
+   ],
+   "tip": "@Baconbrix tasked his Grok Bot with improving his VO2 max. It wrote itself an app to collect his Apple Watch data, recommended a sleep tracker when it needed sleep and recovery data, and read his vitals through Grok Bot's existing Eight Sleep connector. Each morning it suggests ways to get sunlight and exercise without moving his appointments.",
+   "added_at": "2026-11-29T05:06:26-07:00",
+   "edition": "2026-11-29"
+  },
+  {
+   "id": "x-2126728149132357769-money",
+   "source_id": "x-2126728149132357769",
+   "author": "Baconbrix",
+   "source_url": "https://x.com/Baconbrix/status/2126728149132357769",
+   "source_type": "post",
+   "posted_at": "2026-11-28T17:21:00Z",
+   "date": "2026-11-28",
+   "topic": "Grok Bot",
+   "subcategory": "Personal admin & money",
+   "title": "Keep a bot scanning for money to recoup",
+   "tags": [
+    "money",
+    "savings",
+    "discounts"
+   ],
+   "tip": "He runs Grok Bot continuously scanning, saving and investing money, and says it has helped him recoup about $49k over a few months; when buying the sleep tracker it also found a 15% discount.",
+   "added_at": "2026-11-29T05:06:26-07:00",
+   "edition": "2026-11-29"
+  },
+  {
+   "id": "x-2126904733655019585",
+   "source_id": "x-2126904733655019585",
+   "author": "Baconbrix",
+   "source_url": "https://x.com/Baconbrix/status/2126904733655019585",
+   "source_type": "post",
+   "posted_at": "2026-11-29T05:02:00Z",
+   "date": "2026-11-29",
+   "topic": "Grok Bot",
+   "subcategory": "Connectors & apps",
+   "title": "Use every Grok Bot client; they can remote-control each other",
+   "tags": [
+    "web",
+    "desktop",
+    "iphone",
+    "clients"
+   ],
+   "tip": "Grok Bot's web UI (inside the Grok web app) has about 95% feature compatibility. Computer use is desktop-only and Apple Reminders is iPhone-only, so use all the clients: they can remote-control each other.",
+   "added_at": "2026-11-29T05:06:26-07:00",
+   "edition": "2026-11-29"
+  },
+  {
+   "id": "x-2126892227586863557",
+   "source_id": "x-2126892227586863557",
+   "author": "swyx",
+   "source_url": "https://x.com/swyx/status/2126892227586863557",
+   "source_type": "post",
+   "posted_at": "2026-11-29T04:13:00Z",
+   "date": "2026-11-29",
+   "topic": "Models & evaluation",
+   "subcategory": "Model picks",
+   "title": "Try image models for design iterations on existing UI",
+   "tags": [
+    "design",
+    "image generation",
+    "brownfield",
+    "ui"
+   ],
+   "tip": "For brownfield work (most normal app work), swyx finds image-generation models more creative and aesthetic at offering design iterations on an existing UI than code-driven design, since they generate new image assets and do spatial reasoning at constant cost.",
+   "credit": "Replying to @simonw",
+   "added_at": "2026-11-29T05:06:26-07:00",
+   "edition": "2026-11-29"
   }
  ],
  "sources": [
@@ -6208,6 +6535,77 @@
    "date": "2026-11-27",
    "added_at": "2026-11-28T05:02:21-07:00",
    "edition": "2026-11-28"
+  },
+  {
+   "id": "x-2126768093628071967",
+   "type": "video",
+   "title": "SlopCodeBench: where coding models get stronger and where they get worse",
+   "author": "dexhorthy",
+   "url": "https://x.com/dexhorthy/status/2126768093628071967",
+   "date": "2026-11-28",
+   "duration_s": 2203,
+   "summary_status": "done",
+   "has_local_copy": true,
+   "has_transcript": false,
+   "summary": "36:42 conversation between Dex Horthy, @vaibcode and @GOrlanski about SlopCodeBench (scbench.ai): grading agents on iterative, checkpointed work instead of one upfront spec, why line-level code quality is improving while structure still erodes, agents rewriting libraries instead of using them, and AI-specific anti-patterns. Also on YouTube: https://youtu.be/3WSxv4vzLhM",
+   "note": "Watched the X upload. Model names and percentages shown on screen were not published because they could not be verified.",
+   "added_at": "2026-11-29T05:06:26-07:00",
+   "edition": "2026-11-29"
+  },
+  {
+   "id": "x-2126798286883307749",
+   "type": "video",
+   "title": "Unify your forge, and you can't buy everything (talk clip)",
+   "author": "dexhorthy",
+   "url": "https://x.com/dexhorthy/status/2126798286883307749",
+   "date": "2026-11-28",
+   "duration_s": 88,
+   "summary_status": "done",
+   "has_local_copy": true,
+   "has_transcript": false,
+   "summary": "88-second clip of rules 11 and 12 from Dex Horthy's AI Engineer talk (full talk: https://www.youtube.com/watch?v=-NFMsM2y0Vk). The post describes the Slack copy-paste relay between coworkers' agents and argues the forge of the future will unify chat sessions, plans, decisions and commits.",
+   "added_at": "2026-11-29T05:06:26-07:00",
+   "edition": "2026-11-29"
+  },
+  {
+   "id": "x-2126728149132357769",
+   "type": "post",
+   "author": "Baconbrix",
+   "url": "https://x.com/Baconbrix/status/2126728149132357769",
+   "date": "2026-11-28",
+   "title": "Using Grok Bot as a health and money coach",
+   "added_at": "2026-11-29T05:06:26-07:00",
+   "edition": "2026-11-29"
+  },
+  {
+   "id": "x-2126754224843473374",
+   "type": "post",
+   "title": null,
+   "author": "poteto",
+   "url": "https://x.com/poteto/status/2126754224843473374",
+   "date": "2026-11-28",
+   "added_at": "2026-11-29T05:06:26-07:00",
+   "edition": "2026-11-29"
+  },
+  {
+   "id": "x-2126904733655019585",
+   "type": "post",
+   "title": null,
+   "author": "Baconbrix",
+   "url": "https://x.com/Baconbrix/status/2126904733655019585",
+   "date": "2026-11-29",
+   "added_at": "2026-11-29T05:06:26-07:00",
+   "edition": "2026-11-29"
+  },
+  {
+   "id": "x-2126892227586863557",
+   "type": "post",
+   "title": null,
+   "author": "swyx",
+   "url": "https://x.com/swyx/status/2126892227586863557",
+   "date": "2026-11-29",
+   "added_at": "2026-11-29T05:06:26-07:00",
+   "edition": "2026-11-29"
   }
  ],
  "schema_version": 2

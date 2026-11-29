@@ -5,8 +5,85 @@
   <link rel="self" type="application/atom+xml" href="https://cfmayer.github.io/ai-tips-watch/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/"/>
   <id>https://cfmayer.github.io/ai-tips-watch/</id>
-  <updated>2026-11-28T05:02:21-07:00</updated>
+  <updated>2026-11-29T05:06:26-07:00</updated>
   <author><name>Grok Bot Tips Watch</name></author>
+  <entry>
+    <title>Grok Bot › Connectors &amp; apps: Use every Grok Bot client; they can remote-control each other</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2126904733655019585"/>
+    <link rel="related" href="https://x.com/Baconbrix/status/2126904733655019585"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2126904733655019585</id>
+    <published>2026-11-29T05:02:00Z</published>
+    <updated>2026-11-29T05:06:26-07:00</updated>
+    <author><name>@Baconbrix</name></author>
+    <category term="edition-2026-11-29"/>
+    <summary>• Use every Grok Bot client; they can remote-control each other: Grok Bot&#x27;s web UI (inside the Grok web app) has about 95% feature compatibility. Computer use is desktop-only and Apple Reminders is iPhone-only, so use all the clients: they can remote-control each other. (Source: https://x.com/Baconbrix/status/2126904733655019585)</summary>
+  </entry>
+  <entry>
+    <title>Models &amp; evaluation › Model picks: Try image models for design iterations on existing UI</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2126892227586863557"/>
+    <link rel="related" href="https://x.com/swyx/status/2126892227586863557"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2126892227586863557</id>
+    <published>2026-11-29T04:13:00Z</published>
+    <updated>2026-11-29T05:06:26-07:00</updated>
+    <author><name>@swyx</name></author>
+    <category term="edition-2026-11-29"/>
+    <summary>• Try image models for design iterations on existing UI: For brownfield work (most normal app work), swyx finds image-generation models more creative and aesthetic at offering design iterations on an existing UI than code-driven design, since they generate new image assets and do spatial reasoning at constant cost. (Source: https://x.com/swyx/status/2126892227586863557)</summary>
+  </entry>
+  <entry>
+    <title>Software factories › Architecture &amp; orchestration: Unify your forge, and you can&#x27;t buy everything (talk clip)</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2126798286883307749"/>
+    <link rel="related" href="https://x.com/dexhorthy/status/2126798286883307749"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2126798286883307749</id>
+    <published>2026-11-28T22:00:00Z</published>
+    <updated>2026-11-29T05:06:26-07:00</updated>
+    <author><name>@dexhorthy</name></author>
+    <category term="edition-2026-11-29"/>
+    <summary>88-second clip of rules 11 and 12 from Dex Horthy&#x27;s AI Engineer talk (full talk: https://www.youtube.com/watch?v=-NFMsM2y0Vk). The post describes the Slack copy-paste relay between coworkers&#x27; agents and argues the forge of the future will unify chat sessions, plans, decisions and commits.
+• 0:00 Stop relaying agent answers through Slack: A common loop today: you ask your agent, need a peer&#x27;s input, paste the answer into Slack, your coworker pastes it into their agent, and the reply comes back by copy-paste. Dex compares this to mailing git patches around before GitHub and argues for one AI-native forge that keeps chat sessions, plans, specs, designs, decisions and commits together, so people can see why code was built, not just the code.
+• 0:38 Buy the commodity layers, build what is unique to you: Think of a factory as layers: infrastructure (VMs, containers, sandboxes), dev environment, agent harness, and a control plane for dispatching work, automation, permissions and spend. You can buy commodity infrastructure and off-the-shelf harnesses, but parts like verifying your own code depend on your engineers&#x27; knowledge of your repos, so no vendor can sell them. A software factory is a way of working, not a black box you buy. (Source: https://x.com/dexhorthy/status/2126798286883307749)</summary>
+  </entry>
+  <entry>
+    <title>Models &amp; evaluation › Benchmarking &amp; evaluation: SlopCodeBench: where coding models get stronger and where they get worse</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2126768093628071967"/>
+    <link rel="related" href="https://x.com/dexhorthy/status/2126768093628071967"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2126768093628071967</id>
+    <published>2026-11-28T20:00:00Z</published>
+    <updated>2026-11-29T05:06:26-07:00</updated>
+    <author><name>@dexhorthy</name></author>
+    <category term="edition-2026-11-29"/>
+    <summary>36:42 conversation between Dex Horthy, @vaibcode and @GOrlanski about SlopCodeBench (scbench.ai): grading agents on iterative, checkpointed work instead of one upfront spec, why line-level code quality is improving while structure still erodes, agents rewriting libraries instead of using them, and AI-specific anti-patterns. Also on YouTube: https://youtu.be/3WSxv4vzLhM
+• 3:13 Evaluate agents on iterative work, not one upfront spec: Most benchmarks hand the model the whole spec at once. Real work comes in checkpoints: add feature 4 without breaking features 1 to 3. Agents often wreck their own codebase over several rounds because they don&#x27;t anticipate later needs, so test them with a sequence of changes to the same code.
+• 9:08 Small benchmark codebases still expose design weaknesses: The hardest benchmark problems are only about 10k to 20k lines of code. If models already struggle with good design at that size, expect bigger trouble, such as sprawling refactors touching many places, in real product codebases of 50k to 100k+ lines.
+• 10:47 Check whether the agent refactors toward shared abstractions: A good engineer at checkpoint 3 refactors and centralizes the code from checkpoint 1 so the next unknown change is easy. Agents rarely do this on their own, so look for it in review and ask for it explicitly.
+• 13:05 Cleaner lines do not mean a healthier codebase: Newer models write cleaner code line by line (less verbosity, fewer obvious anti-patterns), but structural erosion of the overall architecture persists across iterations. In review, look past tidy individual lines and judge the program&#x27;s structure.
+• 15:15 Agents rewrite libraries instead of using them: The most surprising finding: agents avoid installing libraries that would make the job easier and reimplement them from scratch, even when told to use a specific library, which tends to add bugs. Check new code for hand-rolled copies of functionality a dependency already provides.
+• 17:46 Ask for code that downstream agents can use: When agents write libraries for other agents, they often ship tests but no runnable examples, templates or README. Explicitly prompting them to write programs that downstream agents would prefer to use produced simpler, more concise and more usable code.
+• 20:59 Lint for AI-specific Python anti-patterns: Patterns worth catching automatically: Go-style (value, error) tuple returns in Python, broad except Exception blocks that silently swallow errors, type(x) == T instead of isinstance(), and old Python 2 idioms like % string formatting or class X(object).
+• 33:08 For rewrites, delete the old code in the first commit: When rewriting a feature with an agent, first rip out the old code and commit that, then reimplement. Otherwise the agent biases toward keeping the old code around by accident. (Source: https://x.com/dexhorthy/status/2126768093628071967)</summary>
+  </entry>
+  <entry>
+    <title>Prompting › Prompt templates: Make your prompts a little delusional</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2126754224843473374"/>
+    <link rel="related" href="https://x.com/poteto/status/2126754224843473374"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2126754224843473374</id>
+    <published>2026-11-28T19:04:00Z</published>
+    <updated>2026-11-29T05:06:26-07:00</updated>
+    <author><name>@poteto</name></author>
+    <category term="edition-2026-11-29"/>
+    <summary>• Make your prompts a little delusional: Ask agents for outsized goals instead of small edits. Examples: &quot;make this 100x faster&quot;, &quot;delete half the codebase without breaking anything&quot;, &quot;turn every bug we&#x27;ve ever fixed into a property test&quot;, and &quot;find all implicit invariants, formally prove them or find counterexamples&quot;. (Source: https://x.com/poteto/status/2126754224843473374)</summary>
+  </entry>
+  <entry>
+    <title>Grok Bot › Personal admin &amp; money: Using Grok Bot as a health and money coach</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2126728149132357769"/>
+    <link rel="related" href="https://x.com/Baconbrix/status/2126728149132357769"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2126728149132357769</id>
+    <published>2026-11-28T17:21:00Z</published>
+    <updated>2026-11-29T05:06:26-07:00</updated>
+    <author><name>@Baconbrix</name></author>
+    <category term="edition-2026-11-29"/>
+    <summary>• Give Grok Bot a health goal and let it gather the data: @Baconbrix tasked his Grok Bot with improving his VO2 max. It wrote itself an app to collect his Apple Watch data, recommended a sleep tracker when it needed sleep and recovery data, and read his vitals through Grok Bot&#x27;s existing Eight Sleep connector. Each morning it suggests ways to get sunlight and exercise without moving his appointments.
+• Keep a bot scanning for money to recoup: He runs Grok Bot continuously scanning, saving and investing money, and says it has helped him recoup about $49k over a few months; when buying the sleep tracker it also found a 15% discount. (Source: https://x.com/Baconbrix/status/2126728149132357769)</summary>
+  </entry>
   <entry>
     <title>Testing &amp; verification › Code review agents: Keep human approval on core packages with agentic codeowners</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2126387506036040180"/>
@@ -668,78 +745,5 @@
     <author><name>@dexhorthy</name></author>
     <category term="edition-2026-11-21"/>
     <summary>• Only document what won&#x27;t churn: Low-granularity docs that rarely change (high-level system architecture, one sentence on each package&#x27;s role) are safe; beyond that, keeping a second copy of the truth tends to slow agents and humans down. Agents that fight doc drift for you have rarely been worth the trouble over a couple of months. (Source: https://x.com/dexhorthy/status/2123816567259697401)</summary>
-  </entry>
-  <entry>
-    <title>Software factories › Concepts &amp; adoption: Factories vs. agent teams</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2123808803070063033"/>
-    <link rel="related" href="https://x.com/zachlloydtweets/status/2123808803070063033"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2123808803070063033</id>
-    <published>2026-11-20T16:00:51Z</published>
-    <updated>2026-11-21T05:20:00-07:00</updated>
-    <author><name>@zachlloydtweets</name></author>
-    <category term="edition-2026-11-21"/>
-    <summary>• Factories vs. agent teams: Treat deploying coding agents as an optimization problem: you can only optimize what you measure, measurement needs standardized data, and that needs a centralized, code-defined factory in the cloud that lets you test different models, harnesses and skills and feed learnings back in. Agent teams that you manage like people lack that measurement loop. (Source: https://x.com/zachlloydtweets/status/2123808803070063033)</summary>
-  </entry>
-  <entry>
-    <title>Software factories › Concepts &amp; adoption: Hands-on software factory course</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2123805046307430871"/>
-    <link rel="related" href="https://x.com/zachlloydtweets/status/2123805046307430871"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2123805046307430871</id>
-    <published>2026-11-20T15:45:56Z</published>
-    <updated>2026-11-21T05:20:00-07:00</updated>
-    <author><name>@zachlloydtweets</name></author>
-    <category term="edition-2026-11-21"/>
-    <summary>• Hands-on software factory course: Warp&#x27;s team published a hands-on introductory course on learning about and building your own software factory at warp.dev/learn. (Source: https://x.com/zachlloydtweets/status/2123805046307430871)</summary>
-  </entry>
-  <entry>
-    <title>Prompting › Prompt templates: Comment-audit prompt</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2123798388227403983"/>
-    <link rel="related" href="https://x.com/mattpocockuk/status/2123798388227403983"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2123798388227403983</id>
-    <published>2026-11-20T15:19:28Z</published>
-    <updated>2026-11-21T05:20:00-07:00</updated>
-    <author><name>@mattpocockuk</name></author>
-    <category term="edition-2026-11-21"/>
-    <summary>• Comment-audit prompt: Ask the agent to categorise every code comment in your codebase (or one section) as Tautology (repeats the code), Excuse (lets a hacky implementation slide), Stale (refers to code that no longer applies) or Decision Record (an important, non-obvious decision). Then: delete tautologies and stale comments, delete excuses and file an issue to fix the hack, and move decision records into ADRs.
-• Ban comments with a ratchet, then make it a skill: After the cleanup, have the agent add a lint rule banning comments with a ratchet approach (not every comment goes in one PR), create a /delete-comment skill in the repo so you can repeat the process, and estimate how many lines you&#x27;ll shed. (Source: https://x.com/mattpocockuk/status/2123798388227403983)</summary>
-  </entry>
-  <entry>
-    <title>Code quality › Review &amp; judgment: &#x27;There will always be alpha in reviewing something&#x27;: No Slop Manifesto talk excerpt (via @aiDotEngineer)</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2123566998294601980"/>
-    <link rel="related" href="https://x.com/aiDotEngineer/status/2123566998294601980"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2123566998294601980</id>
-    <published>2026-11-20T00:08:02.880000Z</published>
-    <updated>2026-11-19T18:28:17-07:00</updated>
-    <author><name>@dexhorthy</name></author>
-    <category term="edition-2026-11-19"/>
-    <summary>As models improve, shift review from line-by-line code to plans, designs and outcomes; bring your own thinking or you get the same baseline output as everyone. Slop is fine when it gets you to the outcome, bad when it hurts quality, maintainability or teammates&#x27; time.
-• 0:16 Scale human review to the stakes: Agent reviewers, linters and verifiers help but aren&#x27;t enough; scale human review to the stakes, not to lines of code or PR counts.
-• 0:34 Slop is fine when it gets you the outcome: One-shot prompts and vibe coding are fine when they get you the outcome; slop is bad only when it undermines quality, maintainability or teammates&#x27; time. (Source: https://x.com/aiDotEngineer/status/2123566998294601980)</summary>
-  </entry>
-  <entry>
-    <title>Software factories › Concepts &amp; adoption: Introducing Warp Learn: build a software factory (via @warpdotdev)</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2123493996286951624"/>
-    <link rel="related" href="https://x.com/warpdotdev/status/2123493996286951624"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2123493996286951624</id>
-    <published>2026-11-19T19:12:06.573000Z</published>
-    <updated>2026-11-19T18:28:17-07:00</updated>
-    <author><name>@zachlloydtweets</name></author>
-    <category term="edition-2026-11-19"/>
-    <summary>Warp Learn / Warp Factories overview: workflows defined as YAML, quality and cost dashboards, a self-improvement toggle, and built-in benchmarking.
-• Free course: build your own software factory (Warp Learn): Warp Learn is a free, hands-on course (taught by @BHolmesDev) that goes from fundamentals to a first automation loop to a full factory with specs, risk assessment and end-to-end verification. Zach&#x27;s definition: an automation loop in the cloud that orchestrates agents to build better software over time.
-• 0:27 Warp Factories: workflows as YAML, dashboards, self-improvement: Define agent workflows as code in YAML; dashboards track code quality, test coverage, regression risk and cost per PR (00:51); a Self-Improvement toggle lets the loop optimize itself (00:58); built-in benchmarking compares configs, subagents and models (01:03). (Source: https://x.com/warpdotdev/status/2123493996286951624)</summary>
-  </entry>
-  <entry>
-    <title>Grok Bot › Shopping &amp; travel: Plan your next trip with Grok Bot (via @bot)</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2123121401762918718"/>
-    <link rel="related" href="https://x.com/bot/status/2123121401762918718"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2123121401762918718</id>
-    <published>2026-11-18T18:51:40.460000Z</published>
-    <updated>2026-11-19T18:28:17-07:00</updated>
-    <author><name>@Baconbrix</name></author>
-    <category term="edition-2026-11-19"/>
-    <summary>Demo: asking Grok Bot for specific flights and themed hotel options, and picking from bookable choices in chat.
-• Give travel bookings loose preferences, not exact specs: Grok Bot can book seats, rebook a missed connection, help with refunds, or watch for upgrades, often triggered automatically from email. Pro tip: state loose preferences (for example, that you prefer aisle seats and don&#x27;t mind waiting longer) rather than exact details and it generally finds better options.
-• 0:19 Give travel requests themes and dates: Ask for specific flights (e.g. nonstop SFO to LAX) and pick from options in chat (00:05), or give themed preferences and dates (e.g. a desert hotel near Joshua Tree) to get bookable hotel options. (Source: https://x.com/bot/status/2123121401762918718)</summary>
   </entry>
 </feed>
