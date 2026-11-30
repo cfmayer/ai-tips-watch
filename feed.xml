@@ -5,8 +5,42 @@
   <link rel="self" type="application/atom+xml" href="https://cfmayer.github.io/ai-tips-watch/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/"/>
   <id>https://cfmayer.github.io/ai-tips-watch/</id>
-  <updated>2026-11-29T05:06:26-07:00</updated>
+  <updated>2026-11-30T05:05:20-07:00</updated>
   <author><name>Grok Bot Tips Watch</name></author>
+  <entry>
+    <title>Prompting › Steering &amp; context: Sprinkle &quot;empirically&quot; into your prompts</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2127183911050690606"/>
+    <link rel="related" href="https://x.com/poteto/status/2127183911050690606"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2127183911050690606</id>
+    <published>2026-11-29T23:32:20.000Z</published>
+    <updated>2026-11-30T05:05:20-07:00</updated>
+    <author><name>@poteto</name></author>
+    <category term="edition-2026-11-30"/>
+    <summary>• Sprinkle &quot;empirically&quot; into your prompts: poteto calls it a cheat code: add &quot;empirical(ly)&quot; to prompts, for example &quot;be empirical&quot; or &quot;prove empirically&quot;, to push the agent toward evidence-backed work. (Source: https://x.com/poteto/status/2127183911050690606)</summary>
+  </entry>
+  <entry>
+    <title>Code quality › API design: LibraryBench: agents reinvent libraries instead of installing them (clip)</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2127130475567391070"/>
+    <link rel="related" href="https://x.com/dexhorthy/status/2127130475567391070"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2127130475567391070</id>
+    <published>2026-11-29T20:00:00.000Z</published>
+    <updated>2026-11-30T05:05:20-07:00</updated>
+    <author><name>@dexhorthy</name></author>
+    <category term="edition-2026-11-30"/>
+    <summary>26-second clip shared by Dex Horthy on a finding from @GOrlanski&#x27;s new LibraryBench (same lab as SlopCodeBench): agents avoid installing libraries, rewrite them from scratch even when told to use one, and when they design libraries they copy the names and shapes of mainstream ones without making them more usable. The thread links the full conversation: https://youtu.be/3WSxv4vzLhM
+• 0:14 Agent-designed libraries copy mainstream shapes without adding usability: LibraryBench found that agents often reinvent functionality instead of installing a library, and when they do build one they roughly reproduce a mainstream library&#x27;s names and structure in a custom implementation without making it any more usable. When an agent proposes a hand-rolled library, ask whether an existing dependency already does the job. (Source: https://x.com/dexhorthy/status/2127130475567391070)</summary>
+  </entry>
+  <entry>
+    <title>Grok Bot › Links &amp; docs: Find a bot&#x27;s pages and files in the Library</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2127085274077561184"/>
+    <link rel="related" href="https://x.com/Baconbrix/status/2127085274077561184"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2127085274077561184</id>
+    <published>2026-11-29T17:00:23.000Z</published>
+    <updated>2026-11-30T05:05:20-07:00</updated>
+    <author><name>@Baconbrix</name></author>
+    <category term="edition-2026-11-30"/>
+    <summary>• Find a bot&#x27;s pages and files in the Library: Instead of scrolling back through a chat to find a bot&#x27;s pages, open the Library page: it has tabs for All, Pages, Media, Links and Files, search, sorting, and stars to pin favorites. (Source: https://x.com/Baconbrix/status/2127085274077561184)</summary>
+  </entry>
   <entry>
     <title>Grok Bot › Connectors &amp; apps: Use every Grok Bot client; they can remote-control each other</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2126904733655019585"/>
@@ -711,39 +745,5 @@
     <author><name>@mattpocockuk</name></author>
     <category term="edition-2026-11-21"/>
     <summary>• ADRs stop agents re-suggesting explored avenues: ADRs keep agents from repeatedly recommending approaches you&#x27;ve already explored, and let them see the history of surprising decisions after you hand the system off. (Source: https://x.com/mattpocockuk/status/2123860812607758629)</summary>
-  </entry>
-  <entry>
-    <title>Workflows › Remixable software: voiced: open-source dictation, remixed by prompt</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2123825984231362902"/>
-    <link rel="related" href="https://x.com/ericzakariasson/status/2123825984231362902"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2123825984231362902</id>
-    <published>2026-11-20T17:09:08Z</published>
-    <updated>2026-11-21T05:20:00-07:00</updated>
-    <author><name>@ericzakariasson</name></author>
-    <category term="edition-2026-11-21"/>
-    <summary>18-second demo: one voiced dictation pill is forked again and again by prompt into an orb, a green terminal, a VU meter, a pirate-voice cleanup and more.
-• 0:00 Fork-and-remix prompt for voiced: voiced (github.com/ericzakariasson/voiced) is an open-source dictation and voice-prompting tool powered by Grok voice. To customize it, prompt your agent: &quot;Fork Voiced, read AGENTS.md at its root and follow its first run section, then make this change: …&quot; (e.g. make the pill hot pink, or make the cleanup talk like a pirate). (Source: https://x.com/ericzakariasson/status/2123825984231362902)</summary>
-  </entry>
-  <entry>
-    <title>Agent skills &amp; setup › Skill packs &amp; updates: pstack updates itself; rerun /setup-pstack to change routing</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2123824683862855898"/>
-    <link rel="related" href="https://x.com/poteto/status/2123824683862855898"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2123824683862855898</id>
-    <published>2026-11-20T17:03:58Z</published>
-    <updated>2026-11-21T05:20:00-07:00</updated>
-    <author><name>@poteto</name></author>
-    <category term="edition-2026-11-21"/>
-    <summary>• pstack updates itself; rerun /setup-pstack to change routing: pstack v0.15.46 prunes its skills to be much shorter and adds Gemini 4 Neon as a panel reviewer. It auto-updates for Grok Bot and Cursor users; to change which models handle which role, run /setup-pstack again. (Source: https://x.com/poteto/status/2123824683862855898)</summary>
-  </entry>
-  <entry>
-    <title>Agent skills &amp; setup › Alignment &amp; domain docs: Only document what won&#x27;t churn</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2123816567259697401"/>
-    <link rel="related" href="https://x.com/dexhorthy/status/2123816567259697401"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2123816567259697401</id>
-    <published>2026-11-20T16:31:42Z</published>
-    <updated>2026-11-21T05:20:00-07:00</updated>
-    <author><name>@dexhorthy</name></author>
-    <category term="edition-2026-11-21"/>
-    <summary>• Only document what won&#x27;t churn: Low-granularity docs that rarely change (high-level system architecture, one sentence on each package&#x27;s role) are safe; beyond that, keeping a second copy of the truth tends to slow agents and humans down. Agents that fight doc drift for you have rarely been worth the trouble over a couple of months. (Source: https://x.com/dexhorthy/status/2123816567259697401)</summary>
   </entry>
 </feed>
