@@ -6,7 +6,7 @@
   "scope_short": "Grok Bot, Cursor, agent skills, prompting and AI coding workflows",
   "scope_about": "Grok Bot and other AI tools (coding agents, Cursor, Claude Code, Codex, agent skills, prompting and workflows)"
  },
- "last_run": "2026-11-30T05:05:20-07:00",
+ "last_run": "2026-12-01T05:05:53-07:00",
  "window": {
   "start": "2026-11-12",
   "end": "2026-11-19"
@@ -131,6 +131,14 @@
    "window": "2026-11-29T12:05:00Z/2026-11-30T12:05:00Z",
    "tips_added": 3,
    "sources_added": 3,
+   "source_summaries_updated": 0
+  },
+  {
+   "at": "2026-12-01T05:05:53-07:00",
+   "edition": "2026-12-01",
+   "window": "2026-11-30T12:05:00Z/2026-12-01T12:05:00Z",
+   "tips_added": 28,
+   "sources_added": 10,
    "source_summaries_updated": 0
   }
  ],
@@ -5147,6 +5155,587 @@
    "credit": "Replying to @sregg's request for a place to see each bot's pages",
    "added_at": "2026-11-30T05:05:20-07:00",
    "edition": "2026-11-30"
+  },
+  {
+   "id": "x-2127458558119706729-coordinator",
+   "source_id": "x-2127458558119706729",
+   "author": "ericzakariasson",
+   "source_url": "https://x.com/ericzakariasson/status/2127458558119706729",
+   "source_type": "post",
+   "posted_at": "2026-11-30T17:43:41.000Z",
+   "date": "2026-11-30",
+   "topic": "Grok Bot",
+   "subcategory": "Teams & delegation",
+   "title": "Use one coordinator bot instead of a group chat",
+   "tags": [
+    "group chats",
+    "usage",
+    "coordination",
+    "multi-bot"
+   ],
+   "tip": "Group chats burn through usage because every bot in the room reads every message. Pick one main bot as your coordinator and ask it to hand tasks to your specialist bots directly, so only the bots needed for the job wake up.",
+   "added_at": "2026-12-01T05:05:53-07:00",
+   "edition": "2026-12-01"
+  },
+  {
+   "id": "x-2127458558119706729-shared-state",
+   "source_id": "x-2127458558119706729",
+   "author": "ericzakariasson",
+   "source_url": "https://x.com/ericzakariasson/status/2127458558119706729",
+   "source_type": "post",
+   "posted_at": "2026-11-30T17:43:41.000Z",
+   "date": "2026-11-30",
+   "topic": "Grok Bot",
+   "subcategory": "Teams & delegation",
+   "title": "Keep shared rules in skills and shared state in a file",
+   "tags": [
+    "skills",
+    "shared state",
+    "box",
+    "multi-bot"
+   ],
+   "tip": "Turn standing rules into skills (just ask the bot to create them) and keep shared project state in a file on your bot computer. All your bots share the same computer, so they stay in sync without you repeating yourself across chats.",
+   "added_at": "2026-12-01T05:05:53-07:00",
+   "edition": "2026-12-01"
+  },
+  {
+   "id": "x-2127458558119706729-slack",
+   "source_id": "x-2127458558119706729",
+   "author": "ericzakariasson",
+   "source_url": "https://x.com/ericzakariasson/status/2127458558119706729",
+   "source_type": "post",
+   "posted_at": "2026-11-30T17:43:41.000Z",
+   "date": "2026-11-30",
+   "topic": "Grok Bot",
+   "subcategory": "Teams & delegation",
+   "title": "Want a shared room? Use a Slack or Teams channel",
+   "tags": [
+    "slack",
+    "teams",
+    "group chats"
+   ],
+   "tip": "If you still want a shared room where you can watch bots and teammates work together, add your bots to a Slack or Teams channel instead of a Grok Bot group chat.",
+   "added_at": "2026-12-01T05:05:53-07:00",
+   "edition": "2026-12-01"
+  },
+  {
+   "id": "x-2127474814063645003-swarm",
+   "source_id": "x-2127474814063645003",
+   "author": "poteto",
+   "source_url": "https://x.com/poteto/status/2127474814063645003",
+   "source_type": "post",
+   "posted_at": "2026-11-30T18:48:16.000Z",
+   "date": "2026-11-30",
+   "topic": "Workflows",
+   "subcategory": "Delegation & agent teams",
+   "title": "Prototype a rewrite with a swarm of agents, then bring in the team",
+   "tags": [
+    "rewrite",
+    "projects",
+    "swarm",
+    "multiplayer"
+   ],
+   "tip": "@paulr_co spun up a swarm of agents in Projects to build a proof of concept of the rewrite by himself. Because it reused the same client framework Grok Bot is built on (dune), the agents could rewrite everything on solid agent-ready foundations; it took about 6 weeks from start to full parity, with the rest of the team joining through multiplayer Projects for parity and polish.",
+   "added_at": "2026-12-01T05:05:53-07:00",
+   "edition": "2026-12-01"
+  },
+  {
+   "id": "x-2127626859857002670",
+   "source_id": "x-2127474814063645003",
+   "author": "poteto",
+   "source_url": "https://x.com/poteto/status/2127626859857002670",
+   "source_type": "post",
+   "posted_at": "2026-12-01T04:52:27.000Z",
+   "date": "2026-12-01",
+   "topic": "Workflows",
+   "subcategory": "Delegation & agent teams",
+   "title": "Run a big rewrite in one multiplayer Project",
+   "tags": [
+    "projects",
+    "multiplayer",
+    "collaboration"
+   ],
+   "tip": "The Grok Build rewrite was almost all done in a single multiplayer Project with about 30 people collaborating.",
+   "credit": "Quoting @paulr_co",
+   "added_at": "2026-12-01T05:05:53-07:00",
+   "edition": "2026-12-01"
+  },
+  {
+   "id": "x-2127474814063645003-launch",
+   "source_id": "x-2127474814063645003",
+   "author": "poteto",
+   "source_url": "https://x.com/poteto/status/2127474814063645003",
+   "source_type": "post",
+   "posted_at": "2026-11-30T18:48:16.000Z",
+   "date": "2026-11-30",
+   "topic": "Cursor",
+   "subcategory": "Announcements",
+   "title": "Cursor is now Grok Build, rewritten from scratch",
+   "tags": [
+    "grok build",
+    "rebrand",
+    "performance"
+   ],
+   "tip": "Cursor became Grok Build and was rewritten from scratch; the announcement says it is 3-10x faster and uses less memory.",
+   "credit": "Quoting @build",
+   "added_at": "2026-12-01T05:05:53-07:00",
+   "edition": "2026-12-01"
+  },
+  {
+   "id": "x-2127525487660683349",
+   "source_id": "x-2127525487660683349",
+   "author": "poteto",
+   "source_url": "https://x.com/poteto/status/2127525487660683349",
+   "source_type": "post",
+   "posted_at": "2026-11-30T22:09:38.000Z",
+   "date": "2026-11-30",
+   "topic": "Workflows",
+   "subcategory": "Delegation & agent teams",
+   "title": "Read High Output Management to manage agents better",
+   "tags": [
+    "management",
+    "delegation",
+    "books"
+   ],
+   "tip": "poteto: you can learn a lot about managing agents by reading High Output Management.",
+   "credit": "Quoting @lennysan's list of most-recommended books",
+   "added_at": "2026-12-01T05:05:53-07:00",
+   "edition": "2026-12-01"
+  },
+  {
+   "id": "x-2127593648540066143",
+   "source_id": "x-2127593648540066143",
+   "author": "ccheever",
+   "source_url": "https://x.com/ccheever/status/2127593648540066143",
+   "source_type": "post",
+   "posted_at": "2026-12-01T02:40:29.000Z",
+   "date": "2026-12-01",
+   "topic": "Models & evaluation",
+   "subcategory": "Model picks",
+   "title": "Simplest model routing: let the agent pick per task",
+   "tags": [
+    "model routing",
+    "prompting"
+   ],
+   "tip": "Charlie Cheever's model routing is ad hoc prompting: \"Pick whatever model you think would be the best for each task between ...\" followed by a list of models. He admits it's not sophisticated and has no feedback loop to tell whether the right model was chosen.",
+   "added_at": "2026-12-01T05:05:53-07:00",
+   "edition": "2026-12-01"
+  },
+  {
+   "id": "x-2127530567776530912",
+   "source_id": "x-2127530567776530912",
+   "author": "ccheever",
+   "source_url": "https://x.com/ccheever/status/2127530567776530912",
+   "source_type": "post",
+   "posted_at": "2026-11-30T22:29:49.000Z",
+   "date": "2026-11-30",
+   "topic": "Code quality",
+   "subcategory": "API design",
+   "title": "Teach agents a new language with on-demand error messages",
+   "tags": [
+    "languages",
+    "error messages",
+    "training gap"
+   ],
+   "tip": "Agents can learn a language that isn't in their training data if you're thoughtful about it. Building Contract, an agent-native way to describe UIs and state, Charlie found that error messages that teach on demand were the most helpful technique.",
+   "added_at": "2026-12-01T05:05:53-07:00",
+   "edition": "2026-12-01"
+  },
+  {
+   "id": "x-2127462668659261796-6",
+   "source_id": "x-2127462668659261796",
+   "author": "dexhorthy",
+   "source_url": "https://x.com/dexhorthy/status/2127462668659261796",
+   "source_type": "video",
+   "posted_at": "2026-11-30T18:00:01.000Z",
+   "date": "2026-11-30",
+   "topic": "Code quality",
+   "subcategory": "Review & judgment",
+   "title": "Judge unreviewed output by the outcome, not by looks",
+   "tags": [
+    "slop",
+    "review",
+    "maintainability"
+   ],
+   "tip": "Slop, or unreviewed output, isn't always bad. It's bad when it undermines the goal: a usable product, a maintainable system, or saving time and energy. Code that is bad for humans but fine for agents can be acceptable if you can keep building on it.",
+   "video_timestamp": "0:06",
+   "added_at": "2026-12-01T05:05:53-07:00",
+   "edition": "2026-12-01"
+  },
+  {
+   "id": "x-2127462668659261796-25",
+   "source_id": "x-2127462668659261796",
+   "author": "dexhorthy",
+   "source_url": "https://x.com/dexhorthy/status/2127462668659261796",
+   "source_type": "video",
+   "posted_at": "2026-11-30T18:00:01.000Z",
+   "date": "2026-11-30",
+   "topic": "Code quality",
+   "subcategory": "Review & judgment",
+   "title": "Human code smells also trip up agents",
+   "tags": [
+    "slop",
+    "slopcodebench",
+    "code smells"
+   ],
+   "tip": "SlopCodeBench data suggests the patterns humans find hard to maintain are the same ones that challenge models maintaining complex systems, so trust your sense of what's messy: if it's bad for people, it's probably bad for agents too.",
+   "video_timestamp": "0:25",
+   "added_at": "2026-12-01T05:05:53-07:00",
+   "edition": "2026-12-01"
+  },
+  {
+   "id": "x-2127507969290195366-50",
+   "source_id": "x-2127507969290195366",
+   "author": "dexhorthy",
+   "source_url": "https://x.com/dexhorthy/status/2127507969290195366",
+   "source_type": "video",
+   "posted_at": "2026-11-30T21:00:01.000Z",
+   "date": "2026-11-30",
+   "topic": "Workflows",
+   "subcategory": "Delegation & agent teams",
+   "title": "Give yourself review work while subagents run",
+   "tags": [
+    "orchestrator",
+    "subagents",
+    "focus"
+   ],
+   "tip": "While subagents work, ask the orchestrator to show you code that looks suspicious or matters for the design, and read it yourself. It gives you something useful to do in the downtime so you don't drift into multitasking.",
+   "video_timestamp": "0:50",
+   "added_at": "2026-12-01T05:05:53-07:00",
+   "edition": "2026-12-01"
+  },
+  {
+   "id": "x-2127507969290195366-206",
+   "source_id": "x-2127507969290195366",
+   "author": "dexhorthy",
+   "source_url": "https://x.com/dexhorthy/status/2127507969290195366",
+   "source_type": "video",
+   "posted_at": "2026-11-30T21:00:01.000Z",
+   "date": "2026-11-30",
+   "topic": "Workflows",
+   "subcategory": "Delegation & agent teams",
+   "title": "Drive every task from one main orchestrator thread",
+   "tags": [
+    "orchestrator",
+    "subagents",
+    "main thread"
+   ],
+   "tip": "Dump everything into one main chat thread and let it drive each task by spawning subagents. About 80% of the chatting stays with the orchestrator so it keeps the overall status; if a decision needs more than two back-and-forths, spin it out into a side task.",
+   "video_timestamp": "3:26",
+   "added_at": "2026-12-01T05:05:53-07:00",
+   "edition": "2026-12-01"
+  },
+  {
+   "id": "x-2127507969290195366-700",
+   "source_id": "x-2127507969290195366",
+   "author": "dexhorthy",
+   "source_url": "https://x.com/dexhorthy/status/2127507969290195366",
+   "source_type": "video",
+   "posted_at": "2026-11-30T21:00:01.000Z",
+   "date": "2026-11-30",
+   "topic": "Prompting",
+   "subcategory": "Steering & context",
+   "title": "Steer newer models away from tables",
+   "tags": [
+    "formatting",
+    "output",
+    "tables"
+   ],
+   "tip": "Newer models love tables, but they're an awkward format to read. Steer the model to use them less and write denser, linear output instead.",
+   "video_timestamp": "11:40",
+   "added_at": "2026-12-01T05:05:53-07:00",
+   "edition": "2026-12-01"
+  },
+  {
+   "id": "x-2127507969290195366-1094",
+   "source_id": "x-2127507969290195366",
+   "author": "dexhorthy",
+   "source_url": "https://x.com/dexhorthy/status/2127507969290195366",
+   "source_type": "video",
+   "posted_at": "2026-11-30T21:00:01.000Z",
+   "date": "2026-11-30",
+   "topic": "Code quality",
+   "subcategory": "Review & judgment",
+   "title": "Push back on slop early and kindly",
+   "tags": [
+    "slop",
+    "team",
+    "review"
+   ],
+   "tip": "The more slop flies around a team, the more people lose the will to fight it and stop reviewing. If someone sends you slop, tell them kindly and ask them to fix it.",
+   "video_timestamp": "18:14",
+   "added_at": "2026-12-01T05:05:53-07:00",
+   "edition": "2026-12-01"
+  },
+  {
+   "id": "x-2127507969290195366-1241",
+   "source_id": "x-2127507969290195366",
+   "author": "dexhorthy",
+   "source_url": "https://x.com/dexhorthy/status/2127507969290195366",
+   "source_type": "video",
+   "posted_at": "2026-11-30T21:00:01.000Z",
+   "date": "2026-11-30",
+   "topic": "Testing & verification",
+   "subcategory": "Code review agents",
+   "title": "Let low-risk agent PRs merge without human review",
+   "tags": [
+    "auto-merge",
+    "review",
+    "risk"
+   ],
+   "tip": "Define criteria for agent PRs that don't need a human (for example, small and not touching core logic). If a PR meets them and passes automated review, it is eligible to merge without human review, so you ship faster.",
+   "video_timestamp": "20:41",
+   "added_at": "2026-12-01T05:05:53-07:00",
+   "edition": "2026-12-01"
+  },
+  {
+   "id": "x-2127507969290195366-1324",
+   "source_id": "x-2127507969290195366",
+   "author": "dexhorthy",
+   "source_url": "https://x.com/dexhorthy/status/2127507969290195366",
+   "source_type": "video",
+   "posted_at": "2026-11-30T21:00:01.000Z",
+   "date": "2026-11-30",
+   "topic": "Agent skills & setup",
+   "subcategory": "Harnesses & tools",
+   "title": "Inject instructions as user messages, not tool output",
+   "tags": [
+    "skills",
+    "instructions",
+    "context"
+   ],
+   "tip": "Models are tuned to follow instructions in user messages, so instructions injected as a user message get followed more closely than the same text returned as tool-call content.",
+   "video_timestamp": "22:04",
+   "added_at": "2026-12-01T05:05:53-07:00",
+   "edition": "2026-12-01"
+  },
+  {
+   "id": "x-2127507969290195366-1490",
+   "source_id": "x-2127507969290195366",
+   "author": "dexhorthy",
+   "source_url": "https://x.com/dexhorthy/status/2127507969290195366",
+   "source_type": "video",
+   "posted_at": "2026-11-30T21:00:01.000Z",
+   "date": "2026-11-30",
+   "topic": "Workflows",
+   "subcategory": "Planning & process",
+   "title": "Slice agent work into small PRs with full context",
+   "tags": [
+    "pull requests",
+    "review",
+    "slicing"
+   ],
+   "tip": "Make PRs as small as possible: a 4k-line PR takes far longer to merge than ten 400-line PRs. Have each PR description explain what goes into it and how it fits into the larger change.",
+   "video_timestamp": "24:50",
+   "added_at": "2026-12-01T05:05:53-07:00",
+   "edition": "2026-12-01"
+  },
+  {
+   "id": "x-2127507969290195366-2010",
+   "source_id": "x-2127507969290195366",
+   "author": "dexhorthy",
+   "source_url": "https://x.com/dexhorthy/status/2127507969290195366",
+   "source_type": "video",
+   "posted_at": "2026-11-30T21:00:01.000Z",
+   "date": "2026-11-30",
+   "topic": "Agent skills & setup",
+   "subcategory": "Skill packs & updates",
+   "title": "Use a skill without installing it",
+   "tags": [
+    "skills",
+    "install",
+    "repos"
+   ],
+   "tip": "You don't always need to install a skill: tell the agent to clone the repo, read the skill file and do what it says.",
+   "video_timestamp": "33:30",
+   "added_at": "2026-12-01T05:05:53-07:00",
+   "edition": "2026-12-01"
+  },
+  {
+   "id": "x-2127507969290195366-3001",
+   "source_id": "x-2127507969290195366",
+   "author": "dexhorthy",
+   "source_url": "https://x.com/dexhorthy/status/2127507969290195366",
+   "source_type": "video",
+   "posted_at": "2026-11-30T21:00:01.000Z",
+   "date": "2026-11-30",
+   "topic": "Workflows",
+   "subcategory": "Planning & process",
+   "title": "Have the agent write the plan with default decisions filled in",
+   "tags": [
+    "planning",
+    "plan doc",
+    "decisions"
+   ],
+   "tip": "Instead of an interview phase, have the model write the whole plan doc with every decision already made using its default recommendation, then correct only what you disagree with. Changing one decision is treated as accepting the ones before it and invalidating everything after it.",
+   "video_timestamp": "50:01",
+   "added_at": "2026-12-01T05:05:53-07:00",
+   "edition": "2026-12-01"
+  },
+  {
+   "id": "x-2127507969290195366-3496",
+   "source_id": "x-2127507969290195366",
+   "author": "dexhorthy",
+   "source_url": "https://x.com/dexhorthy/status/2127507969290195366",
+   "source_type": "video",
+   "posted_at": "2026-11-30T21:00:01.000Z",
+   "date": "2026-11-30",
+   "topic": "Prompting",
+   "subcategory": "Steering & context",
+   "title": "Adopt the phrasing that works",
+   "tags": [
+    "prompting",
+    "steering",
+    "habits"
+   ],
+   "tip": "When you have to steer the model and find a phrasing that works better, switch to using that phrasing every time yourself, rather than building more harness to force the behavior.",
+   "video_timestamp": "58:16",
+   "added_at": "2026-12-01T05:05:53-07:00",
+   "edition": "2026-12-01"
+  },
+  {
+   "id": "x-2127507969290195366-rpi",
+   "source_id": "x-2127507969290195366",
+   "author": "dexhorthy",
+   "source_url": "https://x.com/dexhorthy/status/2127507969290195366",
+   "source_type": "video",
+   "posted_at": "2026-11-30T21:00:01.000Z",
+   "date": "2026-11-30",
+   "topic": "Agent skills & setup",
+   "subcategory": "Skill packs & updates",
+   "title": "Install the next-gen /rpi skill",
+   "tags": [
+    "rpi",
+    "humanlayer",
+    "research",
+    "planning"
+   ],
+   "tip": "The next-gen /rpi skill for research, planning and the rest of the QRSPI flow installs with: npx skills add humanlayer/skills --skill rpi",
+   "added_at": "2026-12-01T05:05:53-07:00",
+   "edition": "2026-12-01"
+  },
+  {
+   "id": "x-2127594278147018989",
+   "source_id": "x-2127507969290195366",
+   "author": "dexhorthy",
+   "source_url": "https://x.com/dexhorthy/status/2127594278147018989",
+   "source_type": "post",
+   "posted_at": "2026-12-01T02:42:59.000Z",
+   "date": "2026-12-01",
+   "topic": "Agent skills & setup",
+   "subcategory": "Skill packs & updates",
+   "title": "A monolithic instruction bundle doesn't mean reading every file",
+   "tags": [
+    "instruction bundles",
+    "skills",
+    "context"
+   ],
+   "tip": "Asked whether one big instruction bundle floods context, Dex says the agent doesn't read every file: they're skill references, and each file points to a few others.",
+   "added_at": "2026-12-01T05:05:53-07:00",
+   "edition": "2026-12-01"
+  },
+  {
+   "id": "x-2127417378174845123",
+   "source_id": "x-2127417378174845123",
+   "author": "zachlloydtweets",
+   "source_url": "https://x.com/zachlloydtweets/status/2127417378174845123",
+   "source_type": "post",
+   "posted_at": "2026-11-30T15:00:03.000Z",
+   "date": "2026-11-30",
+   "topic": "Software factories",
+   "subcategory": "Measurement & improvement",
+   "title": "Engineer your agents like infrastructure",
+   "tags": [
+    "factory engineering",
+    "measurement",
+    "benchmarks"
+   ],
+   "tip": "Treat your system of coding agents like infrastructure: define the workflow in code, record what happens, evaluate the output, benchmark changes and feed what you learn back in. Ask whether agents produce good changes, what each PR costs, where they repeat mistakes, and whether a workflow change actually improves results on your own codebase.",
+   "added_at": "2026-12-01T05:05:53-07:00",
+   "edition": "2026-12-01"
+  },
+  {
+   "id": "x-2127520361696608681-11",
+   "source_id": "x-2127520361696608681",
+   "author": "zachlloydtweets",
+   "source_url": "https://x.com/zachlloydtweets/status/2127520361696608681",
+   "source_type": "video",
+   "posted_at": "2026-11-30T21:49:16.000Z",
+   "date": "2026-11-30",
+   "topic": "Models & evaluation",
+   "subcategory": "Benchmarking & evaluation",
+   "title": "Benchmark harnesses with the model held fixed",
+   "tags": [
+    "harnesses",
+    "benchmarks",
+    "pareto"
+   ],
+   "tip": "To see how much the harness matters, keep the model fixed and vary only the harness on your own tasks. Don't assume a model lab's own harness is the best way to use its model; in Warp's run it wasn't.",
+   "video_timestamp": "1:07",
+   "added_at": "2026-12-01T05:05:53-07:00",
+   "edition": "2026-12-01"
+  },
+  {
+   "id": "x-2127520361696608681-147",
+   "source_id": "x-2127520361696608681",
+   "author": "zachlloydtweets",
+   "source_url": "https://x.com/zachlloydtweets/status/2127520361696608681",
+   "source_type": "video",
+   "posted_at": "2026-11-30T21:49:16.000Z",
+   "date": "2026-11-30",
+   "topic": "Software factories",
+   "subcategory": "Architecture & orchestration",
+   "title": "Route workflow stages to different harnesses",
+   "tags": [
+    "harness routing",
+    "workflow",
+    "cost"
+   ],
+   "tip": "Use benchmark results for harness routing, not just model routing: in a factory workflow, send stages where cost matters to the most efficient harness and stages where quality matters, such as code review, to the most correct one.",
+   "video_timestamp": "2:27",
+   "added_at": "2026-12-01T05:05:53-07:00",
+   "edition": "2026-12-01"
+  },
+  {
+   "id": "x-2127563561908187603",
+   "source_id": "x-2127563561908187603",
+   "author": "Baconbrix",
+   "source_url": "https://x.com/Baconbrix/status/2127563561908187603",
+   "source_type": "post",
+   "posted_at": "2026-12-01T00:40:56.000Z",
+   "date": "2026-12-01",
+   "topic": "Grok Bot",
+   "subcategory": "Connectors & apps",
+   "title": "Have Grok Bot walk you through a 3D print and send it to the printer",
+   "tags": [
+    "3d printing",
+    "diagrams",
+    "devices"
+   ],
+   "tip": "Evan Bacon asked Grok Bot to 3D print custom keycaps: it built interactive 3D diagrams in the app to walk him through the process, then sent the job to his printer.",
+   "added_at": "2026-12-01T05:05:53-07:00",
+   "edition": "2026-12-01"
+  },
+  {
+   "id": "x-2127570100660359247",
+   "source_id": "x-2127563561908187603",
+   "author": "Baconbrix",
+   "source_url": "https://x.com/Baconbrix/status/2127570100660359247",
+   "source_type": "post",
+   "posted_at": "2026-12-01T01:06:54.000Z",
+   "date": "2026-12-01",
+   "topic": "Grok Bot",
+   "subcategory": "Connectors & apps",
+   "title": "Put Grok Bot desktop on a spare machine with your tools",
+   "tags": [
+    "desktop",
+    "remote control",
+    "blender",
+    "local tools"
+   ],
+   "tip": "Evan runs a Mac mini with the Grok Bot desktop app and Blender installed. Grok Bot can remote-control any of your devices and use local tools automatically.",
+   "added_at": "2026-12-01T05:05:53-07:00",
+   "edition": "2026-12-01"
   }
  ],
  "sources": [
@@ -6714,6 +7303,126 @@
    "date": "2026-11-29",
    "added_at": "2026-11-30T05:05:20-07:00",
    "edition": "2026-11-30"
+  },
+  {
+   "id": "x-2127458558119706729",
+   "type": "post",
+   "title": "Grok Bot group chats are going read-only: how to migrate",
+   "author": "ericzakariasson",
+   "url": "https://x.com/ericzakariasson/status/2127458558119706729",
+   "date": "2026-11-30",
+   "summary": "Eric Zakariasson on why Grok Bot group chats are going read-only (every bot in the room reads every message, which burns usage) and how to move to a coordinator bot. A follow-up (https://x.com/ericzakariasson/status/2127467315360825508) says the switch was reverted for now to build a proper migration flow; the exact date isn't set, but expect it within a week.",
+   "added_at": "2026-12-01T05:05:53-07:00",
+   "edition": "2026-12-01"
+  },
+  {
+   "id": "x-2127474814063645003",
+   "type": "post",
+   "title": "How the Grok Build team rewrote Cursor from scratch with agents",
+   "author": "poteto",
+   "url": "https://x.com/poteto/status/2127474814063645003",
+   "date": "2026-11-30",
+   "summary": "poteto on the rewrite behind the Cursor-to-Grok Build launch (quoting https://x.com/build/status/2127470300136964424), plus a follow-up quoting @paulr_co's stats post (https://x.com/paulr_co/status/2127618643630706848).",
+   "added_at": "2026-12-01T05:05:53-07:00",
+   "edition": "2026-12-01"
+  },
+  {
+   "id": "x-2127525487660683349",
+   "type": "post",
+   "title": null,
+   "author": "poteto",
+   "url": "https://x.com/poteto/status/2127525487660683349",
+   "date": "2026-11-30",
+   "added_at": "2026-12-01T05:05:53-07:00",
+   "edition": "2026-12-01"
+  },
+  {
+   "id": "x-2127593648540066143",
+   "type": "post",
+   "title": null,
+   "author": "ccheever",
+   "url": "https://x.com/ccheever/status/2127593648540066143",
+   "date": "2026-12-01",
+   "added_at": "2026-12-01T05:05:53-07:00",
+   "edition": "2026-12-01"
+  },
+  {
+   "id": "x-2127530567776530912",
+   "type": "post",
+   "title": null,
+   "author": "ccheever",
+   "url": "https://x.com/ccheever/status/2127530567776530912",
+   "date": "2026-11-30",
+   "added_at": "2026-12-01T05:05:53-07:00",
+   "edition": "2026-12-01"
+  },
+  {
+   "id": "x-2127462668659261796",
+   "type": "video",
+   "title": "Slop is only bad when it undermines the outcome (clip)",
+   "author": "dexhorthy",
+   "url": "https://x.com/dexhorthy/status/2127462668659261796",
+   "date": "2026-11-30",
+   "duration_s": 39,
+   "summary_status": "done",
+   "has_local_copy": true,
+   "has_transcript": false,
+   "summary": "39-second clip of Dex Horthy on when \"slop\" (unreviewed output) matters, citing SlopCodeBench from @GOrlanski at UW Madison. Full conversation: https://youtu.be/3WSxv4vzLhM",
+   "note": "Watched the X upload. A briefly shown results page was too small to read reliably, so nothing from it was published.",
+   "added_at": "2026-12-01T05:05:53-07:00",
+   "edition": "2026-12-01"
+  },
+  {
+   "id": "x-2127507969290195366",
+   "type": "video",
+   "title": "AI That Works: agentic coding workflows for the new model generation",
+   "author": "dexhorthy",
+   "url": "https://x.com/dexhorthy/status/2127507969290195366",
+   "date": "2026-11-30",
+   "duration_s": 3606,
+   "summary_status": "done",
+   "has_local_copy": true,
+   "has_transcript": false,
+   "summary": "60-minute AI That Works episode with Dex Horthy and @vaibcode: running everything through an orchestrator thread over subagents, rewriting skill files and AGENTS.md for each model generation, output formatting, the next-gen /rpi skill, moving from skill packs to monolithic instruction bundles, small PRs and plan docs. Also on YouTube: https://youtu.be/a3T9Du5rOvo",
+   "note": "Watched a re-encoded copy of the X upload. Project and people names shown on screen were not published because they could not be verified.",
+   "added_at": "2026-12-01T05:05:53-07:00",
+   "edition": "2026-12-01"
+  },
+  {
+   "id": "x-2127417378174845123",
+   "type": "post",
+   "title": "Factory engineering: engineer your agents like infrastructure",
+   "author": "zachlloydtweets",
+   "url": "https://x.com/zachlloydtweets/status/2127417378174845123",
+   "date": "2026-11-30",
+   "added_at": "2026-12-01T05:05:53-07:00",
+   "edition": "2026-12-01"
+  },
+  {
+   "id": "x-2127520361696608681",
+   "type": "video",
+   "title": "Benchmarking harnesses with the same model",
+   "author": "zachlloydtweets",
+   "url": "https://x.com/zachlloydtweets/status/2127520361696608681",
+   "date": "2026-11-30",
+   "duration_s": 186,
+   "summary_status": "done",
+   "has_local_copy": true,
+   "has_transcript": false,
+   "summary": "Zach Lloyd demos a benchmark that runs Pi, Warp and Claude Code with the same model on the same internal tasks and skills: Pi was most efficient, Warp most correct, and Claude Code was not on the Pareto curve. He says this isn't a general claim; the point is to test harnesses on your own data.",
+   "note": "Watched the X upload. Cost and correctness figures on screen were not published.",
+   "added_at": "2026-12-01T05:05:53-07:00",
+   "edition": "2026-12-01"
+  },
+  {
+   "id": "x-2127563561908187603",
+   "type": "post",
+   "title": "Grok Bot designs and 3D prints custom keycaps",
+   "author": "Baconbrix",
+   "url": "https://x.com/Baconbrix/status/2127563561908187603",
+   "date": "2026-12-01",
+   "added_at": "2026-12-01T05:05:53-07:00",
+   "edition": "2026-12-01"
   }
  ],
  "schema_version": 2

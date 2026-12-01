@@ -5,8 +5,141 @@
   <link rel="self" type="application/atom+xml" href="https://cfmayer.github.io/ai-tips-watch/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/"/>
   <id>https://cfmayer.github.io/ai-tips-watch/</id>
-  <updated>2026-11-30T05:05:20-07:00</updated>
+  <updated>2026-12-01T05:05:53-07:00</updated>
   <author><name>Grok Bot Tips Watch</name></author>
+  <entry>
+    <title>Workflows › Delegation &amp; agent teams: How the Grok Build team rewrote Cursor from scratch with agents</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2127474814063645003"/>
+    <link rel="related" href="https://x.com/poteto/status/2127474814063645003"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2127474814063645003</id>
+    <published>2026-11-30T18:48:16.000Z</published>
+    <updated>2026-12-01T05:05:53-07:00</updated>
+    <author><name>@poteto</name></author>
+    <category term="edition-2026-12-01"/>
+    <summary>poteto on the rewrite behind the Cursor-to-Grok Build launch (quoting https://x.com/build/status/2127470300136964424), plus a follow-up quoting @paulr_co&#x27;s stats post (https://x.com/paulr_co/status/2127618643630706848).
+• Prototype a rewrite with a swarm of agents, then bring in the team: @paulr_co spun up a swarm of agents in Projects to build a proof of concept of the rewrite by himself. Because it reused the same client framework Grok Bot is built on (dune), the agents could rewrite everything on solid agent-ready foundations; it took about 6 weeks from start to full parity, with the rest of the team joining through multiplayer Projects for parity and polish.
+• Cursor is now Grok Build, rewritten from scratch: Cursor became Grok Build and was rewritten from scratch; the announcement says it is 3-10x faster and uses less memory.
+• Run a big rewrite in one multiplayer Project: The Grok Build rewrite was almost all done in a single multiplayer Project with about 30 people collaborating. (Source: https://x.com/poteto/status/2127474814063645003)</summary>
+  </entry>
+  <entry>
+    <title>Agent skills &amp; setup › Skill packs &amp; updates: AI That Works: agentic coding workflows for the new model generation</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2127507969290195366"/>
+    <link rel="related" href="https://x.com/dexhorthy/status/2127507969290195366"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2127507969290195366</id>
+    <published>2026-11-30T21:00:01.000Z</published>
+    <updated>2026-12-01T05:05:53-07:00</updated>
+    <author><name>@dexhorthy</name></author>
+    <category term="edition-2026-12-01"/>
+    <summary>60-minute AI That Works episode with Dex Horthy and @vaibcode: running everything through an orchestrator thread over subagents, rewriting skill files and AGENTS.md for each model generation, output formatting, the next-gen /rpi skill, moving from skill packs to monolithic instruction bundles, small PRs and plan docs. Also on YouTube: https://youtu.be/a3T9Du5rOvo
+• Install the next-gen /rpi skill: The next-gen /rpi skill for research, planning and the rest of the QRSPI flow installs with: npx skills add humanlayer/skills --skill rpi
+• A monolithic instruction bundle doesn&#x27;t mean reading every file: Asked whether one big instruction bundle floods context, Dex says the agent doesn&#x27;t read every file: they&#x27;re skill references, and each file points to a few others.
+• 0:50 Give yourself review work while subagents run: While subagents work, ask the orchestrator to show you code that looks suspicious or matters for the design, and read it yourself. It gives you something useful to do in the downtime so you don&#x27;t drift into multitasking.
+• 3:26 Drive every task from one main orchestrator thread: Dump everything into one main chat thread and let it drive each task by spawning subagents. About 80% of the chatting stays with the orchestrator so it keeps the overall status; if a decision needs more than two back-and-forths, spin it out into a side task.
+• 11:40 Steer newer models away from tables: Newer models love tables, but they&#x27;re an awkward format to read. Steer the model to use them less and write denser, linear output instead.
+• 18:14 Push back on slop early and kindly: The more slop flies around a team, the more people lose the will to fight it and stop reviewing. If someone sends you slop, tell them kindly and ask them to fix it.
+• 20:41 Let low-risk agent PRs merge without human review: Define criteria for agent PRs that don&#x27;t need a human (for example, small and not touching core logic). If a PR meets them and passes automated review, it is eligible to merge without human review, so you ship faster.
+• 22:04 Inject instructions as user messages, not tool output: Models are tuned to follow instructions in user messages, so instructions injected as a user message get followed more closely than the same text returned as tool-call content.
+• 24:50 Slice agent work into small PRs with full context: Make PRs as small as possible: a 4k-line PR takes far longer to merge than ten 400-line PRs. Have each PR description explain what goes into it and how it fits into the larger change.
+• 33:30 Use a skill without installing it: You don&#x27;t always need to install a skill: tell the agent to clone the repo, read the skill file and do what it says.
+• 50:01 Have the agent write the plan with default decisions filled in: Instead of an interview phase, have the model write the whole plan doc with every decision already made using its default recommendation, then correct only what you disagree with. Changing one decision is treated as accepting the ones before it and invalidating everything after it.
+• 58:16 Adopt the phrasing that works: When you have to steer the model and find a phrasing that works better, switch to using that phrasing every time yourself, rather than building more harness to force the behavior. (Source: https://x.com/dexhorthy/status/2127507969290195366)</summary>
+  </entry>
+  <entry>
+    <title>Models &amp; evaluation › Model picks: Simplest model routing: let the agent pick per task</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2127593648540066143"/>
+    <link rel="related" href="https://x.com/ccheever/status/2127593648540066143"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2127593648540066143</id>
+    <published>2026-12-01T02:40:29.000Z</published>
+    <updated>2026-12-01T05:05:53-07:00</updated>
+    <author><name>@ccheever</name></author>
+    <category term="edition-2026-12-01"/>
+    <summary>• Simplest model routing: let the agent pick per task: Charlie Cheever&#x27;s model routing is ad hoc prompting: &quot;Pick whatever model you think would be the best for each task between ...&quot; followed by a list of models. He admits it&#x27;s not sophisticated and has no feedback loop to tell whether the right model was chosen. (Source: https://x.com/ccheever/status/2127593648540066143)</summary>
+  </entry>
+  <entry>
+    <title>Grok Bot › Connectors &amp; apps: Grok Bot designs and 3D prints custom keycaps</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2127563561908187603"/>
+    <link rel="related" href="https://x.com/Baconbrix/status/2127563561908187603"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2127563561908187603</id>
+    <published>2026-12-01T00:40:56.000Z</published>
+    <updated>2026-12-01T05:05:53-07:00</updated>
+    <author><name>@Baconbrix</name></author>
+    <category term="edition-2026-12-01"/>
+    <summary>• Have Grok Bot walk you through a 3D print and send it to the printer: Evan Bacon asked Grok Bot to 3D print custom keycaps: it built interactive 3D diagrams in the app to walk him through the process, then sent the job to his printer.
+• Put Grok Bot desktop on a spare machine with your tools: Evan runs a Mac mini with the Grok Bot desktop app and Blender installed. Grok Bot can remote-control any of your devices and use local tools automatically. (Source: https://x.com/Baconbrix/status/2127563561908187603)</summary>
+  </entry>
+  <entry>
+    <title>Code quality › API design: Teach agents a new language with on-demand error messages</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2127530567776530912"/>
+    <link rel="related" href="https://x.com/ccheever/status/2127530567776530912"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2127530567776530912</id>
+    <published>2026-11-30T22:29:49.000Z</published>
+    <updated>2026-12-01T05:05:53-07:00</updated>
+    <author><name>@ccheever</name></author>
+    <category term="edition-2026-12-01"/>
+    <summary>• Teach agents a new language with on-demand error messages: Agents can learn a language that isn&#x27;t in their training data if you&#x27;re thoughtful about it. Building Contract, an agent-native way to describe UIs and state, Charlie found that error messages that teach on demand were the most helpful technique. (Source: https://x.com/ccheever/status/2127530567776530912)</summary>
+  </entry>
+  <entry>
+    <title>Workflows › Delegation &amp; agent teams: Read High Output Management to manage agents better</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2127525487660683349"/>
+    <link rel="related" href="https://x.com/poteto/status/2127525487660683349"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2127525487660683349</id>
+    <published>2026-11-30T22:09:38.000Z</published>
+    <updated>2026-12-01T05:05:53-07:00</updated>
+    <author><name>@poteto</name></author>
+    <category term="edition-2026-12-01"/>
+    <summary>• Read High Output Management to manage agents better: poteto: you can learn a lot about managing agents by reading High Output Management. (Source: https://x.com/poteto/status/2127525487660683349)</summary>
+  </entry>
+  <entry>
+    <title>Models &amp; evaluation › Benchmarking &amp; evaluation: Benchmarking harnesses with the same model</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2127520361696608681"/>
+    <link rel="related" href="https://x.com/zachlloydtweets/status/2127520361696608681"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2127520361696608681</id>
+    <published>2026-11-30T21:49:16.000Z</published>
+    <updated>2026-12-01T05:05:53-07:00</updated>
+    <author><name>@zachlloydtweets</name></author>
+    <category term="edition-2026-12-01"/>
+    <summary>Zach Lloyd demos a benchmark that runs Pi, Warp and Claude Code with the same model on the same internal tasks and skills: Pi was most efficient, Warp most correct, and Claude Code was not on the Pareto curve. He says this isn&#x27;t a general claim; the point is to test harnesses on your own data.
+• 1:07 Benchmark harnesses with the model held fixed: To see how much the harness matters, keep the model fixed and vary only the harness on your own tasks. Don&#x27;t assume a model lab&#x27;s own harness is the best way to use its model; in Warp&#x27;s run it wasn&#x27;t.
+• 2:27 Route workflow stages to different harnesses: Use benchmark results for harness routing, not just model routing: in a factory workflow, send stages where cost matters to the most efficient harness and stages where quality matters, such as code review, to the most correct one. (Source: https://x.com/zachlloydtweets/status/2127520361696608681)</summary>
+  </entry>
+  <entry>
+    <title>Code quality › Review &amp; judgment: Slop is only bad when it undermines the outcome (clip)</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2127462668659261796"/>
+    <link rel="related" href="https://x.com/dexhorthy/status/2127462668659261796"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2127462668659261796</id>
+    <published>2026-11-30T18:00:01.000Z</published>
+    <updated>2026-12-01T05:05:53-07:00</updated>
+    <author><name>@dexhorthy</name></author>
+    <category term="edition-2026-12-01"/>
+    <summary>39-second clip of Dex Horthy on when &quot;slop&quot; (unreviewed output) matters, citing SlopCodeBench from @GOrlanski at UW Madison. Full conversation: https://youtu.be/3WSxv4vzLhM
+• 0:06 Judge unreviewed output by the outcome, not by looks: Slop, or unreviewed output, isn&#x27;t always bad. It&#x27;s bad when it undermines the goal: a usable product, a maintainable system, or saving time and energy. Code that is bad for humans but fine for agents can be acceptable if you can keep building on it.
+• 0:25 Human code smells also trip up agents: SlopCodeBench data suggests the patterns humans find hard to maintain are the same ones that challenge models maintaining complex systems, so trust your sense of what&#x27;s messy: if it&#x27;s bad for people, it&#x27;s probably bad for agents too. (Source: https://x.com/dexhorthy/status/2127462668659261796)</summary>
+  </entry>
+  <entry>
+    <title>Grok Bot › Teams &amp; delegation: Grok Bot group chats are going read-only: how to migrate</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2127458558119706729"/>
+    <link rel="related" href="https://x.com/ericzakariasson/status/2127458558119706729"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2127458558119706729</id>
+    <published>2026-11-30T17:43:41.000Z</published>
+    <updated>2026-12-01T05:05:53-07:00</updated>
+    <author><name>@ericzakariasson</name></author>
+    <category term="edition-2026-12-01"/>
+    <summary>Eric Zakariasson on why Grok Bot group chats are going read-only (every bot in the room reads every message, which burns usage) and how to move to a coordinator bot. A follow-up (https://x.com/ericzakariasson/status/2127467315360825508) says the switch was reverted for now to build a proper migration flow; the exact date isn&#x27;t set, but expect it within a week.
+• Use one coordinator bot instead of a group chat: Group chats burn through usage because every bot in the room reads every message. Pick one main bot as your coordinator and ask it to hand tasks to your specialist bots directly, so only the bots needed for the job wake up.
+• Keep shared rules in skills and shared state in a file: Turn standing rules into skills (just ask the bot to create them) and keep shared project state in a file on your bot computer. All your bots share the same computer, so they stay in sync without you repeating yourself across chats.
+• Want a shared room? Use a Slack or Teams channel: If you still want a shared room where you can watch bots and teammates work together, add your bots to a Slack or Teams channel instead of a Grok Bot group chat. (Source: https://x.com/ericzakariasson/status/2127458558119706729)</summary>
+  </entry>
+  <entry>
+    <title>Software factories › Measurement &amp; improvement: Factory engineering: engineer your agents like infrastructure</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2127417378174845123"/>
+    <link rel="related" href="https://x.com/zachlloydtweets/status/2127417378174845123"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2127417378174845123</id>
+    <published>2026-11-30T15:00:03.000Z</published>
+    <updated>2026-12-01T05:05:53-07:00</updated>
+    <author><name>@zachlloydtweets</name></author>
+    <category term="edition-2026-12-01"/>
+    <summary>• Engineer your agents like infrastructure: Treat your system of coding agents like infrastructure: define the workflow in code, record what happens, evaluate the output, benchmark changes and feed what you learn back in. Ask whether agents produce good changes, what each PR costs, where they repeat mistakes, and whether a workflow change actually improves results on your own codebase. (Source: https://x.com/zachlloydtweets/status/2127417378174845123)</summary>
+  </entry>
   <entry>
     <title>Prompting › Steering &amp; context: Sprinkle &quot;empirically&quot; into your prompts</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2127183911050690606"/>
@@ -617,133 +750,5 @@
     <author><name>@poteto</name></author>
     <category term="edition-2026-11-23"/>
     <summary>• A pstack prompt for gardening your codebase: Run &quot;Use /poteto-mode on this repo&quot;, then have it find the mistakes agents and humans keep repeating (git log, past bug fixes, review comments) and make each impossible: architecture first, then types, then a lint whose error names the fix, then a test. Delete comments that restate code (/no-comments), write formal models that replay past concurrency/retry/state-machine bugs (/create-formal-verification-skill) and run them in CI, replace implementation-pinning unit tests with those models plus real DB and e2e tests (keeping security and legal tests), and ship one verifiable PR per step. (Source: https://x.com/poteto/status/2124525336994177412)</summary>
-  </entry>
-  <entry>
-    <title>Agent skills &amp; setup › Skill packs &amp; updates: A /the-perfect-typescript-codebase skill</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2124500662436151797"/>
-    <link rel="related" href="https://x.com/mattpocockuk/status/2124500662436151797"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2124500662436151797</id>
-    <published>2026-11-22T13:50:03Z</published>
-    <updated>2026-11-23T05:15:00-07:00</updated>
-    <author><name>@mattpocockuk</name></author>
-    <category term="edition-2026-11-23"/>
-    <summary>Matt Pocock is drafting a skill that describes his platonic ideal of a TypeScript codebase. It isn&#x27;t released yet.
-• Write a skill for your ideal codebase: Matt Pocock is drafting /the-perfect-typescript-codebase, a skill that describes a platonic ideal of a great codebase. After starting a greenfield project with an early version, he called it the best codebase he&#x27;s ever produced. (Source: https://x.com/mattpocockuk/status/2124500662436151797)</summary>
-  </entry>
-  <entry>
-    <title>Agent skills &amp; setup › Skill packs &amp; updates: VECTOR: a /vector skill for delegating any task to AI</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2124471135953723528"/>
-    <link rel="related" href="https://x.com/mattpocockuk/status/2124471135953723528"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2124471135953723528</id>
-    <published>2026-11-22T11:52:44Z</published>
-    <updated>2026-11-22T05:10:00-07:00</updated>
-    <author><name>@mattpocockuk</name></author>
-    <category term="edition-2026-11-22"/>
-    <summary>Matt Pocock is writing docs for VECTOR, a skill for non-developers that guides you through delegating a task to AI in six steps. The docs aren&#x27;t released yet.
-• /vector: six steps to delegate a task to AI: VECTOR is a skill (/vector) for non-developers that walks you through delegating a task to AI in six steps: find workflows AI could help with, give agents the right context, reorder the workflow, and find ways it can improve over time through memory. Planned docs include the /vector skill for building your own workflows, workshop templates for helping people new to AI build theirs, and example prompts. (Source: https://x.com/mattpocockuk/status/2124471135953723528)</summary>
-  </entry>
-  <entry>
-    <title>Prompting › Steering &amp; context: Teaching an agent your writing style with a sentence scorer</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2124214098984370645"/>
-    <link rel="related" href="https://x.com/mattpocockuk/status/2124214098984370645"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2124214098984370645</id>
-    <published>2026-11-21T18:51:21Z</published>
-    <updated>2026-11-22T05:10:00-07:00</updated>
-    <author><name>@mattpocockuk</name></author>
-    <category term="edition-2026-11-22"/>
-    <summary>A short self-thread on getting an agent to learn your writing style by scoring its sentences one at a time, with a follow-up on which scoring mode worked better.
-• Sentence-scorer loop for your writing style: To get an agent to write in your style, build a small &#x27;scorer&#x27; app where the agent sends you example sentences one at a time and you score them swipe-left style. Plan an article together, work through it sentence by sentence, and let the agent test its own hypotheses about your style and build up a profile over time.
-• Review sentence by sentence: Working sentence by sentence fits the small amount of high-quality working memory people have: instead of judging whether a whole piece flows together, you only judge whether one sentence reads well.
-• Score one sentence at a time, not pick-the-best: In the scorer, single mode (&quot;score this sentence 1-4&quot;) worked far better than multi (&quot;which of these is better&quot;). Reading three options and choosing the best is much harder on your brain than giving fast, vibes-based feedback on one. (Source: https://x.com/mattpocockuk/status/2124214098984370645)</summary>
-  </entry>
-  <entry>
-    <title>Workflows › Planning &amp; process: Plan up front only when rework is costly</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2124147482238333210"/>
-    <link rel="related" href="https://x.com/mattpocockuk/status/2124147482238333210"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2124147482238333210</id>
-    <published>2026-11-21T14:26:39Z</published>
-    <updated>2026-11-22T05:10:00-07:00</updated>
-    <author><name>@mattpocockuk</name></author>
-    <category term="edition-2026-11-22"/>
-    <summary>• Plan up front only when rework is costly: Up-front planning with an agent pays off when rework is costly, such as large diffs and features. When rework is cheap, there&#x27;s not much need for it. (Source: https://x.com/mattpocockuk/status/2124147482238333210)</summary>
-  </entry>
-  <entry>
-    <title>Agent skills &amp; setup › Alignment &amp; domain docs: Record hard-won naming decisions in ADRs</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2124058139477594142"/>
-    <link rel="related" href="https://x.com/mattpocockuk/status/2124058139477594142"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2124058139477594142</id>
-    <published>2026-11-21T08:31:38Z</published>
-    <updated>2026-11-21T05:20:00-07:00</updated>
-    <author><name>@mattpocockuk</name></author>
-    <category term="edition-2026-11-21"/>
-    <summary>• Record hard-won naming decisions in ADRs: When a grilling session settles a naming or data-relationship question (his example ADR: &quot;A Thumbnail Diagram is not a Diagram&quot;), write it up as an ADR; without it the agent would fill the gap with its own assumptions. (Source: https://x.com/mattpocockuk/status/2124058139477594142)</summary>
-  </entry>
-  <entry>
-    <title>Grok Bot › Releases &amp; features: Grok Bot Q&amp;A - Travel, 1.0, meetings &amp; more! (X broadcast)</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-broadcast-2aWQllRAKjNOBd"/>
-    <link rel="related" href="https://x.com/i/broadcasts/2aWQllRAKjNOBd"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-broadcast-2aWQllRAKjNOBd</id>
-    <published>2026-11-21T00:07:50Z</published>
-    <updated>2026-11-21T05:20:00-07:00</updated>
-    <author><name>@ericzakariasson</name></author>
-    <category term="edition-2026-11-21"/>
-    <summary>Friday jam livestream on what&#x27;s new in Grok Bot: travel search, phone calls and meetings, tool permissions, the Directory, memory import, plus community workflows shown on screen.
-• 6:52 Search flights in chat: Ask for flights in plain words (the demo: &quot;Find nonstop flights from SFO to LAX&quot;); Grok Bot answers with a short pick plus Recommended and Cheapest option cards.
-• 9:51 Phone calls from Grok Bot: Grok Bot can make phone calls: call a business, use calls as a tool, hand a call off to you, confirm who it&#x27;s calling, and show a live transcript.
-• 18:30 Per-tool permissions on connector pages: On a connector&#x27;s page, set each tool to Always allow, Auto-review, Needs approval or Blocked to control exactly what the bot may run without you.
-• 27:37 Don&#x27;t run one chat forever: Using the same bot chat for too long degrades results because it has to re-read the whole chat; spin up fresh bots or split tasks instead.
-• 31:10 Install community bots from the Directory: The Grok Bot Directory lists community-built bot templates you can install instead of building from scratch.
-• 46:22 Import memory from another assistant: Settings has an &quot;Import memory to Grok Bot&quot; page: click Start import to bring your preferences, context and memories over from another AI assistant. (Source: https://x.com/i/broadcasts/2aWQllRAKjNOBd)</summary>
-  </entry>
-  <entry>
-    <title>Code quality › Lint rules &amp; bans: Try pstack&#x27;s /no-comments, or turn it into a lint rule</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2123898792487576021"/>
-    <link rel="related" href="https://x.com/poteto/status/2123898792487576021"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2123898792487576021</id>
-    <published>2026-11-20T21:58:26Z</published>
-    <updated>2026-11-21T05:20:00-07:00</updated>
-    <author><name>@poteto</name></author>
-    <category term="edition-2026-11-21"/>
-    <summary>• Try pstack&#x27;s /no-comments, or turn it into a lint rule: Run the /no-comments skill from pstack (github.com/cursor/plugins, pstack/skills/no-comments), or better, ask your agent to turn it into a lint rule. (Source: https://x.com/poteto/status/2123898792487576021)</summary>
-  </entry>
-  <entry>
-    <title>Software factories › Measurement &amp; improvement: Engineer Your Coding Agents Like Any Other System — Zach Lloyd, Warp</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-yt-0LeT996Hz3E"/>
-    <link rel="related" href="https://www.youtube.com/watch?v=0LeT996Hz3E"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-yt-0LeT996Hz3E</id>
-    <published>2026-11-20T20:11:37Z</published>
-    <updated>2026-11-21T05:20:00-07:00</updated>
-    <author><name>@zachlloydtweets</name></author>
-    <category term="edition-2026-11-21"/>
-    <summary>AI Engineer Code Summit keynote: software engineering is becoming factory engineering. Lloyd lays out a code-defined, closed-loop factory stack (declarative definition, recorded agent runs, sandboxed compute, flexible inference, online evals, self-improvement PRs, benchmarks on your own data); from about 10:40 it becomes a Warp Factories product demo.
-• 3:56 Encode the factory declaratively: Define your factory in a declarative, version-controlled language (like Terraform): which agents run, how they&#x27;re triggered, their workflows and the tools they can use.
-• 7:28 Product engineering vs. factory engineering: Building the product and improving the system of agents that builds it are two distinct skill sets; treat factory engineering as its own job.
-• 9:00 Record everything agents produce: Centrally record agent conversations, artifacts, videos and screenshots; that record is the raw material for improving the factory.
-• 9:37 Keep the inference layer flexible: Run agents in sandboxes for security and repeatability, and support multiple models and agent harnesses, since different tasks need different capabilities.
-• 13:24 Online evals score agent output: Have separate agents review and score your coding agents&#x27; output as it happens (e.g. flag redundant or unnecessary tests) to catch failure modes.
-• 14:59 Self-improvement as PRs: Let agents read the eval scores, find failure patterns, and propose fixes as pull requests against the factory&#x27;s own definition.
-• 15:51 Benchmark on your own tasks: Skip generic leaderboards: build a benchmark from your organization&#x27;s real past tasks and replay it across models and configurations to weigh quality against cost. (Source: https://www.youtube.com/watch?v=0LeT996Hz3E)</summary>
-  </entry>
-  <entry>
-    <title>Code quality › Comments &amp; docs: Put the &#x27;why&#x27; in ADRs, not comments</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2123861337650471082"/>
-    <link rel="related" href="https://x.com/mattpocockuk/status/2123861337650471082"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2123861337650471082</id>
-    <published>2026-11-20T19:29:36Z</published>
-    <updated>2026-11-21T05:20:00-07:00</updated>
-    <author><name>@mattpocockuk</name></author>
-    <category term="edition-2026-11-21"/>
-    <summary>• Put the &#x27;why&#x27; in ADRs, not comments: Comments are a bad store for the why of a codebase, so put it in an ADR instead. Not every piece of code needs one, and don&#x27;t remove a fence until you know why it was put up. (Source: https://x.com/mattpocockuk/status/2123861337650471082)</summary>
-  </entry>
-  <entry>
-    <title>Agent skills &amp; setup › Alignment &amp; domain docs: ADRs stop agents re-suggesting explored avenues</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2123860812607758629"/>
-    <link rel="related" href="https://x.com/mattpocockuk/status/2123860812607758629"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2123860812607758629</id>
-    <published>2026-11-20T19:27:31Z</published>
-    <updated>2026-11-21T05:20:00-07:00</updated>
-    <author><name>@mattpocockuk</name></author>
-    <category term="edition-2026-11-21"/>
-    <summary>• ADRs stop agents re-suggesting explored avenues: ADRs keep agents from repeatedly recommending approaches you&#x27;ve already explored, and let them see the history of surprising decisions after you hand the system off. (Source: https://x.com/mattpocockuk/status/2123860812607758629)</summary>
   </entry>
 </feed>
