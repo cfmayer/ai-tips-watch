@@ -6,7 +6,7 @@
   "scope_short": "Grok Bot, Cursor, agent skills, prompting and AI coding workflows",
   "scope_about": "Grok Bot and other AI tools (coding agents, Cursor, Claude Code, Codex, agent skills, prompting and workflows)"
  },
- "last_run": "2026-12-02T05:11:47-07:00",
+ "last_run": "2026-12-03T05:12:58-07:00",
  "window": {
   "start": "2026-11-12",
   "end": "2026-11-19"
@@ -147,6 +147,14 @@
    "window": "2026-12-01T12:05:00Z/2026-12-02T12:10:00Z",
    "tips_added": 21,
    "sources_added": 13,
+   "source_summaries_updated": 0
+  },
+  {
+   "at": "2026-12-03T05:12:58-07:00",
+   "edition": "2026-12-03",
+   "window": "2026-12-02T12:10:00Z/2026-12-03T12:10:00Z",
+   "tips_added": 32,
+   "sources_added": 11,
    "source_summaries_updated": 0
   }
  ],
@@ -6186,6 +6194,667 @@
    "tip": "swyx used two prompts with Gemini Neon as a performance engineer: \"find speed issues\", then \"fix for perf and perceived perf\".",
    "added_at": "2026-12-02T05:11:47-07:00",
    "edition": "2026-12-02"
+  },
+  {
+   "date": "2026-12-02",
+   "id": "x-2128207123431797100-mcp",
+   "source_id": "x-2128207123431797100",
+   "author": "ericzakariasson",
+   "source_url": "https://x.com/ericzakariasson/status/2128207123431797100",
+   "source_type": "article",
+   "posted_at": "2026-12-02T19:18:13.000Z",
+   "topic": "Grok Bot",
+   "subcategory": "Connectors & apps",
+   "title": "Turn your team tool's API into an MCP",
+   "tags": [
+    "mcp",
+    "team bots",
+    "api"
+   ],
+   "tip": "If your team tool already has an API, wrap it as an MCP (an App in Grok Bot) and reuse its existing sign-in and permissions. To skip wiring it by hand, hand the API to the Tinkabot template: point it at your endpoints and it scaffolds an MCP server and skills, tests it locally, and packages it as a plugin you can share with your team.",
+   "added_at": "2026-12-03T05:12:58-07:00",
+   "edition": "2026-12-03"
+  },
+  {
+   "date": "2026-12-02",
+   "id": "x-2128207123431797100-guardrails",
+   "source_id": "x-2128207123431797100",
+   "author": "ericzakariasson",
+   "source_url": "https://x.com/ericzakariasson/status/2128207123431797100",
+   "source_type": "article",
+   "posted_at": "2026-12-02T19:18:13.000Z",
+   "topic": "Grok Bot",
+   "subcategory": "Connectors & apps",
+   "title": "Put guardrails and helpful errors in the MCP itself",
+   "tags": [
+    "mcp",
+    "guardrails",
+    "errors"
+   ],
+   "tip": "Don't count on the bot to remember the rules: build hard limits into the MCP (per-user limits, allowed domains, approval flows for risky actions). When a call hits a limit, return why it failed and what to do next instead of a bare error, and return useful state with each result (e.g. how many accounts the user has left) so the bot doesn't need a second call.",
+   "added_at": "2026-12-03T05:12:58-07:00",
+   "edition": "2026-12-03"
+  },
+  {
+   "date": "2026-12-02",
+   "id": "x-2128207123431797100-logs",
+   "source_id": "x-2128207123431797100",
+   "author": "ericzakariasson",
+   "source_url": "https://x.com/ericzakariasson/status/2128207123431797100",
+   "source_type": "article",
+   "posted_at": "2026-12-02T19:18:13.000Z",
+   "topic": "Grok Bot",
+   "subcategory": "Connectors & apps",
+   "title": "Log every bot action and let the bot read the logs",
+   "tags": [
+    "logging",
+    "debugging",
+    "mcp"
+   ],
+   "tip": "Log every action the bot takes (who asked, what it called, what happened) and give the bot access to those logs, so it can see how it's performing, notice failures, and debug itself when someone asks \"did the account get created?\"",
+   "added_at": "2026-12-03T05:12:58-07:00",
+   "edition": "2026-12-03"
+  },
+  {
+   "date": "2026-12-02",
+   "id": "x-2128207123431797100-onboarding",
+   "source_id": "x-2128207123431797100",
+   "author": "ericzakariasson",
+   "source_url": "https://x.com/ericzakariasson/status/2128207123431797100",
+   "source_type": "article",
+   "posted_at": "2026-12-02T19:18:13.000Z",
+   "topic": "Grok Bot",
+   "subcategory": "Teams & delegation",
+   "title": "Give your team bot an /onboarding skill",
+   "tags": [
+    "skills",
+    "onboarding",
+    "team bots"
+   ],
+   "tip": "Ask your bot to create an /onboarding skill, described in plain words, e.g. \"Greet the user, explain your capabilities briefly with bullets, and then ask them to connect {your MCP}\". A good first interaction means less handholding later and more trust in the bot.",
+   "added_at": "2026-12-03T05:12:58-07:00",
+   "edition": "2026-12-03"
+  },
+  {
+   "date": "2026-12-02",
+   "id": "x-2128207123431797100-behavior",
+   "source_id": "x-2128207123431797100",
+   "author": "ericzakariasson",
+   "source_url": "https://x.com/ericzakariasson/status/2128207123431797100",
+   "source_type": "article",
+   "posted_at": "2026-12-02T19:18:13.000Z",
+   "topic": "Grok Bot",
+   "subcategory": "Teams & delegation",
+   "title": "Store behavior and style as skills",
+   "tags": [
+    "skills",
+    "style",
+    "team bots"
+   ],
+   "tip": "Define what the bot can do, how it should do it and its tool conditionals as skills (e.g. if a lookup doesn't find a user, ask whether they made a typo; answer in short bullets). You can just ask the bot to make the change and it updates the right skills itself.",
+   "added_at": "2026-12-03T05:12:58-07:00",
+   "edition": "2026-12-03"
+  },
+  {
+   "date": "2026-12-02",
+   "id": "x-2128207123431797100-simulate",
+   "source_id": "x-2128207123431797100",
+   "author": "ericzakariasson",
+   "source_url": "https://x.com/ericzakariasson/status/2128207123431797100",
+   "source_type": "article",
+   "posted_at": "2026-12-02T19:18:13.000Z",
+   "topic": "Grok Bot",
+   "subcategory": "Teams & delegation",
+   "title": "Dogfood by having the bot simulate a user",
+   "tags": [
+    "testing",
+    "dogfooding",
+    "team bots"
+   ],
+   "tip": "Before real users arrive, ask the bot to \"Simulate a new onboarding and walk me through what a new user sees\", and after changes, \"simulate a conversation and all edge cases\". This caught auth and connection edge cases, tools failing silently, and missing read-only lookups. Don't try to one-shot it: ship something small and learn from real users.",
+   "added_at": "2026-12-03T05:12:58-07:00",
+   "edition": "2026-12-03"
+  },
+  {
+   "date": "2026-12-02",
+   "id": "x-2128207123431797100-support",
+   "source_id": "x-2128207123431797100",
+   "author": "ericzakariasson",
+   "source_url": "https://x.com/ericzakariasson/status/2128207123431797100",
+   "source_type": "article",
+   "posted_at": "2026-12-02T19:18:13.000Z",
+   "topic": "Grok Bot",
+   "subcategory": "Automation & routines",
+   "title": "Answer a support channel with a routine and a /help skill",
+   "tags": [
+    "routines",
+    "support",
+    "slack"
+   ],
+   "tip": "Point all questions about the bot to one Slack channel, and give the bot a routine that reads each new message there and answers with a /help skill built from the most common questions. When it can't answer, it pings you.",
+   "added_at": "2026-12-03T05:12:58-07:00",
+   "edition": "2026-12-03"
+  },
+  {
+   "date": "2026-12-02",
+   "id": "x-2128207123431797100-flywheel",
+   "source_id": "x-2128207123431797100",
+   "author": "ericzakariasson",
+   "source_url": "https://x.com/ericzakariasson/status/2128207123431797100",
+   "source_type": "article",
+   "posted_at": "2026-12-02T19:18:13.000Z",
+   "topic": "Grok Bot",
+   "subcategory": "Automation & routines",
+   "title": "Let a daily routine improve the /help skill",
+   "tags": [
+    "routines",
+    "self-improvement",
+    "skills"
+   ],
+   "tip": "Add a daily routine that reviews the channel's questions and answers and proposes /help skill updates based on what actually solved each problem. After VPN and local-network errors were folded in, the bot learned to check whether the service is up and route those users straight to IT.",
+   "added_at": "2026-12-03T05:12:58-07:00",
+   "edition": "2026-12-03"
+  },
+  {
+   "date": "2026-12-02",
+   "id": "x-2128190678521860411-risk-review",
+   "source_id": "x-2128190678521860411",
+   "author": "zachlloydtweets",
+   "source_url": "https://x.com/zachlloydtweets/status/2128190678521860411",
+   "source_type": "article",
+   "posted_at": "2026-12-02T18:12:52.000Z",
+   "topic": "Testing & verification",
+   "subcategory": "Code review agents",
+   "title": "Risk-graded review and merge policies",
+   "tags": [
+    "code review",
+    "risk",
+    "merge policy"
+   ],
+   "tip": "Unblock the pile of agent PRs waiting on humans with agentic risk assessment: let agents merge low-risk changes without human review and require a single reviewer for medium risk, while sensitive code keeps human review. Eval the risk grader's calls after the fact and adjust it over time; what counts as risk depends on your business.",
+   "added_at": "2026-12-03T05:12:58-07:00",
+   "edition": "2026-12-03"
+  },
+  {
+   "date": "2026-12-02",
+   "id": "x-2128190678521860411-evidence",
+   "source_id": "x-2128190678521860411",
+   "author": "zachlloydtweets",
+   "source_url": "https://x.com/zachlloydtweets/status/2128190678521860411",
+   "source_type": "article",
+   "posted_at": "2026-12-02T18:12:52.000Z",
+   "topic": "Testing & verification",
+   "subcategory": "Runtime & end-to-end checks",
+   "title": "Ship agent-made videos and screenshots as evidence",
+   "tags": [
+    "verification",
+    "computer use",
+    "video"
+   ],
+   "tip": "Have agents provide computer-use videos and screenshots that humans can check in place of reading code; at Warp every user-facing change now comes with an agent-generated video of the feature. Also invest in QA harnesses that used to be infeasible, like agent-written programs that stress-test a feature with every type of input or simulate failure modes.",
+   "added_at": "2026-12-03T05:12:58-07:00",
+   "edition": "2026-12-03"
+  },
+  {
+   "date": "2026-12-02",
+   "id": "x-2128190678521860411-checkpoints",
+   "source_id": "x-2128190678521860411",
+   "author": "zachlloydtweets",
+   "source_url": "https://x.com/zachlloydtweets/status/2128190678521860411",
+   "source_type": "article",
+   "posted_at": "2026-12-02T18:12:52.000Z",
+   "topic": "Software factories",
+   "subcategory": "Architecture & orchestration",
+   "title": "Gate long-horizon agent work with human checkpoints",
+   "tags": [
+    "long-horizon",
+    "checkpoints",
+    "orchestration"
+   ],
+   "tip": "As agents take on whole projects and an orchestrator splits them into subtasks, set up human gates and checkpoints (an inbox or other notification) so agents loop you in when async work needs review. The longer an agent runs unsupervised, the costlier building the wrong thing gets, so measure and eval how long tasks go.",
+   "added_at": "2026-12-03T05:12:58-07:00",
+   "edition": "2026-12-03"
+  },
+  {
+   "date": "2026-12-02",
+   "id": "x-2128190678521860411-record",
+   "source_id": "x-2128190678521860411",
+   "author": "zachlloydtweets",
+   "source_url": "https://x.com/zachlloydtweets/status/2128190678521860411",
+   "source_type": "article",
+   "posted_at": "2026-12-02T18:12:52.000Z",
+   "topic": "Software factories",
+   "subcategory": "Measurement & improvement",
+   "title": "Record every agent run and define the factory as code",
+   "tags": [
+    "metrics",
+    "factory as code",
+    "evals"
+   ],
+   "tip": "Set up a closed loop now: record all agent conversations and define your factory as code so you know its state for each run, then track throughput, cost, defect rate and DORA metrics. These, plus online evals and benchmarks, are the prerequisites for self-improvement loops where agents suggest factory changes and A/B test them, and run a retro on every defect they push.",
+   "added_at": "2026-12-03T05:12:58-07:00",
+   "edition": "2026-12-03"
+  },
+  {
+   "date": "2026-12-02",
+   "id": "x-2128190678521860411-sandbox",
+   "source_id": "x-2128190678521860411",
+   "author": "zachlloydtweets",
+   "source_url": "https://x.com/zachlloydtweets/status/2128190678521860411",
+   "source_type": "article",
+   "posted_at": "2026-12-02T18:12:52.000Z",
+   "topic": "Software factories",
+   "subcategory": "Security & identity",
+   "title": "Lock down agent sandboxes",
+   "tags": [
+    "security",
+    "sandbox",
+    "cloud"
+   ],
+   "tip": "Move agents off laptops into cloud sandboxes with no long-lived secrets and no data exfiltration to the open internet, fully audited, with human gates to escalate privileges and clear attribution of whether an agent or a human took an action. Also run agents that continuously review new code for security, track CVEs and help manage dependencies.",
+   "added_at": "2026-12-03T05:12:58-07:00",
+   "edition": "2026-12-03"
+  },
+  {
+   "date": "2026-12-02",
+   "id": "x-2128190678521860411-schema",
+   "source_id": "x-2128190678521860411",
+   "author": "zachlloydtweets",
+   "source_url": "https://x.com/zachlloydtweets/status/2128190678521860411",
+   "source_type": "article",
+   "posted_at": "2026-12-02T18:12:52.000Z",
+   "topic": "Software factories",
+   "subcategory": "Architecture & orchestration",
+   "title": "Rough guardrails, not rigid waterfall or pure orchestration",
+   "tags": [
+    "orchestration",
+    "determinism",
+    "schema"
+   ],
+   "tip": "Pure orchestration lets agents invent a different process on every project (hard to measure and improve); a rigid waterfall gets in the way of the model's intelligence. Declare rough guardrails, gates and human-in-the-loop points, ideally in a schema rather than only in skills and files, and leave the rest to the agents.",
+   "added_at": "2026-12-03T05:12:58-07:00",
+   "edition": "2026-12-03"
+  },
+  {
+   "date": "2026-12-02",
+   "id": "x-2128142149602648330",
+   "source_id": "x-2128142149602648330",
+   "author": "zachlloydtweets",
+   "source_url": "https://x.com/zachlloydtweets/status/2128142149602648330",
+   "source_type": "post",
+   "posted_at": "2026-12-02T15:00:02.000Z",
+   "topic": "Software factories",
+   "subcategory": "Concepts & adoption",
+   "title": "A common scaffold instead of everyone's own agent setup",
+   "tags": [
+    "team setup",
+    "security",
+    "cost"
+   ],
+   "tip": "Per-developer agent setups (skills, MCPs, workflows) don't scale: leadership cares about token spend, insecure skills that could let a prompt-injected agent act as you, and uneven productivity. Build shared factory infrastructure as a \"common scaffold\", a floor of productivity for the whole team with some rules enforced but as much freedom as possible.",
+   "added_at": "2026-12-03T05:12:58-07:00",
+   "edition": "2026-12-03"
+  },
+  {
+   "date": "2026-12-02",
+   "id": "x-2128162270236549256",
+   "source_id": "x-2128142781260710366",
+   "author": "zachlloydtweets",
+   "source_url": "https://x.com/zachlloydtweets/status/2128162270236549256",
+   "source_type": "post",
+   "posted_at": "2026-12-02T16:19:59.000Z",
+   "topic": "Testing & verification",
+   "subcategory": "Runtime & end-to-end checks",
+   "title": "Agents that verify their work need a cloud environment",
+   "tags": [
+    "verification",
+    "computer use",
+    "macos"
+   ],
+   "tip": "If agents are going to verify what they build, give them a cloud environment for it, ideally flexible and self-hostable. At Warp, macOS compute plus computer use made it possible to build a mobile app they otherwise wouldn't have had time or resources for.",
+   "added_at": "2026-12-03T05:12:58-07:00",
+   "edition": "2026-12-03"
+  },
+  {
+   "date": "2026-12-02",
+   "id": "x-2128142781260710366-0",
+   "source_id": "x-2128142781260710366",
+   "author": "vikvang1",
+   "source_url": "https://x.com/vikvang1/status/2128142781260710366",
+   "source_type": "video",
+   "posted_at": "2026-12-02T15:02:32.000Z",
+   "topic": "Software factories",
+   "subcategory": "Measurement & improvement",
+   "title": "Replay past runs to preview a PR before writing code",
+   "tags": [
+    "traces",
+    "computer use",
+    "prototyping"
+   ],
+   "tip": "Let your factory's agents read the traces of past runs. Have an agent replay an old task run through the factory with computer use to see exactly what the real PR would look like before any code is written, a fast way to prototype UI such as how to show an agent's working state, reasoning and tool calls.",
+   "video_timestamp": "0:00",
+   "credit": "@vikvang1, quoted by @zachlloydtweets",
+   "added_at": "2026-12-03T05:12:58-07:00",
+   "edition": "2026-12-03"
+  },
+  {
+   "date": "2026-12-02",
+   "id": "x-2128230520068915221-stages",
+   "source_id": "x-2128230520068915221",
+   "author": "BHolmesDev",
+   "source_url": "https://x.com/BHolmesDev/status/2128230520068915221",
+   "source_type": "post",
+   "posted_at": "2026-12-02T20:51:11.000Z",
+   "topic": "Software factories",
+   "subcategory": "Architecture & orchestration",
+   "credit": "@BHolmesDev, shared by @zachlloydtweets",
+   "title": "Define the pipeline as code with a routing start stage",
+   "tags": [
+    "factory.yaml",
+    "stages",
+    "routing"
+   ],
+   "tip": "Warp's factory is defined in a factory.yaml file and visualized as a state diagram: research, triage, design exploration, spec, implementation, security-check and code review. A \"start\" stage routes by the ask: mock something up → design exploration, a plan → spec, a trivial task → implement, a PR review → review, ambiguous or unknown scope → triage. Agents declare each transition, with human checkpoints at key decisions.",
+   "added_at": "2026-12-03T05:12:58-07:00",
+   "edition": "2026-12-03"
+  },
+  {
+   "date": "2026-12-02",
+   "id": "x-2128230520068915221-research",
+   "source_id": "x-2128230520068915221",
+   "author": "BHolmesDev",
+   "source_url": "https://x.com/BHolmesDev/status/2128230520068915221",
+   "source_type": "post",
+   "posted_at": "2026-12-02T20:51:11.000Z",
+   "topic": "Software factories",
+   "subcategory": "Architecture & orchestration",
+   "credit": "@BHolmesDev, shared by @zachlloydtweets",
+   "title": "Run research in a cheap, read-only worker",
+   "tags": [
+    "research",
+    "subagents",
+    "context"
+   ],
+   "tip": "Make research an optional first phase that uses a lightweight model in a separate, read-only worker and collapses its findings into a small report; then hand code changes to a task worker that does most of the work in a single context window.",
+   "added_at": "2026-12-03T05:12:58-07:00",
+   "edition": "2026-12-03"
+  },
+  {
+   "date": "2026-12-02",
+   "id": "x-2128230520068915221-skip-review",
+   "source_id": "x-2128230520068915221",
+   "author": "BHolmesDev",
+   "source_url": "https://x.com/BHolmesDev/status/2128230520068915221",
+   "source_type": "post",
+   "posted_at": "2026-12-02T20:51:11.000Z",
+   "topic": "Testing & verification",
+   "subcategory": "Code review agents",
+   "credit": "@BHolmesDev, shared by @zachlloydtweets",
+   "title": "Let the agent skip review on obvious changes",
+   "tags": [
+    "code review",
+    "token cost",
+    "benchmarks"
+   ],
+   "tip": "Review is the default stage, but the agent may skip it when a change's full effect is obvious on sight (copy tweaks, flag flips, config changes). In Warp's benchmarking, adversarial review gave marginal quality gains on obvious changes compared with the token cost on every PR.",
+   "added_at": "2026-12-03T05:12:58-07:00",
+   "edition": "2026-12-03"
+  },
+  {
+   "date": "2026-12-02",
+   "id": "x-2128230520068915221-security",
+   "source_id": "x-2128230520068915221",
+   "author": "BHolmesDev",
+   "source_url": "https://x.com/BHolmesDev/status/2128230520068915221",
+   "source_type": "post",
+   "posted_at": "2026-12-02T20:51:11.000Z",
+   "topic": "Software factories",
+   "subcategory": "Security & identity",
+   "credit": "@BHolmesDev, shared by @zachlloydtweets",
+   "title": "A security-check stage for sensitive diffs",
+   "tags": [
+    "security",
+    "review",
+    "escalation"
+   ],
+   "tip": "Add a dedicated security-check pass that runs whenever a diff touches security-sensitive surfaces and can escalate to human review with proposed changes.",
+   "added_at": "2026-12-03T05:12:58-07:00",
+   "edition": "2026-12-03"
+  },
+  {
+   "date": "2026-12-02",
+   "id": "x-2128230520068915221-e2e",
+   "source_id": "x-2128230520068915221",
+   "author": "BHolmesDev",
+   "source_url": "https://x.com/BHolmesDev/status/2128230520068915221",
+   "source_type": "post",
+   "posted_at": "2026-12-02T20:51:11.000Z",
+   "topic": "Testing & verification",
+   "subcategory": "Runtime & end-to-end checks",
+   "credit": "@BHolmesDev, shared by @zachlloydtweets",
+   "title": "Bake UI verification and a QA cron graph into the factory",
+   "tags": [
+    "e2e",
+    "computer use",
+    "qa"
+   ],
+   "tip": "Build end-to-end UI verification into the implement stage: include a skill on how to sandbox your app and let the agent click around what it built with computer use. Separately, a QA agent graph wakes on a cron schedule to review the app holistically and spot frontend bugs that slipped in.",
+   "added_at": "2026-12-03T05:12:58-07:00",
+   "edition": "2026-12-03"
+  },
+  {
+   "date": "2026-12-02",
+   "id": "x-2128232746921381932-15",
+   "source_id": "x-2128232746921381932",
+   "author": "dexhorthy",
+   "source_url": "https://x.com/dexhorthy/status/2128232746921381932",
+   "source_type": "video",
+   "posted_at": "2026-12-02T21:00:02.000Z",
+   "credit": "Dex Horthy and Vaibhav Gupta (@vaibcode)",
+   "topic": "Code quality",
+   "subcategory": "Review & judgment",
+   "title": "Ask \"did you read this yourself?\"",
+   "tags": [
+    "slop",
+    "review",
+    "team norms"
+   ],
+   "tip": "When a teammate sends you what looks like unreviewed AI output, ask them directly whether they read it before sending. The manifesto's version: when someone sends you slop, tell them kindly and ask them to review it first.",
+   "video_timestamp": "0:15",
+   "added_at": "2026-12-03T05:12:58-07:00",
+   "edition": "2026-12-03"
+  },
+  {
+   "date": "2026-12-02",
+   "id": "x-2128232746921381932-31",
+   "source_id": "x-2128232746921381932",
+   "author": "dexhorthy",
+   "source_url": "https://x.com/dexhorthy/status/2128232746921381932",
+   "source_type": "video",
+   "posted_at": "2026-12-02T21:00:02.000Z",
+   "credit": "Dex Horthy and Vaibhav Gupta (@vaibcode)",
+   "topic": "Code quality",
+   "subcategory": "Review & judgment",
+   "title": "Label throwaway AI artifacts as such",
+   "tags": [
+    "slop",
+    "communication",
+    "review"
+   ],
+   "tip": "Deliberately vibe-coded artifacts (like a quick metrics dashboard) are fine if you say so up front: \"this is a vibe-coded slop artifact, here's what I want you to take away from it\". Then the reader can skim it with the right mindset.",
+   "video_timestamp": "0:31",
+   "added_at": "2026-12-03T05:12:58-07:00",
+   "edition": "2026-12-03"
+  },
+  {
+   "date": "2026-12-02",
+   "id": "x-2128187446709940586-0",
+   "source_id": "x-2128187446709940586",
+   "author": "dexhorthy",
+   "source_url": "https://x.com/dexhorthy/status/2128187446709940586",
+   "source_type": "video",
+   "posted_at": "2026-12-02T18:00:01.000Z",
+   "credit": "@GOrlanski, explained with @vaibcode",
+   "topic": "Code quality",
+   "subcategory": "Lint rules & bans",
+   "title": "Turn every pattern that annoys you into a lint rule",
+   "tags": [
+    "lint rules",
+    "slop",
+    "python"
+   ],
+   "tip": "SlopCodeBench's roughly 150 custom Python lint rules came from a simple habit: every pattern seen in model-written code that annoyed the author became a rule. They're opinionated, not the last word, but they capture what you consider good code.",
+   "video_timestamp": "0:00",
+   "added_at": "2026-12-03T05:12:58-07:00",
+   "edition": "2026-12-03"
+  },
+  {
+   "date": "2026-12-02",
+   "id": "x-2128224903812006072",
+   "source_id": "x-2128224903812006072",
+   "author": "poteto",
+   "source_url": "https://x.com/poteto/status/2128224903812006072",
+   "source_type": "post",
+   "posted_at": "2026-12-02T20:28:52.000Z",
+   "topic": "Prompting",
+   "subcategory": "Steering & context",
+   "title": "Learn precise words so you can ask for more",
+   "tags": [
+    "vocabulary",
+    "prompting",
+    "reframe"
+   ],
+   "tip": "You can only ask for what you can imagine, so learn the terms: coyote time, hitstop, impact frame, perceived latency, optimistic UI, graceful degradation, progressive disclosure, information scent, liveness, deadlock freedom, linearizability, vacuously true. pstack's /reframe skill helps you learn and use words like these (github.com/cursor/plugins/blob/main/pstack/skills/reframe/SKILL.md).",
+   "added_at": "2026-12-03T05:12:58-07:00",
+   "edition": "2026-12-03"
+  },
+  {
+   "date": "2026-12-02",
+   "id": "x-2128276336838099084",
+   "source_id": "x-2128276336838099084",
+   "author": "Baconbrix",
+   "source_url": "https://x.com/Baconbrix/status/2128276336838099084",
+   "source_type": "post",
+   "posted_at": "2026-12-02T23:53:14.000Z",
+   "topic": "Grok Bot",
+   "subcategory": "Connectors & apps",
+   "title": "54 new connectors in November, including Expo",
+   "tags": [
+    "connectors",
+    "expo",
+    "microsoft teams"
+   ],
+   "tip": "Grok Bot shipped 54 connectors in November, and bots now work alongside you in Microsoft Teams. New ones include Google Search Console, Google Analytics, QuickBooks, PayPal, NetSuite, Databricks Genie, Expo, AWS Context, Superhuman, Front, Obsidian and Uber. Try the Expo connector.",
+   "credit": "Quoting @nikunjyadav89 (https://x.com/nikunjyadav89/status/2128202276565135507)",
+   "added_at": "2026-12-03T05:12:58-07:00",
+   "edition": "2026-12-03"
+  },
+  {
+   "date": "2026-12-03",
+   "id": "x-2128278191341203879",
+   "source_id": "x-2128278191341203879",
+   "author": "poteto",
+   "source_url": "https://x.com/poteto/status/2128278191341203879",
+   "source_type": "post",
+   "posted_at": "2026-12-03T00:00:36.000Z",
+   "topic": "Models & evaluation",
+   "subcategory": "Model releases",
+   "title": "OpenAI models are now in Grok Build",
+   "tags": [
+    "grok build",
+    "model picker",
+    "openai"
+   ],
+   "tip": "Grok Build now offers OpenAI models, including the GPT 6 family, alongside its other third-party models; the announcement video shows picking one from \"Other models\" in the Search models menu.",
+   "credit": "Quoting @build (https://x.com/build/status/2128274521883054094)",
+   "added_at": "2026-12-03T05:12:58-07:00",
+   "edition": "2026-12-03"
+  },
+  {
+   "date": "2026-12-02",
+   "id": "x-2128196776318624226",
+   "source_id": "yt-s-SkdBi5b10",
+   "author": "ccheever",
+   "source_url": "https://x.com/ccheever/status/2128196776318624226",
+   "source_type": "post",
+   "posted_at": "2026-12-02T18:37:06.000Z",
+   "topic": "Mobile & app building",
+   "subcategory": "Frameworks",
+   "title": "Try Exact by asking an agent",
+   "tags": [
+    "exact",
+    "expo",
+    "porting"
+   ],
+   "tip": "To try Exact, just tell an AI agent to make an app, or port an existing one, using github.com/expo/exact.",
+   "added_at": "2026-12-03T05:12:58-07:00",
+   "edition": "2026-12-03"
+  },
+  {
+   "date": "2026-12-02",
+   "id": "yt-s-SkdBi5b10-518",
+   "source_id": "yt-s-SkdBi5b10",
+   "author": "ccheever",
+   "source_url": "https://www.youtube.com/watch?v=s-SkdBi5b10&t=518s",
+   "source_type": "video",
+   "posted_at": "2026-12-02T18:36:22.000Z",
+   "topic": "Mobile & app building",
+   "subcategory": "Frameworks",
+   "video_timestamp": "8:38",
+   "credit": "Video by Elie Steinbock",
+   "title": "Contract reuses CSS vocabulary agents already know",
+   "tags": [
+    "exact",
+    "contract",
+    "css"
+   ],
+   "tip": "Exact's UI language, Contract, isn't meant to be hand-written by humans. It uses standard CSS layout and property names, so agents (and web developers) already know the vocabulary, without shipping a browser engine to native platforms.",
+   "added_at": "2026-12-03T05:12:58-07:00",
+   "edition": "2026-12-03"
+  },
+  {
+   "date": "2026-12-02",
+   "id": "yt-s-SkdBi5b10-602",
+   "source_id": "yt-s-SkdBi5b10",
+   "author": "ccheever",
+   "source_url": "https://www.youtube.com/watch?v=s-SkdBi5b10&t=602s",
+   "source_type": "video",
+   "posted_at": "2026-12-02T18:36:22.000Z",
+   "topic": "Mobile & app building",
+   "subcategory": "Frameworks",
+   "video_timestamp": "10:02",
+   "credit": "Video by Elie Steinbock",
+   "title": "When porting, keep data logic in your existing language",
+   "tags": [
+    "exact",
+    "porting",
+    "typescript"
+   ],
+   "tip": "When porting an existing TypeScript app to Exact, write the data logic in TypeScript so you can reuse much of the existing code; that made the transition easy.",
+   "added_at": "2026-12-03T05:12:58-07:00",
+   "edition": "2026-12-03"
+  },
+  {
+   "date": "2026-12-02",
+   "id": "yt-s-SkdBi5b10-750",
+   "source_id": "yt-s-SkdBi5b10",
+   "author": "ccheever",
+   "source_url": "https://www.youtube.com/watch?v=s-SkdBi5b10&t=750s",
+   "source_type": "video",
+   "posted_at": "2026-12-02T18:36:22.000Z",
+   "topic": "Mobile & app building",
+   "subcategory": "Frameworks",
+   "video_timestamp": "12:30",
+   "credit": "Video by Elie Steinbock",
+   "title": "Agent-friendly UI tests and errors",
+   "tags": [
+    "exact",
+    "testing",
+    "agents"
+   ],
+   "tip": "Exact's UI tests (app.test.contract) read like short command lists, e.g. tap \"Add\", then type into a field and press Enter. An agent that had never used Contract or Exact knew what to do, and the framework's errors are good feedback for agents when they hit barriers.",
+   "added_at": "2026-12-03T05:12:58-07:00",
+   "edition": "2026-12-03"
   }
  ],
  "sources": [
@@ -7757,11 +8426,11 @@
   {
    "id": "x-2127458558119706729",
    "type": "post",
-   "title": "Grok Bot group chats are going read-only: how to migrate",
+   "title": "Grok Bot group chats: usage cost and the coordinator-bot pattern",
    "author": "ericzakariasson",
    "url": "https://x.com/ericzakariasson/status/2127458558119706729",
    "date": "2026-11-30",
-   "summary": "Eric Zakariasson on why Grok Bot group chats are going read-only (every bot in the room reads every message, which burns usage) and how to move to a coordinator bot. A follow-up (https://x.com/ericzakariasson/status/2127467315360825508) says the switch was reverted for now to build a proper migration flow; the exact date isn't set, but expect it within a week.",
+   "summary": "Eric Zakariasson on why Grok Bot group chats burn usage (every bot in the room reads every message) and how to use a coordinator bot instead. Update (Dec 2, https://x.com/ericzakariasson/status/2128275568068292972): group chats will NOT be deprecated and stay around for the foreseeable future, though that may be revisited later.",
    "added_at": "2026-12-01T05:05:53-07:00",
    "edition": "2026-12-01"
   },
@@ -8032,6 +8701,146 @@
    "date": "2026-12-01",
    "added_at": "2026-12-02T05:11:47-07:00",
    "edition": "2026-12-02"
+  },
+  {
+   "id": "x-2128207123431797100",
+   "type": "article",
+   "title": "Best practices for building team Bots",
+   "author": "ericzakariasson",
+   "url": "https://x.com/ericzakariasson/status/2128207123431797100",
+   "date": "2026-12-02",
+   "summary": "Eric Zakariasson's write-up of lessons from building a popular internal team bot that provisions accounts and subscriptions for GTM, recruiting, engineering and support.",
+   "added_at": "2026-12-03T05:12:58-07:00",
+   "edition": "2026-12-03"
+  },
+  {
+   "id": "x-2128190678521860411",
+   "type": "article",
+   "title": "The next hard problems in software engineering",
+   "author": "zachlloydtweets",
+   "url": "https://x.com/zachlloydtweets/status/2128190678521860411",
+   "date": "2026-12-02",
+   "summary": "Zach Lloyd (Warp) on the problems teams need to solve in 2027 to let coding agents do more of the work: review and verification, long-horizon tasks, value metrics, self-improvement, security, team-owned setups, and determinism vs. orchestration.",
+   "added_at": "2026-12-03T05:12:58-07:00",
+   "edition": "2026-12-03"
+  },
+  {
+   "id": "x-2128230520068915221",
+   "type": "video",
+   "title": "How Warp's software factory pipeline works",
+   "author": "BHolmesDev",
+   "url": "https://x.com/BHolmesDev/status/2128230520068915221",
+   "posted_in": "https://x.com/zachlloydtweets/status/2128234738024366264",
+   "date": "2026-12-02",
+   "duration_s": 13,
+   "summary_status": "done",
+   "has_local_copy": true,
+   "has_transcript": false,
+   "summary": "Ben Holmes (Warp) walks through Warp's factory.yaml pipeline, shared by @zachlloydtweets as a full deep dive. The 13-second video is a silent tour of the pipeline's state diagram (work stages and a separate qa graph); the tips come from the post text.",
+   "added_at": "2026-12-03T05:12:58-07:00",
+   "edition": "2026-12-03"
+  },
+  {
+   "id": "x-2128142781260710366",
+   "type": "video",
+   "title": "Agents that replay past factory runs to prototype UI",
+   "author": "vikvang1",
+   "url": "https://x.com/vikvang1/status/2128142781260710366",
+   "posted_in": "https://x.com/zachlloydtweets/status/2128162270236549256",
+   "date": "2026-12-02",
+   "duration_s": 12,
+   "summary_status": "done",
+   "has_local_copy": true,
+   "has_transcript": false,
+   "summary": "Quoted by @zachlloydtweets. A silent 12-second iOS Simulator recording, made by an agent replaying an old task run, showing a mobile factory app streaming the agent's live working state (reading attachments, mirroring the task to Slack, searching code) inline in the chat.",
+   "added_at": "2026-12-03T05:12:58-07:00",
+   "edition": "2026-12-03"
+  },
+  {
+   "id": "x-2128232746921381932",
+   "type": "video",
+   "title": "No Slop Manifesto deep dive (clip)",
+   "author": "dexhorthy",
+   "url": "https://x.com/dexhorthy/status/2128232746921381932",
+   "date": "2026-12-02",
+   "duration_s": 51,
+   "summary_status": "done",
+   "has_local_copy": true,
+   "has_transcript": false,
+   "summary": "51-second clip from Dex Horthy and @vaibcode's weekly AI engineering show on the No Slop Manifesto. Dex's aim: team leads can take and remix these ideas to set their company's values.",
+   "added_at": "2026-12-03T05:12:58-07:00",
+   "edition": "2026-12-03"
+  },
+  {
+   "id": "x-2128187446709940586",
+   "type": "video",
+   "title": "Where SlopCodeBench's ~150 lint rules came from (clip)",
+   "author": "dexhorthy",
+   "url": "https://x.com/dexhorthy/status/2128187446709940586",
+   "date": "2026-12-02",
+   "duration_s": 26,
+   "summary_status": "done",
+   "has_local_copy": true,
+   "has_transcript": false,
+   "summary": "26-second clip: @GOrlanski built about 150 custom Python lint rules in the SlopCodeBench work to catch patterns models write that most humans wouldn't let past a pre-AI code review.",
+   "added_at": "2026-12-03T05:12:58-07:00",
+   "edition": "2026-12-03"
+  },
+  {
+   "id": "yt-s-SkdBi5b10",
+   "type": "video",
+   "title": "This New Rust Framework Made My App 2x Faster (Exact explainer)",
+   "author": "ccheever",
+   "url": "https://www.youtube.com/watch?v=s-SkdBi5b10",
+   "posted_in": "https://x.com/ccheever/status/2128196595141464553",
+   "date": "2026-12-02",
+   "duration_s": 887,
+   "summary_status": "done",
+   "has_local_copy": true,
+   "has_transcript": false,
+   "summary": "Elie Steinbock's 14:47 walkthrough of Exact (github.com/expo/exact), Expo's agent-native app framework written in Rust, which @ccheever recommended as a good explanation. UI is written in a declarative language called Contract and data logic in TypeScript or Rust; it renders with native platform controls (UIKit, AppKit, DOM on web).",
+   "added_at": "2026-12-03T05:12:58-07:00",
+   "edition": "2026-12-03"
+  },
+  {
+   "id": "x-2128142149602648330",
+   "type": "post",
+   "title": null,
+   "author": "zachlloydtweets",
+   "url": "https://x.com/zachlloydtweets/status/2128142149602648330",
+   "date": "2026-12-02",
+   "added_at": "2026-12-03T05:12:58-07:00",
+   "edition": "2026-12-03"
+  },
+  {
+   "id": "x-2128224903812006072",
+   "type": "post",
+   "title": null,
+   "author": "poteto",
+   "url": "https://x.com/poteto/status/2128224903812006072",
+   "date": "2026-12-02",
+   "added_at": "2026-12-03T05:12:58-07:00",
+   "edition": "2026-12-03"
+  },
+  {
+   "id": "x-2128276336838099084",
+   "type": "post",
+   "title": null,
+   "author": "Baconbrix",
+   "url": "https://x.com/Baconbrix/status/2128276336838099084",
+   "date": "2026-12-02",
+   "added_at": "2026-12-03T05:12:58-07:00",
+   "edition": "2026-12-03"
+  },
+  {
+   "id": "x-2128278191341203879",
+   "type": "post",
+   "title": null,
+   "author": "poteto",
+   "url": "https://x.com/poteto/status/2128278191341203879",
+   "date": "2026-12-03",
+   "added_at": "2026-12-03T05:12:58-07:00",
+   "edition": "2026-12-03"
   }
  ],
  "schema_version": 2

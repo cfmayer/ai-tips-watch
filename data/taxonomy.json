@@ -390,6 +390,10 @@
     "ipa",
     "ios"
    ]
+  },
+  {
+   "name": "Frameworks",
+   "keywords": []
   }
  ]
 }

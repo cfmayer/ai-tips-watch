@@ -5,8 +5,157 @@
   <link rel="self" type="application/atom+xml" href="https://cfmayer.github.io/ai-tips-watch/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/"/>
   <id>https://cfmayer.github.io/ai-tips-watch/</id>
-  <updated>2026-12-02T05:11:47-07:00</updated>
+  <updated>2026-12-03T05:12:58-07:00</updated>
   <author><name>Grok Bot Tips Watch</name></author>
+  <entry>
+    <title>Models &amp; evaluation › Model releases: OpenAI models are now in Grok Build</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2128278191341203879"/>
+    <link rel="related" href="https://x.com/poteto/status/2128278191341203879"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2128278191341203879</id>
+    <published>2026-12-03T00:00:36.000Z</published>
+    <updated>2026-12-03T05:12:58-07:00</updated>
+    <author><name>@poteto</name></author>
+    <category term="edition-2026-12-03"/>
+    <summary>• OpenAI models are now in Grok Build: Grok Build now offers OpenAI models, including the GPT 6 family, alongside its other third-party models; the announcement video shows picking one from &quot;Other models&quot; in the Search models menu. (Source: https://x.com/poteto/status/2128278191341203879)</summary>
+  </entry>
+  <entry>
+    <title>Grok Bot › Connectors &amp; apps: 54 new connectors in November, including Expo</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2128276336838099084"/>
+    <link rel="related" href="https://x.com/Baconbrix/status/2128276336838099084"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2128276336838099084</id>
+    <published>2026-12-02T23:53:14.000Z</published>
+    <updated>2026-12-03T05:12:58-07:00</updated>
+    <author><name>@Baconbrix</name></author>
+    <category term="edition-2026-12-03"/>
+    <summary>• 54 new connectors in November, including Expo: Grok Bot shipped 54 connectors in November, and bots now work alongside you in Microsoft Teams. New ones include Google Search Console, Google Analytics, QuickBooks, PayPal, NetSuite, Databricks Genie, Expo, AWS Context, Superhuman, Front, Obsidian and Uber. Try the Expo connector. (Source: https://x.com/Baconbrix/status/2128276336838099084)</summary>
+  </entry>
+  <entry>
+    <title>Code quality › Review &amp; judgment: No Slop Manifesto deep dive (clip)</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2128232746921381932"/>
+    <link rel="related" href="https://x.com/dexhorthy/status/2128232746921381932"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2128232746921381932</id>
+    <published>2026-12-02T21:00:02.000Z</published>
+    <updated>2026-12-03T05:12:58-07:00</updated>
+    <author><name>@dexhorthy</name></author>
+    <category term="edition-2026-12-03"/>
+    <summary>51-second clip from Dex Horthy and @vaibcode&#x27;s weekly AI engineering show on the No Slop Manifesto. Dex&#x27;s aim: team leads can take and remix these ideas to set their company&#x27;s values.
+• 0:15 Ask &quot;did you read this yourself?&quot;: When a teammate sends you what looks like unreviewed AI output, ask them directly whether they read it before sending. The manifesto&#x27;s version: when someone sends you slop, tell them kindly and ask them to review it first.
+• 0:31 Label throwaway AI artifacts as such: Deliberately vibe-coded artifacts (like a quick metrics dashboard) are fine if you say so up front: &quot;this is a vibe-coded slop artifact, here&#x27;s what I want you to take away from it&quot;. Then the reader can skim it with the right mindset. (Source: https://x.com/dexhorthy/status/2128232746921381932)</summary>
+  </entry>
+  <entry>
+    <title>Software factories › Architecture &amp; orchestration: How Warp&#x27;s software factory pipeline works</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2128230520068915221"/>
+    <link rel="related" href="https://x.com/BHolmesDev/status/2128230520068915221"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2128230520068915221</id>
+    <published>2026-12-02T20:51:11.000Z</published>
+    <updated>2026-12-03T05:12:58-07:00</updated>
+    <author><name>@BHolmesDev</name></author>
+    <category term="edition-2026-12-03"/>
+    <summary>Ben Holmes (Warp) walks through Warp&#x27;s factory.yaml pipeline, shared by @zachlloydtweets as a full deep dive. The 13-second video is a silent tour of the pipeline&#x27;s state diagram (work stages and a separate qa graph); the tips come from the post text.
+• Define the pipeline as code with a routing start stage: Warp&#x27;s factory is defined in a factory.yaml file and visualized as a state diagram: research, triage, design exploration, spec, implementation, security-check and code review. A &quot;start&quot; stage routes by the ask: mock something up → design exploration, a plan → spec, a trivial task → implement, a PR review → review, ambiguous or unknown scope → triage. Agents declare each transition, with human checkpoints at key decisions.
+• Run research in a cheap, read-only worker: Make research an optional first phase that uses a lightweight model in a separate, read-only worker and collapses its findings into a small report; then hand code changes to a task worker that does most of the work in a single context window.
+• Let the agent skip review on obvious changes: Review is the default stage, but the agent may skip it when a change&#x27;s full effect is obvious on sight (copy tweaks, flag flips, config changes). In Warp&#x27;s benchmarking, adversarial review gave marginal quality gains on obvious changes compared with the token cost on every PR.
+• A security-check stage for sensitive diffs: Add a dedicated security-check pass that runs whenever a diff touches security-sensitive surfaces and can escalate to human review with proposed changes.
+• Bake UI verification and a QA cron graph into the factory: Build end-to-end UI verification into the implement stage: include a skill on how to sandbox your app and let the agent click around what it built with computer use. Separately, a QA agent graph wakes on a cron schedule to review the app holistically and spot frontend bugs that slipped in. (Source: https://x.com/BHolmesDev/status/2128230520068915221)</summary>
+  </entry>
+  <entry>
+    <title>Prompting › Steering &amp; context: Learn precise words so you can ask for more</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2128224903812006072"/>
+    <link rel="related" href="https://x.com/poteto/status/2128224903812006072"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2128224903812006072</id>
+    <published>2026-12-02T20:28:52.000Z</published>
+    <updated>2026-12-03T05:12:58-07:00</updated>
+    <author><name>@poteto</name></author>
+    <category term="edition-2026-12-03"/>
+    <summary>• Learn precise words so you can ask for more: You can only ask for what you can imagine, so learn the terms: coyote time, hitstop, impact frame, perceived latency, optimistic UI, graceful degradation, progressive disclosure, information scent, liveness, deadlock freedom, linearizability, vacuously true. pstack&#x27;s /reframe skill helps you learn and use words like these (github.com/cursor/plugins/blob/main/pstack/skills/reframe/SKILL.md). (Source: https://x.com/poteto/status/2128224903812006072)</summary>
+  </entry>
+  <entry>
+    <title>Grok Bot › Connectors &amp; apps: Best practices for building team Bots</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2128207123431797100"/>
+    <link rel="related" href="https://x.com/ericzakariasson/status/2128207123431797100"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2128207123431797100</id>
+    <published>2026-12-02T19:18:13.000Z</published>
+    <updated>2026-12-03T05:12:58-07:00</updated>
+    <author><name>@ericzakariasson</name></author>
+    <category term="edition-2026-12-03"/>
+    <summary>Eric Zakariasson&#x27;s write-up of lessons from building a popular internal team bot that provisions accounts and subscriptions for GTM, recruiting, engineering and support.
+• Turn your team tool&#x27;s API into an MCP: If your team tool already has an API, wrap it as an MCP (an App in Grok Bot) and reuse its existing sign-in and permissions. To skip wiring it by hand, hand the API to the Tinkabot template: point it at your endpoints and it scaffolds an MCP server and skills, tests it locally, and packages it as a plugin you can share with your team.
+• Put guardrails and helpful errors in the MCP itself: Don&#x27;t count on the bot to remember the rules: build hard limits into the MCP (per-user limits, allowed domains, approval flows for risky actions). When a call hits a limit, return why it failed and what to do next instead of a bare error, and return useful state with each result (e.g. how many accounts the user has left) so the bot doesn&#x27;t need a second call.
+• Log every bot action and let the bot read the logs: Log every action the bot takes (who asked, what it called, what happened) and give the bot access to those logs, so it can see how it&#x27;s performing, notice failures, and debug itself when someone asks &quot;did the account get created?&quot;
+• Give your team bot an /onboarding skill: Ask your bot to create an /onboarding skill, described in plain words, e.g. &quot;Greet the user, explain your capabilities briefly with bullets, and then ask them to connect {your MCP}&quot;. A good first interaction means less handholding later and more trust in the bot.
+• Store behavior and style as skills: Define what the bot can do, how it should do it and its tool conditionals as skills (e.g. if a lookup doesn&#x27;t find a user, ask whether they made a typo; answer in short bullets). You can just ask the bot to make the change and it updates the right skills itself.
+• Dogfood by having the bot simulate a user: Before real users arrive, ask the bot to &quot;Simulate a new onboarding and walk me through what a new user sees&quot;, and after changes, &quot;simulate a conversation and all edge cases&quot;. This caught auth and connection edge cases, tools failing silently, and missing read-only lookups. Don&#x27;t try to one-shot it: ship something small and learn from real users.
+• Answer a support channel with a routine and a /help skill: Point all questions about the bot to one Slack channel, and give the bot a routine that reads each new message there and answers with a /help skill built from the most common questions. When it can&#x27;t answer, it pings you.
+• Let a daily routine improve the /help skill: Add a daily routine that reviews the channel&#x27;s questions and answers and proposes /help skill updates based on what actually solved each problem. After VPN and local-network errors were folded in, the bot learned to check whether the service is up and route those users straight to IT. (Source: https://x.com/ericzakariasson/status/2128207123431797100)</summary>
+  </entry>
+  <entry>
+    <title>Mobile &amp; app building › Frameworks: This New Rust Framework Made My App 2x Faster (Exact explainer)</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-yt-s-SkdBi5b10"/>
+    <link rel="related" href="https://www.youtube.com/watch?v=s-SkdBi5b10"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-yt-s-SkdBi5b10</id>
+    <published>2026-12-02T18:36:22.000Z</published>
+    <updated>2026-12-03T05:12:58-07:00</updated>
+    <author><name>@ccheever</name></author>
+    <category term="edition-2026-12-03"/>
+    <summary>Elie Steinbock&#x27;s 14:47 walkthrough of Exact (github.com/expo/exact), Expo&#x27;s agent-native app framework written in Rust, which @ccheever recommended as a good explanation. UI is written in a declarative language called Contract and data logic in TypeScript or Rust; it renders with native platform controls (UIKit, AppKit, DOM on web).
+• Try Exact by asking an agent: To try Exact, just tell an AI agent to make an app, or port an existing one, using github.com/expo/exact.
+• 8:38 Contract reuses CSS vocabulary agents already know: Exact&#x27;s UI language, Contract, isn&#x27;t meant to be hand-written by humans. It uses standard CSS layout and property names, so agents (and web developers) already know the vocabulary, without shipping a browser engine to native platforms.
+• 10:02 When porting, keep data logic in your existing language: When porting an existing TypeScript app to Exact, write the data logic in TypeScript so you can reuse much of the existing code; that made the transition easy.
+• 12:30 Agent-friendly UI tests and errors: Exact&#x27;s UI tests (app.test.contract) read like short command lists, e.g. tap &quot;Add&quot;, then type into a field and press Enter. An agent that had never used Contract or Exact knew what to do, and the framework&#x27;s errors are good feedback for agents when they hit barriers. (Source: https://www.youtube.com/watch?v=s-SkdBi5b10)</summary>
+  </entry>
+  <entry>
+    <title>Software factories › Architecture &amp; orchestration: The next hard problems in software engineering</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2128190678521860411"/>
+    <link rel="related" href="https://x.com/zachlloydtweets/status/2128190678521860411"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2128190678521860411</id>
+    <published>2026-12-02T18:12:52.000Z</published>
+    <updated>2026-12-03T05:12:58-07:00</updated>
+    <author><name>@zachlloydtweets</name></author>
+    <category term="edition-2026-12-03"/>
+    <summary>Zach Lloyd (Warp) on the problems teams need to solve in 2027 to let coding agents do more of the work: review and verification, long-horizon tasks, value metrics, self-improvement, security, team-owned setups, and determinism vs. orchestration.
+• Risk-graded review and merge policies: Unblock the pile of agent PRs waiting on humans with agentic risk assessment: let agents merge low-risk changes without human review and require a single reviewer for medium risk, while sensitive code keeps human review. Eval the risk grader&#x27;s calls after the fact and adjust it over time; what counts as risk depends on your business.
+• Ship agent-made videos and screenshots as evidence: Have agents provide computer-use videos and screenshots that humans can check in place of reading code; at Warp every user-facing change now comes with an agent-generated video of the feature. Also invest in QA harnesses that used to be infeasible, like agent-written programs that stress-test a feature with every type of input or simulate failure modes.
+• Gate long-horizon agent work with human checkpoints: As agents take on whole projects and an orchestrator splits them into subtasks, set up human gates and checkpoints (an inbox or other notification) so agents loop you in when async work needs review. The longer an agent runs unsupervised, the costlier building the wrong thing gets, so measure and eval how long tasks go.
+• Record every agent run and define the factory as code: Set up a closed loop now: record all agent conversations and define your factory as code so you know its state for each run, then track throughput, cost, defect rate and DORA metrics. These, plus online evals and benchmarks, are the prerequisites for self-improvement loops where agents suggest factory changes and A/B test them, and run a retro on every defect they push.
+• Lock down agent sandboxes: Move agents off laptops into cloud sandboxes with no long-lived secrets and no data exfiltration to the open internet, fully audited, with human gates to escalate privileges and clear attribution of whether an agent or a human took an action. Also run agents that continuously review new code for security, track CVEs and help manage dependencies.
+• Rough guardrails, not rigid waterfall or pure orchestration: Pure orchestration lets agents invent a different process on every project (hard to measure and improve); a rigid waterfall gets in the way of the model&#x27;s intelligence. Declare rough guardrails, gates and human-in-the-loop points, ideally in a schema rather than only in skills and files, and leave the rest to the agents. (Source: https://x.com/zachlloydtweets/status/2128190678521860411)</summary>
+  </entry>
+  <entry>
+    <title>Code quality › Lint rules &amp; bans: Where SlopCodeBench&#x27;s ~150 lint rules came from (clip)</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2128187446709940586"/>
+    <link rel="related" href="https://x.com/dexhorthy/status/2128187446709940586"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2128187446709940586</id>
+    <published>2026-12-02T18:00:01.000Z</published>
+    <updated>2026-12-03T05:12:58-07:00</updated>
+    <author><name>@dexhorthy</name></author>
+    <category term="edition-2026-12-03"/>
+    <summary>26-second clip: @GOrlanski built about 150 custom Python lint rules in the SlopCodeBench work to catch patterns models write that most humans wouldn&#x27;t let past a pre-AI code review.
+• 0:00 Turn every pattern that annoys you into a lint rule: SlopCodeBench&#x27;s roughly 150 custom Python lint rules came from a simple habit: every pattern seen in model-written code that annoyed the author became a rule. They&#x27;re opinionated, not the last word, but they capture what you consider good code. (Source: https://x.com/dexhorthy/status/2128187446709940586)</summary>
+  </entry>
+  <entry>
+    <title>Testing &amp; verification › Runtime &amp; end-to-end checks: Agents that replay past factory runs to prototype UI</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2128142781260710366"/>
+    <link rel="related" href="https://x.com/vikvang1/status/2128142781260710366"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2128142781260710366</id>
+    <published>2026-12-02T15:02:32.000Z</published>
+    <updated>2026-12-03T05:12:58-07:00</updated>
+    <author><name>@vikvang1</name></author>
+    <category term="edition-2026-12-03"/>
+    <summary>Quoted by @zachlloydtweets. A silent 12-second iOS Simulator recording, made by an agent replaying an old task run, showing a mobile factory app streaming the agent&#x27;s live working state (reading attachments, mirroring the task to Slack, searching code) inline in the chat.
+• Agents that verify their work need a cloud environment: If agents are going to verify what they build, give them a cloud environment for it, ideally flexible and self-hostable. At Warp, macOS compute plus computer use made it possible to build a mobile app they otherwise wouldn&#x27;t have had time or resources for.
+• 0:00 Replay past runs to preview a PR before writing code: Let your factory&#x27;s agents read the traces of past runs. Have an agent replay an old task run through the factory with computer use to see exactly what the real PR would look like before any code is written, a fast way to prototype UI such as how to show an agent&#x27;s working state, reasoning and tool calls. (Source: https://x.com/vikvang1/status/2128142781260710366)</summary>
+  </entry>
+  <entry>
+    <title>Software factories › Concepts &amp; adoption: A common scaffold instead of everyone&#x27;s own agent setup</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2128142149602648330"/>
+    <link rel="related" href="https://x.com/zachlloydtweets/status/2128142149602648330"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2128142149602648330</id>
+    <published>2026-12-02T15:00:02.000Z</published>
+    <updated>2026-12-03T05:12:58-07:00</updated>
+    <author><name>@zachlloydtweets</name></author>
+    <category term="edition-2026-12-03"/>
+    <summary>• A common scaffold instead of everyone&#x27;s own agent setup: Per-developer agent setups (skills, MCPs, workflows) don&#x27;t scale: leadership cares about token spend, insecure skills that could let a prompt-injected agent act as you, and uneven productivity. Build shared factory infrastructure as a &quot;common scaffold&quot;, a floor of productivity for the whole team with some rules enforced but as much freedom as possible. (Source: https://x.com/zachlloydtweets/status/2128142149602648330)</summary>
+  </entry>
   <entry>
     <title>Agent skills &amp; setup › Harnesses &amp; tools: Give every agent a feedback_tool</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2128029241019150337"/>
@@ -274,7 +423,7 @@
 • 0:25 Human code smells also trip up agents: SlopCodeBench data suggests the patterns humans find hard to maintain are the same ones that challenge models maintaining complex systems, so trust your sense of what&#x27;s messy: if it&#x27;s bad for people, it&#x27;s probably bad for agents too. (Source: https://x.com/dexhorthy/status/2127462668659261796)</summary>
   </entry>
   <entry>
-    <title>Grok Bot › Teams &amp; delegation: Grok Bot group chats are going read-only: how to migrate</title>
+    <title>Grok Bot › Teams &amp; delegation: Grok Bot group chats: usage cost and the coordinator-bot pattern</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2127458558119706729"/>
     <link rel="related" href="https://x.com/ericzakariasson/status/2127458558119706729"/>
     <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2127458558119706729</id>
@@ -282,7 +431,7 @@
     <updated>2026-12-01T05:05:53-07:00</updated>
     <author><name>@ericzakariasson</name></author>
     <category term="edition-2026-12-01"/>
-    <summary>Eric Zakariasson on why Grok Bot group chats are going read-only (every bot in the room reads every message, which burns usage) and how to move to a coordinator bot. A follow-up (https://x.com/ericzakariasson/status/2127467315360825508) says the switch was reverted for now to build a proper migration flow; the exact date isn&#x27;t set, but expect it within a week.
+    <summary>Eric Zakariasson on why Grok Bot group chats burn usage (every bot in the room reads every message) and how to use a coordinator bot instead. Update (Dec 2, https://x.com/ericzakariasson/status/2128275568068292972): group chats will NOT be deprecated and stay around for the foreseeable future, though that may be revisited later.
 • Use one coordinator bot instead of a group chat: Group chats burn through usage because every bot in the room reads every message. Pick one main bot as your coordinator and ask it to hand tasks to your specialist bots directly, so only the bots needed for the job wake up.
 • Keep shared rules in skills and shared state in a file: Turn standing rules into skills (just ask the bot to create them) and keep shared project state in a file on your bot computer. All your bots share the same computer, so they stay in sync without you repeating yourself across chats.
 • Want a shared room? Use a Slack or Teams channel: If you still want a shared room where you can watch bots and teammates work together, add your bots to a Slack or Teams channel instead of a Grok Bot group chat. (Source: https://x.com/ericzakariasson/status/2127458558119706729)</summary>
@@ -613,137 +762,5 @@
     <author><name>@mattpocockuk</name></author>
     <category term="edition-2026-11-25"/>
     <summary>• Study the cookout repo for code structure: Browse github.com/mattpocock/cookout (2,000 commits, not ready yet) to see Matt Pocock&#x27;s current thinking on how code should be structured. (Source: https://x.com/mattpocockuk/status/2125540436483711074)</summary>
-  </entry>
-  <entry>
-    <title>Prompting › Prompt templates: Hunt for implicit state machines</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2125524484857708594"/>
-    <link rel="related" href="https://x.com/ccheever/status/2125524484857708594"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2125524484857708594</id>
-    <published>2026-11-25T09:38:22Z</published>
-    <updated>2026-11-25T05:15:00-07:00</updated>
-    <author><name>@ccheever</name></author>
-    <category term="edition-2026-11-25"/>
-    <summary>• Hunt for implicit state machines: Tell an agent to look for implicit state machines in your code and the bugs they cause. Charlie Cheever did this on Exact and it found (and fixed) 4 real bugs. (Source: https://x.com/ccheever/status/2125524484857708594)</summary>
-  </entry>
-  <entry>
-    <title>Software factories › Security &amp; identity: Don&#x27;t let agents act as you</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2125433860460843443"/>
-    <link rel="related" href="https://x.com/zachlloydtweets/status/2125433860460843443"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2125433860460843443</id>
-    <published>2026-11-25T03:38:15Z</published>
-    <updated>2026-11-25T05:15:00-07:00</updated>
-    <author><name>@zachlloydtweets</name></author>
-    <category term="edition-2026-11-25"/>
-    <summary>• Don&#x27;t let agents act as you: Agents that use your identity can send slop people think is yours, do things you didn&#x27;t want (his assistant answered a password-reset email he hadn&#x27;t requested), or get prompt-injected into leaking data from your other tools. For factories, sandbox agents and give them service accounts instead of human identities. (Source: https://x.com/zachlloydtweets/status/2125433860460843443)</summary>
-  </entry>
-  <entry>
-    <title>Workflows › Delegation &amp; agent teams: Agent teams vs. factories: engineer either one</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2125427862065025030"/>
-    <link rel="related" href="https://x.com/zachlloydtweets/status/2125427862065025030"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2125427862065025030</id>
-    <published>2026-11-25T03:14:25Z</published>
-    <updated>2026-11-25T05:15:00-07:00</updated>
-    <author><name>@zachlloydtweets</name></author>
-    <category term="edition-2026-11-25"/>
-    <summary>• Agent teams vs. factories: engineer either one: The metaphor matters less than the engineering: agent teams are fine if they&#x27;re defined in code with metrics, evals, self-improvement loops and benchmarking. Teams and factories can also hand work to each other. (Source: https://x.com/zachlloydtweets/status/2125427862065025030)</summary>
-  </entry>
-  <entry>
-    <title>Software factories › Architecture &amp; orchestration: How to build a software factory you&#x27;ll actually use</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2125351601431089418"/>
-    <link rel="related" href="https://x.com/BHolmesDev/status/2125351601431089418"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2125351601431089418</id>
-    <published>2026-11-24T22:11:23Z</published>
-    <updated>2026-11-25T05:15:00-07:00</updated>
-    <author><name>@zachlloydtweets</name></author>
-    <category term="edition-2026-11-25"/>
-    <summary>Article by @BHolmesDev, recommended by Zach Lloyd as the most comprehensive guide he&#x27;s seen on setting up a software factory from scratch. It grows a plain backlog agent into a factory with a structured blueprint, triage and spec gates for human judgment, computer-use verification, and merge-risk assessment.
-• Write the factory as a blueprint, not a markdown list: Turn the step list into a YAML blueprint: each stage has a prompt (kept in its own Markdown file), named inputs, structured outputs and a `to` field for where work goes next, and runs on a worker sandbox with its own context (e.g. a foreman that talks to the user and a builder that writes code). Every run returns the same shape of result, and the flow can be visualized.
-• Label-triggered backlog runs: Start a factory task whenever a GitHub issue gets a `factory` label. For small, well-defined fixes on a native desktop app, runs with an open-weight model cost under a dollar per issue; deeper feature work needed a second look.
-• Gate implementation with triage and spec stages: Put triage before implementation to route each request: straight to implementation if well defined, to a spec session if it has open product decisions, or just answer it if it&#x27;s a question. In the spec stage the agent asks its questions first, then writes the product behavior and technical approach; the spec&#x27;s validation section becomes the checklist for verifying the work.
-• A UI verification skill with visual proof: Give agents computer use and an app-specific verification skill (how to start the app, connect to DevTools, walk the requested flow, record proof, plus a &#x27;gotchas&#x27; list it grows over time). The PR then carries visual proof: the path walked, a recording, and before/after screenshots.
-• Merge-risk assessment skill: Have the agent score each PR on alignment (matches the issue, no drive-by changes), impact (blast radius, auth/permissions/schema), verification, rollback cost (two-way vs one-way door) and error detection, combined into low/medium/high risk. Ask the implementer to run it before opening the PR so it can fix gaps first. Warp&#x27;s skill: warp.dev/merge-risk. (Source: https://x.com/BHolmesDev/status/2125351601431089418)</summary>
-  </entry>
-  <entry>
-    <title>Models &amp; evaluation › Benchmarking &amp; evaluation: Pick models, harnesses and skills on evidence</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2125348752814932162"/>
-    <link rel="related" href="https://x.com/zachlloydtweets/status/2125348752814932162"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2125348752814932162</id>
-    <published>2026-11-24T22:00:04Z</published>
-    <updated>2026-11-25T05:15:00-07:00</updated>
-    <author><name>@zachlloydtweets</name></author>
-    <category term="edition-2026-11-25"/>
-    <summary>• Pick models, harnesses and skills on evidence: Don&#x27;t choose models, harnesses and skills on vibes or public benchmarks alone. Run the same kinds of tasks on your own codebase through different configurations, compare quality and cost, look at where each succeeds and fails, and keep testing as the tools change. (Source: https://x.com/zachlloydtweets/status/2125348752814932162)</summary>
-  </entry>
-  <entry>
-    <title>Software factories › Concepts &amp; adoption: Warp Learn: free software-factory course</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2125346947997548846"/>
-    <link rel="related" href="https://x.com/zachlloydtweets/status/2125346947997548846"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2125346947997548846</id>
-    <published>2026-11-24T21:52:54Z</published>
-    <updated>2026-11-25T05:15:00-07:00</updated>
-    <author><name>@zachlloydtweets</name></author>
-    <category term="edition-2026-11-25"/>
-    <summary>• Warp Learn: free software-factory course: Warp Learn (warp.dev/learn) is a free, hands-on course that builds from a backlog agent up to a multi-stage factory with specs, verification and risk assessment. (Source: https://x.com/zachlloydtweets/status/2125346947997548846)</summary>
-  </entry>
-  <entry>
-    <title>Models &amp; evaluation › Model picks: poteto&#x27;s current Cursor setup: Gemini Neon + Opus reviewer</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2125340394938593344"/>
-    <link rel="related" href="https://x.com/poteto/status/2125340394938593344"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2125340394938593344</id>
-    <published>2026-11-24T21:26:51Z</published>
-    <updated>2026-11-25T05:15:00-07:00</updated>
-    <author><name>@poteto</name></author>
-    <category term="edition-2026-11-25"/>
-    <summary>• poteto&#x27;s current Cursor setup: Gemini Neon + Opus reviewer: poteto now daily-drives Gemini Neon in Cursor, using it as both orchestrator and executor, with Opus as the reviewer. (Source: https://x.com/poteto/status/2125340394938593344)</summary>
-  </entry>
-  <entry>
-    <title>Grok Bot › Personal admin &amp; money: Grok Bot finds, files and gets approval for an unclaimed-money claim</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2125272594828103712"/>
-    <link rel="related" href="https://x.com/Baconbrix/status/2125272594828103712"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2125272594828103712</id>
-    <published>2026-11-24T16:57:26Z</published>
-    <updated>2026-11-25T05:15:00-07:00</updated>
-    <author><name>@Baconbrix</name></author>
-    <category term="edition-2026-11-25"/>
-    <summary>20-second recap video (made by Evan Bacon&#x27;s Motion Bot) of Grok Bot running his unclaimed-money prompt: it checks state lists, reports $315.73 across two properties in Texas, files the claim after he says &quot;Do it&quot;, and Texas approves it 21 minutes after the search started. The prompt itself is in an earlier card (Prompt: find and claim your unclaimed money).
-• Event-triggered recap videos: Evan Bacon&#x27;s Motion Bot made the recap video on its own: the claim approval arriving about 20 minutes after filing triggered it.
-• 0:03 Unclaimed money: review the matches, then say &quot;Do it&quot;: After the unclaimed-money prompt, Grok Bot checks each state&#x27;s list, then shows what it found before filing: here $315.73 across two Texas properties, plus how to claim (file with a photo ID). The claim only went in after the reply &quot;Do it&quot;.
-• 0:08 Have a photo ID ready for the filing step: Expect the filing step to need a photo ID upload. In this run Texas approved the claim the same day: 21 minutes from search to approval (8:39 to 9:00 AM). (Source: https://x.com/Baconbrix/status/2125272594828103712)</summary>
-  </entry>
-  <entry>
-    <title>Software factories › Architecture &amp; orchestration: PR attribution for agent work</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2125264800175260039"/>
-    <link rel="related" href="https://x.com/zachlloydtweets/status/2125264800175260039"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2125264800175260039</id>
-    <published>2026-11-24T16:26:28Z</published>
-    <updated>2026-11-25T05:15:00-07:00</updated>
-    <author><name>@zachlloydtweets</name></author>
-    <category term="edition-2026-11-25"/>
-    <summary>• PR attribution for agent work: Warp&#x27;s model: on human-initiated PRs the human is the author, the agent is the reviewer, and the human merges (agent-as-author broke tooling and removed human responsibility). Fully automated PRs have the agent as author. For PRs from a multi-person Slack or Jira thread, the original prompter is the author and commits are attributed across collaborators. Make it configurable. (Source: https://x.com/zachlloydtweets/status/2125264800175260039)</summary>
-  </entry>
-  <entry>
-    <title>Software factories › Measurement &amp; improvement: Measure whether agents make you better, not just busier</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2125243114948599941"/>
-    <link rel="related" href="https://x.com/zachlloydtweets/status/2125243114948599941"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2125243114948599941</id>
-    <published>2026-11-24T15:00:18Z</published>
-    <updated>2026-11-25T05:15:00-07:00</updated>
-    <author><name>@zachlloydtweets</name></author>
-    <category term="edition-2026-11-25"/>
-    <summary>• Measure whether agents make you better, not just busier: Look across the workflow: how long work takes, how much is automated, what a PR costs, how much business value it adds, and where agents spend time on work that doesn&#x27;t help. More PRs isn&#x27;t the goal; record agent runs and measure results so you can tune and improve them. (Source: https://x.com/zachlloydtweets/status/2125243114948599941)</summary>
-  </entry>
-  <entry>
-    <title>Grok Bot › Directory &amp; templates: Editing and refreshing your grok-bot.directory listing</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2124941358339178841"/>
-    <link rel="related" href="https://x.com/ericzakariasson/status/2124941358339178841"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2124941358339178841</id>
-    <published>2026-11-23T19:01:13Z</published>
-    <updated>2026-11-24T05:20:00-07:00</updated>
-    <author><name>@ericzakariasson</name></author>
-    <category term="edition-2026-11-24"/>
-    <summary>Replies from Eric Zakariasson explaining the new edit and refresh controls for community apps on grok-bot.directory, and how official apps differ.
-• Edit your community listing on grok-bot.directory: Sign in to grok-bot.directory with GitHub (the account that submitted the app), open your submissions and hit Edit to change its name, description, logo and website. A new name or description reruns the security check, so the listing is hidden for a few minutes. If the app isn&#x27;t in your list, claim it from its page first.
-• Refresh re-reads plugin.json; set displayName: The directory doesn&#x27;t pull changes on its own: Refresh in your submissions re-reads your repo&#x27;s plugin.json and follows renames and moves. To show a friendlier name (e.g. &quot;PR Genie&quot;), add displayName to plugin.json and hit Refresh.
-• Official apps: edit the marketplace&#x27;s .cursor-plugin/plugin.json: Official apps mirror the marketplace catalog and can&#x27;t be claimed on the directory. The marketplace reads .cursor-plugin/plugin.json, not .grok-plugin/plugin.json, so change the description there; it syncs to the directory overnight. (Source: https://x.com/ericzakariasson/status/2124941358339178841)</summary>
   </entry>
 </feed>
