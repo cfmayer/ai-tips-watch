@@ -6,7 +6,7 @@
   "scope_short": "Grok Bot, Cursor, agent skills, prompting and AI coding workflows",
   "scope_about": "Grok Bot and other AI tools (coding agents, Cursor, Claude Code, Codex, agent skills, prompting and workflows)"
  },
- "last_run": "2026-12-04T05:14:05-07:00",
+ "last_run": "2026-12-05T05:09:05-07:00",
  "window": {
   "start": "2026-11-12",
   "end": "2026-11-19"
@@ -163,6 +163,14 @@
    "window": "2026-12-03T12:10:00Z/2026-12-04T12:10:00Z",
    "tips_added": 41,
    "sources_added": 11,
+   "source_summaries_updated": 0
+  },
+  {
+   "at": "2026-12-05T05:09:05-07:00",
+   "edition": "2026-12-05",
+   "window": "2026-12-04T12:10:00Z/2026-12-05T12:10:00Z",
+   "tips_added": 17,
+   "sources_added": 13,
    "source_summaries_updated": 0
   }
  ],
@@ -7719,6 +7727,339 @@
    "date": "2026-12-04",
    "added_at": "2026-12-04T05:14:05-07:00",
    "edition": "2026-12-04"
+  },
+  {
+   "source_type": "video",
+   "tags": [
+    "mcp",
+    "connectors"
+   ],
+   "date": "2026-12-04",
+   "id": "x-2128894599921914193",
+   "source_id": "x-2128894599921914193",
+   "author": "Baconbrix",
+   "source_url": "https://x.com/Baconbrix/status/2128894599921914193",
+   "posted_at": "2026-12-04T16:50:00Z",
+   "topic": "Grok Bot",
+   "subcategory": "Connectors & apps",
+   "title": "Animated Lego build guides in chat",
+   "tip": "Add the Lego instructions MCP server (https://lego.bacon.md/mcp) and ask @bot to use it: ask how to build a set and you get an inline 3D card with a step slider that animates the build, a Parts list for sorting bricks, and a model you can orbit. It also does sculpture creation for Lego models.",
+   "added_at": "2026-12-05T05:09:05-07:00",
+   "edition": "2026-12-05"
+  },
+  {
+   "source_type": "post",
+   "tags": [
+    "mcp",
+    "ui"
+   ],
+   "date": "2026-12-04",
+   "id": "x-2128909866567881086",
+   "source_id": "x-2128894599921914193",
+   "author": "Baconbrix",
+   "source_url": "https://x.com/Baconbrix/status/2128909866567881086",
+   "posted_at": "2026-12-04T17:50:00Z",
+   "topic": "Grok Bot",
+   "subcategory": "Connectors & apps",
+   "title": "Inline cards come from MCP UI",
+   "tip": "The interactive inline cards in Grok Bot chat are MCP UI, which also works for other visual tools like Excalidraw and Canva.",
+   "added_at": "2026-12-05T05:09:05-07:00",
+   "edition": "2026-12-05"
+  },
+  {
+   "source_type": "video",
+   "tags": [
+    "harness",
+    "warp"
+   ],
+   "date": "2026-12-04",
+   "id": "x-2128896938829291642-1",
+   "source_id": "x-2128896938829291642",
+   "author": "zachlloydtweets",
+   "source_url": "https://x.com/warpdotdev/status/2128895578142916825",
+   "video_timestamp": "0:00",
+   "posted_at": "2026-12-04T16:59:00Z",
+   "topic": "Software factories",
+   "subcategory": "Architecture & orchestration",
+   "title": "Pick the harness per worker",
+   "tip": "In a Warp factory, each worker has its own Harness setting (Warp, Claude Code, Codex or Pi). Mix harnesses for different stages of work, e.g. run the implementing worker on Pi with a key from any Pi provider.",
+   "credit": "@warpdotdev",
+   "added_at": "2026-12-05T05:09:05-07:00",
+   "edition": "2026-12-05"
+  },
+  {
+   "source_type": "post",
+   "tags": [
+    "harness",
+    "benchmarking"
+   ],
+   "date": "2026-12-04",
+   "id": "x-2128896938829291642-2",
+   "source_id": "x-2128896938829291642",
+   "author": "zachlloydtweets",
+   "source_url": "https://x.com/warpdotdev/status/2128895578142916825",
+   "posted_at": "2026-12-04T16:59:00Z",
+   "topic": "Software factories",
+   "subcategory": "Measurement & improvement",
+   "title": "Benchmark harnesses on your own tasks",
+   "tip": "Don't pick a harness on reputation: benchmark Pi, Claude Code, Codex and Warp by sampling your own tasks.",
+   "credit": "@warpdotdev",
+   "added_at": "2026-12-05T05:09:05-07:00",
+   "edition": "2026-12-05"
+  },
+  {
+   "source_type": "post",
+   "tags": [
+    "factories",
+    "team"
+   ],
+   "date": "2026-12-04",
+   "id": "x-2128895341328036072",
+   "source_id": "x-2128895341328036072",
+   "author": "zachlloydtweets",
+   "source_url": "https://x.com/zachlloydtweets/status/2128895341328036072",
+   "posted_at": "2026-12-04T16:52:00Z",
+   "topic": "Software factories",
+   "subcategory": "Concepts & adoption",
+   "title": "Give non-engineers a paved path",
+   "tip": "Centralize skills, workflows and sandboxes in a cloud factory so design, product, sales and ops can contribute through a standard workflow, instead of each person checking out repos, setting up skills and MCPs, and picking agents and models on their own. It's better for productivity and security.",
+   "added_at": "2026-12-05T05:09:05-07:00",
+   "edition": "2026-12-05"
+  },
+  {
+   "source_type": "post",
+   "tags": [
+    "factories",
+    "team"
+   ],
+   "date": "2026-12-04",
+   "id": "x-2128952658035921210",
+   "source_id": "x-2128952658035921210",
+   "author": "zachlloydtweets",
+   "source_url": "https://x.com/zachlloydtweets/status/2128952658035921210",
+   "posted_at": "2026-12-04T20:40:00Z",
+   "topic": "Software factories",
+   "subcategory": "Concepts & adoption",
+   "title": "Factories set a floor for agent use",
+   "tip": "To raise the rest of the team toward how your best engineers use coding agents, standardize workflows as factories: defined as code, running in the cloud, open to everyone. When one engineer learns something, it reaches everyone by default.",
+   "added_at": "2026-12-05T05:09:05-07:00",
+   "edition": "2026-12-05"
+  },
+  {
+   "source_type": "post",
+   "tags": [
+    "factories"
+   ],
+   "date": "2026-12-04",
+   "id": "x-2128981992230256796",
+   "source_id": "x-2128981992230256796",
+   "author": "zachlloydtweets",
+   "source_url": "https://x.com/zachlloydtweets/status/2128981992230256796",
+   "posted_at": "2026-12-04T22:37:00Z",
+   "topic": "Software factories",
+   "subcategory": "Concepts & adoption",
+   "title": "What a factory is",
+   "tip": "Think of a software factory as infrastructure teams use to codify, measure and iterate on their agent capabilities. Defined that way, it doesn't conflict with human creativity or precision.",
+   "added_at": "2026-12-05T05:09:05-07:00",
+   "edition": "2026-12-05"
+  },
+  {
+   "source_type": "post",
+   "tags": [
+    "apple health",
+    "ios"
+   ],
+   "date": "2026-12-04",
+   "id": "x-2128956002213224739",
+   "source_id": "x-2128956002213224739",
+   "author": "Baconbrix",
+   "source_url": "https://x.com/Baconbrix/status/2128956002213224739",
+   "posted_at": "2026-12-04T20:53:00Z",
+   "topic": "Grok Bot",
+   "subcategory": "Connectors & apps",
+   "title": "Connect Apple Health on iOS",
+   "tip": "In the latest Grok Bot iOS app you can let Grok Bot analyze and monitor your Apple Health data: rich charts, recurring checkups and health suggestions. It reads only the Health data you allow, when you ask, and never changes it.",
+   "added_at": "2026-12-05T05:09:05-07:00",
+   "edition": "2026-12-05"
+  },
+  {
+   "source_type": "post",
+   "tags": [
+    "apple health",
+    "permissions"
+   ],
+   "date": "2026-12-04",
+   "id": "x-2128967492764864948",
+   "source_id": "x-2128956002213224739",
+   "author": "Baconbrix",
+   "source_url": "https://x.com/Baconbrix/status/2128967492764864948",
+   "posted_at": "2026-12-04T21:39:00Z",
+   "topic": "Grok Bot",
+   "subcategory": "Connectors & apps",
+   "title": "Health access grows with your questions",
+   "tip": "Grok Bot doesn't ask for every Health category up front. When a question needs data outside what you've granted (e.g. sleep metrics), it asks in chat for just that kind of data. Your settings list what it has asked for so far.",
+   "added_at": "2026-12-05T05:09:05-07:00",
+   "edition": "2026-12-05"
+  },
+  {
+   "source_type": "video",
+   "tags": [
+    "connectors",
+    "sleep"
+   ],
+   "date": "2026-12-04",
+   "id": "x-2128994233893970169",
+   "source_id": "x-2128994233893970169",
+   "author": "Baconbrix",
+   "source_url": "https://x.com/Baconbrix/status/2128994233893970169",
+   "video_timestamp": "0:12",
+   "posted_at": "2026-12-04T23:25:00Z",
+   "topic": "Grok Bot",
+   "subcategory": "Connectors & apps",
+   "title": "Eight Sleep connector",
+   "tip": "Link an Eight Sleep Pod with the official connector (https://grok.com/marketplace/plugins/cursor/eight-sleep) to track recovery alongside Apple Health. Ask \"How was last night's sleep?\", \"Cool my Pod to -2\", \"Set my alarm for 6:00 AM\" or \"Warm my side up a little\". Needs a Pod and an active Autopilot membership.",
+   "credit": "@eightsleep",
+   "added_at": "2026-12-05T05:09:05-07:00",
+   "edition": "2026-12-05"
+  },
+  {
+   "source_type": "video",
+   "tags": [
+    "steering"
+   ],
+   "date": "2026-12-04",
+   "id": "x-2128957514918015130-8",
+   "source_id": "x-2128957514918015130",
+   "author": "dexhorthy",
+   "source_url": "https://x.com/dexhorthy/status/2128957514918015130",
+   "video_timestamp": "0:08",
+   "posted_at": "2026-12-04T21:00:00Z",
+   "topic": "Prompting",
+   "subcategory": "Steering & context",
+   "title": "Change yourself, not the harness",
+   "tip": "When the model gets something wrong and you have to steer it, change how you work with it rather than the harness or model. If a phrasing works better the second time, use that phrasing every time from then on.",
+   "credit": "With @vaibcode",
+   "added_at": "2026-12-05T05:09:05-07:00",
+   "edition": "2026-12-05"
+  },
+  {
+   "source_type": "video",
+   "tags": [
+    "skills",
+    "output templates"
+   ],
+   "date": "2026-12-04",
+   "id": "x-2128957514918015130-34",
+   "source_id": "x-2128957514918015130",
+   "author": "dexhorthy",
+   "source_url": "https://x.com/dexhorthy/status/2128957514918015130",
+   "video_timestamp": "0:34",
+   "posted_at": "2026-12-04T21:00:00Z",
+   "topic": "Agent skills & setup",
+   "subcategory": "Review & explainer skills",
+   "title": "Most skills are output templates",
+   "tip": "At least 80% of the skills Dex uses daily are output templates: how he wants the agent to communicate with him and write what other humans will read. E.g. a show-me skill, so he can just ask for \"a show me block that explains this PR\" and get pseudocode, call trees or a file-layout change instead of prose.",
+   "added_at": "2026-12-05T05:09:05-07:00",
+   "edition": "2026-12-05"
+  },
+  {
+   "source_type": "post",
+   "tags": [
+    "code review",
+    "agents"
+   ],
+   "date": "2026-12-04",
+   "id": "x-2128943014953497042",
+   "source_id": "x-2128943014953497042",
+   "author": "dexhorthy",
+   "source_url": "https://x.com/aiDotEngineer/status/2128942423346753694",
+   "posted_at": "2026-12-04T20:02:00Z",
+   "topic": "Code quality",
+   "subcategory": "Review & judgment",
+   "title": "Review agent PRs in dependency order",
+   "tip": "Don't review an agent's PR in alphabetical file order. Have it laid out database first, then API, then UI, with evidence of what changed.",
+   "credit": "@ross_cefalu and @dexhorthy via @aiDotEngineer",
+   "added_at": "2026-12-05T05:09:05-07:00",
+   "edition": "2026-12-05"
+  },
+  {
+   "source_type": "video",
+   "tags": [
+    "shopping"
+   ],
+   "date": "2026-12-04",
+   "id": "x-2128990838843986081",
+   "source_id": "x-2128990838843986081",
+   "author": "Baconbrix",
+   "source_url": "https://x.com/Baconbrix/status/2128990838843986081",
+   "video_timestamp": "0:01",
+   "posted_at": "2026-12-04T23:12:00Z",
+   "topic": "Grok Bot",
+   "subcategory": "Shopping & travel",
+   "title": "Add to cart while shopping",
+   "tip": "Product cards in Grok Bot shopping now have Add to cart (with a quantity picker and a cart icon) next to Buy now, so you can collect items before checking out.",
+   "added_at": "2026-12-05T05:09:05-07:00",
+   "edition": "2026-12-05"
+  },
+  {
+   "source_type": "post",
+   "tags": [
+    "travel",
+    "images"
+   ],
+   "date": "2026-12-05",
+   "id": "x-2129060104440107167",
+   "source_id": "x-2129060104440107167",
+   "author": "Baconbrix",
+   "source_url": "https://x.com/Baconbrix/status/2129060104440107167",
+   "posted_at": "2026-12-05T03:47:00Z",
+   "topic": "Grok Bot",
+   "subcategory": "Shopping & travel",
+   "title": "Book a seat from a photo",
+   "tip": "Snap a photo of a friend's flight confirmation and ask Grok Bot to get you a seat next to them. In one shot it booked the seat and added his Known Traveler Number.",
+   "added_at": "2026-12-05T05:09:05-07:00",
+   "edition": "2026-12-05"
+  },
+  {
+   "source_type": "video",
+   "tags": [
+    "phone calls"
+   ],
+   "date": "2026-12-04",
+   "id": "x-2128929963403247774",
+   "source_id": "x-2128929963403247774",
+   "author": "poteto",
+   "source_url": "https://x.com/bot/status/2128928386970255681",
+   "video_timestamp": "0:00",
+   "posted_at": "2026-12-04T19:10:00Z",
+   "topic": "Grok Bot",
+   "subcategory": "Releases & features",
+   "title": "Calls from your own phone number",
+   "tip": "Grok Bot can now place calls from your own phone number, so the other side sees your caller ID. Watch the live transcript while it talks, hit Take over or End call if needed, and it updates your calendar when the call is done.",
+   "credit": "@bot",
+   "added_at": "2026-12-05T05:09:05-07:00",
+   "edition": "2026-12-05"
+  },
+  {
+   "source_type": "post",
+   "tags": [
+    "property-based testing",
+    "chaos",
+    "loops"
+   ],
+   "date": "2026-12-05",
+   "id": "x-2129006576908513451",
+   "source_id": "x-2129006576908513451",
+   "author": "GeoffreyHuntley",
+   "source_url": "https://x.com/GeoffreyHuntley/status/2129006576908513451",
+   "posted_at": "2026-12-05T00:14:00Z",
+   "topic": "Testing & verification",
+   "subcategory": "Property-based, fuzzing & formal",
+   "title": "Chaos LLM loops + property tests at scale",
+   "tip": "Huntley's netem + property-based-testing loop at scale: about $2k of chaos LLM loops with PBT turned up 51 real bugs in walgit (data quality and service availability) and patched them automatically. He's calling it the \"pain box\" technique.",
+   "credit": "Builds on his netem + https://hegel.dev tip",
+   "added_at": "2026-12-05T05:09:05-07:00",
+   "edition": "2026-12-05"
   }
  ],
  "sources": [
@@ -9835,6 +10176,170 @@
    "date": "2026-12-03",
    "added_at": "2026-12-04T05:14:05-07:00",
    "edition": "2026-12-04"
+  },
+  {
+   "id": "x-2128894599921914193",
+   "type": "video",
+   "title": "Lego instructions MCP for Grok Bot",
+   "author": "Baconbrix",
+   "url": "https://x.com/Baconbrix/status/2128894599921914193",
+   "posted_in": "https://x.com/Baconbrix/status/2128894599921914193",
+   "date": "2026-12-04",
+   "duration_s": 40,
+   "summary_status": "done",
+   "has_local_copy": true,
+   "summary": "40-second silent demo: asking Grok Bot to show how to build Lego sets brings up an inline 3D card; full screen, a slider animates the build step by step, a Parts list shows every piece, and you can orbit the model.",
+   "added_at": "2026-12-05T05:09:05-07:00",
+   "edition": "2026-12-05"
+  },
+  {
+   "id": "x-2128896938829291642",
+   "type": "video",
+   "title": "Pi agent harness in Warp software factories",
+   "author": "zachlloydtweets",
+   "url": "https://x.com/zachlloydtweets/status/2128896938829291642",
+   "posted_in": "https://x.com/warpdotdev/status/2128895578142916825",
+   "date": "2026-12-04",
+   "duration_s": 13,
+   "summary_status": "done",
+   "has_local_copy": true,
+   "summary": "Zach Lloyd quoting @warpdotdev: Warp factories can now use the Pi agent harness. The 13-second silent clip shows picking a worker's Harness (Warp, Claude Code, Codex or Pi), adding a provider key, and a blueprint (triage, spec, implement, handoff) whose builder worker runs on Pi.",
+   "note": "To engineer a factory that's best for your codebase, you need flexibility on every component, including the harness.",
+   "added_at": "2026-12-05T05:09:05-07:00",
+   "edition": "2026-12-05"
+  },
+  {
+   "id": "x-2128956002213224739",
+   "type": "thread",
+   "title": "Grok Bot + Apple Health",
+   "author": "Baconbrix",
+   "url": "https://x.com/Baconbrix/status/2128956002213224739",
+   "date": "2026-12-04",
+   "summary": "The Grok Bot iOS app can now read Apple Health data you allow. Includes Baconbrix's replies on how permissions work.",
+   "note": "Also announced by @bot and shared by @poteto: https://x.com/bot/status/2128962106926243931",
+   "added_at": "2026-12-05T05:09:05-07:00",
+   "edition": "2026-12-05"
+  },
+  {
+   "id": "x-2128994233893970169",
+   "type": "video",
+   "title": "Eight Sleep connector for Grok Bot",
+   "author": "Baconbrix",
+   "url": "https://x.com/Baconbrix/status/2128994233893970169",
+   "posted_in": "https://x.com/eightsleep/status/2128972980088602748",
+   "date": "2026-12-04",
+   "duration_s": 37,
+   "summary_status": "done",
+   "has_local_copy": true,
+   "summary": "Baconbrix quoting @eightsleep's 37-second promo (music only): ask Grok Bot about your sleep, cool or warm your Pod, and set alarms.",
+   "added_at": "2026-12-05T05:09:05-07:00",
+   "edition": "2026-12-05"
+  },
+  {
+   "id": "x-2128957514918015130",
+   "type": "video",
+   "title": "What's the best way to steer your agents?",
+   "author": "dexhorthy",
+   "url": "https://x.com/dexhorthy/status/2128957514918015130",
+   "posted_in": "https://x.com/dexhorthy/status/2128957514918015130",
+   "date": "2026-12-04",
+   "duration_s": 50,
+   "summary_status": "done",
+   "has_local_copy": true,
+   "summary": "50-second clip from AI That Works with @vaibcode (full episode https://youtu.be/a3T9Du5rOvo, already on this site). Dex explains he now changes how he works with the model instead of steering it, and shows his show-me skill.",
+   "added_at": "2026-12-05T05:09:05-07:00",
+   "edition": "2026-12-05"
+  },
+  {
+   "id": "x-2128943014953497042",
+   "type": "post",
+   "title": "Making agent PRs easier to review",
+   "author": "dexhorthy",
+   "url": "https://x.com/dexhorthy/status/2128943014953497042",
+   "posted_in": "https://x.com/aiDotEngineer/status/2128942423346753694",
+   "date": "2026-12-04",
+   "summary": "Dex quoting @aiDotEngineer on his workshop with @ross_cefalu (workstreams, loops, human alignment). Full workshop: https://youtu.be/OU0iA4Xo3Xw",
+   "note": "Workshop video not watched: YouTube blocked the download and transcript on 2026-12-05. Tip is from the post text.",
+   "added_at": "2026-12-05T05:09:05-07:00",
+   "edition": "2026-12-05"
+  },
+  {
+   "id": "x-2128990838843986081",
+   "type": "video",
+   "author": "Baconbrix",
+   "url": "https://x.com/Baconbrix/status/2128990838843986081",
+   "posted_in": "https://x.com/Baconbrix/status/2128990838843986081",
+   "date": "2026-12-04",
+   "duration_s": 9,
+   "summary_status": "done",
+   "has_local_copy": true,
+   "added_at": "2026-12-05T05:09:05-07:00",
+   "edition": "2026-12-05"
+  },
+  {
+   "id": "x-2128929963403247774",
+   "type": "video",
+   "title": "Grok Bot calls from your own number",
+   "author": "poteto",
+   "url": "https://x.com/poteto/status/2128929963403247774",
+   "posted_in": "https://x.com/bot/status/2128928386970255681",
+   "date": "2026-12-04",
+   "duration_s": 24,
+   "summary_status": "done",
+   "has_local_copy": true,
+   "summary": "@poteto quoting @bot's 24-second demo: Grok Bot calls a dentist from the user's number to move a cleaning, with a live transcript, Take over and End call buttons, and a calendar update at the end.",
+   "added_at": "2026-12-05T05:09:05-07:00",
+   "edition": "2026-12-05"
+  },
+  {
+   "id": "x-2128895341328036072",
+   "type": "post",
+   "title": null,
+   "author": "zachlloydtweets",
+   "url": "https://x.com/zachlloydtweets/status/2128895341328036072",
+   "date": "2026-12-04",
+   "added_at": "2026-12-05T05:09:05-07:00",
+   "edition": "2026-12-05"
+  },
+  {
+   "id": "x-2128952658035921210",
+   "type": "post",
+   "title": null,
+   "author": "zachlloydtweets",
+   "url": "https://x.com/zachlloydtweets/status/2128952658035921210",
+   "date": "2026-12-04",
+   "added_at": "2026-12-05T05:09:05-07:00",
+   "edition": "2026-12-05"
+  },
+  {
+   "id": "x-2128981992230256796",
+   "type": "post",
+   "title": null,
+   "author": "zachlloydtweets",
+   "url": "https://x.com/zachlloydtweets/status/2128981992230256796",
+   "date": "2026-12-04",
+   "added_at": "2026-12-05T05:09:05-07:00",
+   "edition": "2026-12-05"
+  },
+  {
+   "id": "x-2129060104440107167",
+   "type": "post",
+   "title": null,
+   "author": "Baconbrix",
+   "url": "https://x.com/Baconbrix/status/2129060104440107167",
+   "date": "2026-12-05",
+   "added_at": "2026-12-05T05:09:05-07:00",
+   "edition": "2026-12-05"
+  },
+  {
+   "id": "x-2129006576908513451",
+   "type": "post",
+   "title": null,
+   "author": "GeoffreyHuntley",
+   "url": "https://x.com/GeoffreyHuntley/status/2129006576908513451",
+   "date": "2026-12-05",
+   "added_at": "2026-12-05T05:09:05-07:00",
+   "edition": "2026-12-05"
   }
  ],
  "schema_version": 2
