@@ -6,7 +6,7 @@
   "scope_short": "Grok Bot, Cursor, agent skills, prompting and AI coding workflows",
   "scope_about": "Grok Bot and other AI tools (coding agents, Cursor, Claude Code, Codex, agent skills, prompting and workflows)"
  },
- "last_run": "2026-12-05T05:09:05-07:00",
+ "last_run": "2026-12-06T05:09:22-07:00",
  "window": {
   "start": "2026-11-12",
   "end": "2026-11-19"
@@ -171,6 +171,14 @@
    "window": "2026-12-04T12:10:00Z/2026-12-05T12:10:00Z",
    "tips_added": 17,
    "sources_added": 13,
+   "source_summaries_updated": 0
+  },
+  {
+   "at": "2026-12-06T05:09:22-07:00",
+   "edition": "2026-12-06",
+   "window": "2026-12-05T12:10:00Z/2026-12-06T12:10:00Z",
+   "tips_added": 13,
+   "sources_added": 9,
    "source_summaries_updated": 0
   }
  ],
@@ -8060,6 +8068,268 @@
    "credit": "Builds on his netem + https://hegel.dev tip",
    "added_at": "2026-12-05T05:09:05-07:00",
    "edition": "2026-12-05"
+  },
+  {
+   "id": "x-2129302748898484386",
+   "source_id": "x-2129302748898484386",
+   "author": "poteto",
+   "source_url": "https://x.com/poteto/status/2129302748898484386",
+   "source_type": "post",
+   "posted_at": "2026-12-05T19:51:50.000Z",
+   "date": "2026-12-05",
+   "topic": "Grok Bot",
+   "subcategory": "Directory & templates",
+   "title": "samwise: a codebase-gardener bot",
+   "tags": [
+    "bot template",
+    "pstack",
+    "code quality",
+    "routines"
+   ],
+   "tip": "Install @poteto's samwise bot template (https://x.ai/bot/XVhPCRTLUKviN4Lr4-AlP). It sets you up with a regular routine that makes your codebase more deterministic, verifiable and token-efficient for agents, using pstack under the hood. It spots weeds in incoming PRs, or in a codebase you point it at, and turns every weed it pulls into a rule so it can't grow back.",
+   "added_at": "2026-12-06T05:09:22-07:00",
+   "edition": "2026-12-06"
+  },
+  {
+   "id": "x-2129498256610832769",
+   "source_id": "x-2129498256610832769",
+   "author": "poteto",
+   "source_url": "https://x.com/poteto/status/2129498256610832769",
+   "source_type": "post",
+   "posted_at": "2026-12-06T08:48:43.000Z",
+   "date": "2026-12-06",
+   "topic": "Code quality",
+   "subcategory": "Lint rules & bans",
+   "title": "Deterministic guardrails cost fewer tokens than rules and skills",
+   "tags": [
+    "deterministic",
+    "tokens",
+    "guardrails"
+   ],
+   "tip": "Making constraints and guardrails deterministic is a great way to save tokens: it's far cheaper than piling on rules and skills for the agent to read.",
+   "added_at": "2026-12-06T05:09:22-07:00",
+   "edition": "2026-12-06"
+  },
+  {
+   "id": "x-2129446769574736124",
+   "source_id": "x-2123159537016533493",
+   "author": "poteto",
+   "source_url": "https://x.com/poteto/status/2129446769574736124",
+   "source_type": "post",
+   "posted_at": "2026-12-06T05:24:07.000Z",
+   "date": "2026-12-05",
+   "topic": "Grok Bot",
+   "subcategory": "Automation & routines",
+   "title": "Same format every time: turn the workflow into deterministic code",
+   "tags": [
+    "consistency",
+    "templates",
+    "deterministic"
+   ],
+   "tip": "When every letter, report or deck has to come out in the same structure, use the @bot template in the Automate Anything post to turn that workflow into deterministic code, which gives you the same results every time.",
+   "added_at": "2026-12-06T05:09:22-07:00",
+   "edition": "2026-12-06"
+  },
+  {
+   "id": "x-2129499522242146793",
+   "source_id": "x-2129499522242146793",
+   "author": "poteto",
+   "source_url": "https://x.com/poteto/status/2129499522242146793",
+   "source_type": "video",
+   "posted_at": "2026-12-06T08:53:44.000Z",
+   "date": "2026-12-06",
+   "credit": "Quoting @Ibelick",
+   "topic": "Agent skills & setup",
+   "subcategory": "Skill packs & updates",
+   "title": "extract-taste: recreate a design language from any visual",
+   "tags": [
+    "skills",
+    "design",
+    "canvas"
+   ],
+   "tip": "The extract-taste skill takes a visual reference (a website, an album cover, anything visual) and recreates its design language on a canvas: typography, components, layouts and motion. In the demo it produces cards for the palette, fonts and type scale, buttons in every state, and a mock app dialog in the same style.",
+   "added_at": "2026-12-06T05:09:22-07:00",
+   "edition": "2026-12-06"
+  },
+  {
+   "id": "x-2129310162439799270",
+   "source_id": "x-2129310162439799270",
+   "author": "Baconbrix",
+   "source_url": "https://x.com/Baconbrix/status/2129310162439799270",
+   "source_type": "post",
+   "posted_at": "2026-12-05T20:21:18.000Z",
+   "date": "2026-12-05",
+   "topic": "Grok Bot",
+   "subcategory": "Releases & features",
+   "title": "Switch accounts in the mobile app",
+   "tags": [
+    "accounts",
+    "ios",
+    "android"
+   ],
+   "tip": "Grok Bot's iOS and Android apps support multiple accounts: long-press the profile button, or tap it and open the account page, to switch accounts or add one.",
+   "added_at": "2026-12-06T05:09:22-07:00",
+   "edition": "2026-12-06"
+  },
+  {
+   "id": "x-2129368600234623367",
+   "source_id": "x-2129368600234623367",
+   "author": "Baconbrix",
+   "source_url": "https://x.com/Baconbrix/status/2129368600234623367",
+   "source_type": "post",
+   "posted_at": "2026-12-06T00:13:30.000Z",
+   "date": "2026-12-05",
+   "topic": "Grok Bot",
+   "subcategory": "Teams & delegation",
+   "title": "Fewer bots doing more tasks saves usage",
+   "tags": [
+    "usage",
+    "bots"
+   ],
+   "tip": "As of now, fewer bots each doing more tasks is better for your usage than many bots that each do a little.",
+   "added_at": "2026-12-06T05:09:22-07:00",
+   "edition": "2026-12-06"
+  },
+  {
+   "id": "x-2129240939852140762",
+   "source_id": "x-2129240939852140762",
+   "author": "Baconbrix",
+   "source_url": "https://x.com/Baconbrix/status/2129240939852140762",
+   "source_type": "post",
+   "posted_at": "2026-12-05T15:46:14.000Z",
+   "date": "2026-12-05",
+   "topic": "Grok Bot",
+   "subcategory": "Releases & features",
+   "title": "Pick the Grok Bot widget, not the Grok one",
+   "tags": [
+    "widgets"
+   ],
+   "tip": "There are separate widgets for the Grok app and the Grok Bot app. If tapping your widget opens Grok, switch to the Grok Bot widget so it launches the new app.",
+   "added_at": "2026-12-06T05:09:22-07:00",
+   "edition": "2026-12-06"
+  },
+  {
+   "id": "x-2129327452774187357-13",
+   "source_id": "x-2129327452774187357",
+   "author": "dexhorthy",
+   "source_url": "https://x.com/dexhorthy/status/2129327452774187357",
+   "source_type": "video",
+   "posted_at": "2026-12-05T21:30:00.000Z",
+   "date": "2026-12-05",
+   "topic": "Code quality",
+   "subcategory": "Review & judgment",
+   "title": "Improve the system over patching the output",
+   "tip": "One of the no-slop values: improve the system rather than patching the output. Slop proliferates when we keep working around problems instead of solving them correctly, and it comes from tools that lean heavily toward adding rather than subtracting.",
+   "tags": [
+    "slop",
+    "systems"
+   ],
+   "video_timestamp": "0:13",
+   "added_at": "2026-12-06T05:09:22-07:00",
+   "edition": "2026-12-06"
+  },
+  {
+   "id": "x-2129327452774187357-30",
+   "source_id": "x-2129327452774187357",
+   "author": "dexhorthy",
+   "source_url": "https://x.com/dexhorthy/status/2129327452774187357",
+   "source_type": "video",
+   "posted_at": "2026-12-05T21:30:00.000Z",
+   "date": "2026-12-05",
+   "topic": "Code quality",
+   "subcategory": "Review & judgment",
+   "title": "Own AI output before you pass it on",
+   "tip": "Slop is when we put less effort into producing something than we ask the consumer to spend understanding it. Using AI doesn't by itself make something slop; passing AI output along without taking responsibility for its quality or the reader's experience does.",
+   "tags": [
+    "slop",
+    "review",
+    "ownership"
+   ],
+   "video_timestamp": "0:30",
+   "added_at": "2026-12-06T05:09:22-07:00",
+   "edition": "2026-12-06"
+  },
+  {
+   "id": "x-2129327452774187357-55",
+   "source_id": "x-2129327452774187357",
+   "author": "dexhorthy",
+   "source_url": "https://x.com/dexhorthy/status/2129327452774187357",
+   "source_type": "video",
+   "posted_at": "2026-12-05T21:30:00.000Z",
+   "date": "2026-12-05",
+   "topic": "Code quality",
+   "subcategory": "Review & judgment",
+   "title": "Slop is asymmetric",
+   "tip": "A thousand-line PR or a ten-page doc now costs almost nothing to produce, but reviewing it costs as much as ever, and a swarm of agents can produce more in a day than a person can review.",
+   "tags": [
+    "slop",
+    "review",
+    "pr size"
+   ],
+   "video_timestamp": "0:55",
+   "added_at": "2026-12-06T05:09:22-07:00",
+   "edition": "2026-12-06"
+  },
+  {
+   "id": "x-2129327452774187357-82",
+   "source_id": "x-2129327452774187357",
+   "author": "dexhorthy",
+   "source_url": "https://x.com/dexhorthy/status/2129327452774187357",
+   "source_type": "video",
+   "posted_at": "2026-12-05T21:30:00.000Z",
+   "date": "2026-12-05",
+   "topic": "Code quality",
+   "subcategory": "Review & judgment",
+   "title": "Slop compounds",
+   "tip": "The more slop sits in your knowledge base, chat and code, the more of it the next agent reads and copies, and the more slop flies around a team, the more people lose the will to fight it.",
+   "tags": [
+    "slop",
+    "context"
+   ],
+   "video_timestamp": "1:22",
+   "added_at": "2026-12-06T05:09:22-07:00",
+   "edition": "2026-12-06"
+  },
+  {
+   "id": "x-2129455725663629410",
+   "source_id": "x-2129455725663629410",
+   "author": "dexhorthy",
+   "source_url": "https://x.com/dexhorthy/status/2129455725663629410",
+   "source_type": "post",
+   "posted_at": "2026-12-06T05:59:43.000Z",
+   "date": "2026-12-05",
+   "topic": "Models & evaluation",
+   "subcategory": "Model picks",
+   "title": "Switch models when one reads you too literally",
+   "tags": [
+    "model picks",
+    "sol",
+    "opus",
+    "neon"
+   ],
+   "tip": "If a model takes everything too literally and misses the high-level goal, try another. Dex found sol-6.2 did this after he'd got used to opus-5.5, and in a follow-up confirmed neon does read between the lines.",
+   "added_at": "2026-12-06T05:09:22-07:00",
+   "edition": "2026-12-06"
+  },
+  {
+   "id": "x-2129547403154084008",
+   "source_id": "x-2129547403154084008",
+   "author": "jkup",
+   "source_url": "https://x.com/jkup/status/2129547403154084008",
+   "source_type": "post",
+   "posted_at": "2026-12-06T12:04:00.000Z",
+   "date": "2026-12-06",
+   "topic": "Prompting",
+   "subcategory": "Prompt templates",
+   "title": "Ask your assistant what it could teach you",
+   "tags": [
+    "prompts",
+    "learning",
+    "memory"
+   ],
+   "tip": "A fun prompt for a walk: \"Let's switch gears. Based on everything we've talked about in the past, what's something you think I'd find interesting that you could teach me about today?\"",
+   "added_at": "2026-12-06T05:09:22-07:00",
+   "edition": "2026-12-06"
   }
  ],
  "sources": [
@@ -10340,6 +10610,106 @@
    "date": "2026-12-05",
    "added_at": "2026-12-05T05:09:05-07:00",
    "edition": "2026-12-05"
+  },
+  {
+   "id": "x-2129302748898484386",
+   "type": "post",
+   "title": "samwise, a codebase gardener bot",
+   "author": "poteto",
+   "url": "https://x.com/poteto/status/2129302748898484386",
+   "date": "2026-12-05",
+   "added_at": "2026-12-06T05:09:22-07:00",
+   "edition": "2026-12-06"
+  },
+  {
+   "id": "x-2129499522242146793",
+   "type": "video",
+   "title": "extract-taste skill demo",
+   "author": "poteto",
+   "url": "https://x.com/poteto/status/2129499522242146793",
+   "posted_in": "https://x.com/Ibelick/status/2128766346716500384",
+   "date": "2026-12-06",
+   "duration_s": 18,
+   "summary_status": "done",
+   "has_local_copy": true,
+   "summary": "@poteto quoting @Ibelick's new extract-taste skill. The 18-second silent demo pans an infinite canvas of generated design cards for three references (a foldable phone product page, a dark developer-tool site, an album cover): palettes, fonts, type scales, a working finish picker, buttons with hover states, and an API-key dialog in the same style.",
+   "added_at": "2026-12-06T05:09:22-07:00",
+   "edition": "2026-12-06"
+  },
+  {
+   "id": "x-2129327452774187357",
+   "type": "video",
+   "title": "The no-slop values (AIE talk clip)",
+   "author": "dexhorthy",
+   "url": "https://x.com/dexhorthy/status/2129327452774187357",
+   "posted_in": "https://x.com/dexhorthy/status/2129327452774187357",
+   "date": "2026-12-05",
+   "duration_s": 99,
+   "summary_status": "done",
+   "has_local_copy": true,
+   "summary": "99-second clip from Dex Horthy's AI Engineer Code Summit talk (full talk: youtube.com/watch?v=-NFMsM2y0Vk) walking through the No Slop Manifesto (slopmanifesto.com) values: outcomes over outputs, understanding over speed, our own thinking over the model's first draft, better work over easier work, improving the system over patching the output.",
+   "added_at": "2026-12-06T05:09:22-07:00",
+   "edition": "2026-12-06"
+  },
+  {
+   "id": "x-2129455725663629410",
+   "type": "thread",
+   "title": "sol-6.2 vs opus-5.5 on reading the high-level goal",
+   "author": "dexhorthy",
+   "url": "https://x.com/dexhorthy/status/2129455725663629410",
+   "date": "2026-12-05",
+   "added_at": "2026-12-06T05:09:22-07:00",
+   "edition": "2026-12-06"
+  },
+  {
+   "id": "x-2129498256610832769",
+   "type": "post",
+   "title": null,
+   "author": "poteto",
+   "url": "https://x.com/poteto/status/2129498256610832769",
+   "date": "2026-12-06",
+   "added_at": "2026-12-06T05:09:22-07:00",
+   "edition": "2026-12-06"
+  },
+  {
+   "id": "x-2129310162439799270",
+   "type": "post",
+   "title": null,
+   "author": "Baconbrix",
+   "url": "https://x.com/Baconbrix/status/2129310162439799270",
+   "date": "2026-12-05",
+   "added_at": "2026-12-06T05:09:22-07:00",
+   "edition": "2026-12-06"
+  },
+  {
+   "id": "x-2129368600234623367",
+   "type": "post",
+   "title": null,
+   "author": "Baconbrix",
+   "url": "https://x.com/Baconbrix/status/2129368600234623367",
+   "date": "2026-12-05",
+   "added_at": "2026-12-06T05:09:22-07:00",
+   "edition": "2026-12-06"
+  },
+  {
+   "id": "x-2129240939852140762",
+   "type": "post",
+   "title": null,
+   "author": "Baconbrix",
+   "url": "https://x.com/Baconbrix/status/2129240939852140762",
+   "date": "2026-12-05",
+   "added_at": "2026-12-06T05:09:22-07:00",
+   "edition": "2026-12-06"
+  },
+  {
+   "id": "x-2129547403154084008",
+   "type": "post",
+   "title": null,
+   "author": "jkup",
+   "url": "https://x.com/jkup/status/2129547403154084008",
+   "date": "2026-12-06",
+   "added_at": "2026-12-06T05:09:22-07:00",
+   "edition": "2026-12-06"
   }
  ],
  "schema_version": 2

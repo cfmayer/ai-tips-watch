@@ -5,8 +5,130 @@
   <link rel="self" type="application/atom+xml" href="https://cfmayer.github.io/ai-tips-watch/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/"/>
   <id>https://cfmayer.github.io/ai-tips-watch/</id>
-  <updated>2026-12-05T05:09:05-07:00</updated>
+  <updated>2026-12-06T05:09:22-07:00</updated>
   <author><name>Grok Bot Tips Watch</name></author>
+  <entry>
+    <title>Prompting › Prompt templates: Ask your assistant what it could teach you</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2129547403154084008"/>
+    <link rel="related" href="https://x.com/jkup/status/2129547403154084008"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2129547403154084008</id>
+    <published>2026-12-06T12:04:00.000Z</published>
+    <updated>2026-12-06T05:09:22-07:00</updated>
+    <author><name>@jkup</name></author>
+    <category term="edition-2026-12-06"/>
+    <summary>• Ask your assistant what it could teach you: A fun prompt for a walk: &quot;Let&#x27;s switch gears. Based on everything we&#x27;ve talked about in the past, what&#x27;s something you think I&#x27;d find interesting that you could teach me about today?&quot; (Source: https://x.com/jkup/status/2129547403154084008)</summary>
+  </entry>
+  <entry>
+    <title>Agent skills &amp; setup › Skill packs &amp; updates: extract-taste skill demo</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2129499522242146793"/>
+    <link rel="related" href="https://x.com/poteto/status/2129499522242146793"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2129499522242146793</id>
+    <published>2026-12-06T08:53:44.000Z</published>
+    <updated>2026-12-06T05:09:22-07:00</updated>
+    <author><name>@poteto</name></author>
+    <category term="edition-2026-12-06"/>
+    <summary>@poteto quoting @Ibelick&#x27;s new extract-taste skill. The 18-second silent demo pans an infinite canvas of generated design cards for three references (a foldable phone product page, a dark developer-tool site, an album cover): palettes, fonts, type scales, a working finish picker, buttons with hover states, and an API-key dialog in the same style.
+• extract-taste: recreate a design language from any visual: The extract-taste skill takes a visual reference (a website, an album cover, anything visual) and recreates its design language on a canvas: typography, components, layouts and motion. In the demo it produces cards for the palette, fonts and type scale, buttons in every state, and a mock app dialog in the same style. (Source: https://x.com/poteto/status/2129499522242146793)</summary>
+  </entry>
+  <entry>
+    <title>Code quality › Lint rules &amp; bans: Deterministic guardrails cost fewer tokens than rules and skills</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2129498256610832769"/>
+    <link rel="related" href="https://x.com/poteto/status/2129498256610832769"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2129498256610832769</id>
+    <published>2026-12-06T08:48:43.000Z</published>
+    <updated>2026-12-06T05:09:22-07:00</updated>
+    <author><name>@poteto</name></author>
+    <category term="edition-2026-12-06"/>
+    <summary>• Deterministic guardrails cost fewer tokens than rules and skills: Making constraints and guardrails deterministic is a great way to save tokens: it&#x27;s far cheaper than piling on rules and skills for the agent to read. (Source: https://x.com/poteto/status/2129498256610832769)</summary>
+  </entry>
+  <entry>
+    <title>Models &amp; evaluation › Model picks: sol-6.2 vs opus-5.5 on reading the high-level goal</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2129455725663629410"/>
+    <link rel="related" href="https://x.com/dexhorthy/status/2129455725663629410"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2129455725663629410</id>
+    <published>2026-12-06T05:59:43.000Z</published>
+    <updated>2026-12-06T05:09:22-07:00</updated>
+    <author><name>@dexhorthy</name></author>
+    <category term="edition-2026-12-06"/>
+    <summary>• Switch models when one reads you too literally: If a model takes everything too literally and misses the high-level goal, try another. Dex found sol-6.2 did this after he&#x27;d got used to opus-5.5, and in a follow-up confirmed neon does read between the lines. (Source: https://x.com/dexhorthy/status/2129455725663629410)</summary>
+  </entry>
+  <entry>
+    <title>Grok Bot › Automation &amp; routines: Automate Anything with Grok Bot</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2123159537016533493"/>
+    <link rel="related" href="https://x.com/poteto/status/2123159537016533493"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2123159537016533493</id>
+    <published>2026-11-18T21:00:54.678000Z</published>
+    <updated>2026-12-06T05:09:22-07:00</updated>
+    <author><name>@poteto</name></author>
+    <category term="edition-2026-11-19"/>
+    <summary>How Lauren approaches automation: define the goal, describe the process, teach your judgment, give the bot feedback loops, and run it on routines. A reply adds the Dr Eggbot v2 template.
+• Automating anything: start with the goal, not the process: Automation is a goal plus a process. Don&#x27;t confuse steps (filling a form, sending an email) with the goal; ask what the work is for (revenue, cost) and tell a new bot the goal it&#x27;s responsible for. If you can&#x27;t phrase the goal, ask the bot to interview you until you have one you&#x27;re happy with.
+• Brain-dump the process, then make the bot restate it before acting: Voice-dictate everything about how you do the job: the usual steps, what you watch out for, the apps and tools used, how you check the work, where the inputs come from, and where feedback comes from. Then ask the bot to restate your goal and process in plain English and not start executing yet. Iterate a few times, then let it connect the tools it needs; optionally ask it to review the process against the goal for a better way.
+• Teach the bot your judgment with real examples, one question at a time: You make many decisions without noticing (which source to trust when two disagree, when a task is truly &#x27;done&#x27;). Feed the bot a few real examples, including ones that went wrong, and ask it to interview you about how you decide, where information lives, how you check work, and when to ask for help, one question at a time, before automating.
+• Let bots improve themselves by giving them access to feedback: Give the bot the apps and data it needs to find feedback itself (email, social, Google/Yelp reviews) so it can propose process improvements. The more of your business is logged digitally, the better; the bot can even build you a simple app to log events. Consistent unique IDs (customer email, order number, part number) across tools let it cross-reference data.
+• Use routines so the bot works without you asking: Without a routine, a bot only works when asked. Decide what should trigger the work (an incoming email, a Slack/Teams message, or a schedule) and ask the bot to set up the routine so you stop being the bottleneck.
+• Install the Dr Eggbot v2 template to design bots for you: Dr Eggbot is a bot designer that creates bots for you. A new v2 template ships with new skills for automating work and life; it differs from the old one, so install v2 fresh and ask the old Eggbot to transfer anything you want to keep.
+• Same format every time: turn the workflow into deterministic code: When every letter, report or deck has to come out in the same structure, use the @bot template in the Automate Anything post to turn that workflow into deterministic code, which gives you the same results every time. (Source: https://x.com/poteto/status/2123159537016533493)</summary>
+  </entry>
+  <entry>
+    <title>Grok Bot › Teams &amp; delegation: Fewer bots doing more tasks saves usage</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2129368600234623367"/>
+    <link rel="related" href="https://x.com/Baconbrix/status/2129368600234623367"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2129368600234623367</id>
+    <published>2026-12-06T00:13:30.000Z</published>
+    <updated>2026-12-06T05:09:22-07:00</updated>
+    <author><name>@Baconbrix</name></author>
+    <category term="edition-2026-12-06"/>
+    <summary>• Fewer bots doing more tasks saves usage: As of now, fewer bots each doing more tasks is better for your usage than many bots that each do a little. (Source: https://x.com/Baconbrix/status/2129368600234623367)</summary>
+  </entry>
+  <entry>
+    <title>Code quality › Review &amp; judgment: The no-slop values (AIE talk clip)</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2129327452774187357"/>
+    <link rel="related" href="https://x.com/dexhorthy/status/2129327452774187357"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2129327452774187357</id>
+    <published>2026-12-05T21:30:00.000Z</published>
+    <updated>2026-12-06T05:09:22-07:00</updated>
+    <author><name>@dexhorthy</name></author>
+    <category term="edition-2026-12-06"/>
+    <summary>99-second clip from Dex Horthy&#x27;s AI Engineer Code Summit talk (full talk: youtube.com/watch?v=-NFMsM2y0Vk) walking through the No Slop Manifesto (slopmanifesto.com) values: outcomes over outputs, understanding over speed, our own thinking over the model&#x27;s first draft, better work over easier work, improving the system over patching the output.
+• 0:13 Improve the system over patching the output: One of the no-slop values: improve the system rather than patching the output. Slop proliferates when we keep working around problems instead of solving them correctly, and it comes from tools that lean heavily toward adding rather than subtracting.
+• 0:30 Own AI output before you pass it on: Slop is when we put less effort into producing something than we ask the consumer to spend understanding it. Using AI doesn&#x27;t by itself make something slop; passing AI output along without taking responsibility for its quality or the reader&#x27;s experience does.
+• 0:55 Slop is asymmetric: A thousand-line PR or a ten-page doc now costs almost nothing to produce, but reviewing it costs as much as ever, and a swarm of agents can produce more in a day than a person can review.
+• 1:22 Slop compounds: The more slop sits in your knowledge base, chat and code, the more of it the next agent reads and copies, and the more slop flies around a team, the more people lose the will to fight it. (Source: https://x.com/dexhorthy/status/2129327452774187357)</summary>
+  </entry>
+  <entry>
+    <title>Grok Bot › Releases &amp; features: Switch accounts in the mobile app</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2129310162439799270"/>
+    <link rel="related" href="https://x.com/Baconbrix/status/2129310162439799270"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2129310162439799270</id>
+    <published>2026-12-05T20:21:18.000Z</published>
+    <updated>2026-12-06T05:09:22-07:00</updated>
+    <author><name>@Baconbrix</name></author>
+    <category term="edition-2026-12-06"/>
+    <summary>• Switch accounts in the mobile app: Grok Bot&#x27;s iOS and Android apps support multiple accounts: long-press the profile button, or tap it and open the account page, to switch accounts or add one. (Source: https://x.com/Baconbrix/status/2129310162439799270)</summary>
+  </entry>
+  <entry>
+    <title>Grok Bot › Directory &amp; templates: samwise, a codebase gardener bot</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2129302748898484386"/>
+    <link rel="related" href="https://x.com/poteto/status/2129302748898484386"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2129302748898484386</id>
+    <published>2026-12-05T19:51:50.000Z</published>
+    <updated>2026-12-06T05:09:22-07:00</updated>
+    <author><name>@poteto</name></author>
+    <category term="edition-2026-12-06"/>
+    <summary>• samwise: a codebase-gardener bot: Install @poteto&#x27;s samwise bot template (https://x.ai/bot/XVhPCRTLUKviN4Lr4-AlP). It sets you up with a regular routine that makes your codebase more deterministic, verifiable and token-efficient for agents, using pstack under the hood. It spots weeds in incoming PRs, or in a codebase you point it at, and turns every weed it pulls into a rule so it can&#x27;t grow back. (Source: https://x.com/poteto/status/2129302748898484386)</summary>
+  </entry>
+  <entry>
+    <title>Grok Bot › Releases &amp; features: Pick the Grok Bot widget, not the Grok one</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2129240939852140762"/>
+    <link rel="related" href="https://x.com/Baconbrix/status/2129240939852140762"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2129240939852140762</id>
+    <published>2026-12-05T15:46:14.000Z</published>
+    <updated>2026-12-06T05:09:22-07:00</updated>
+    <author><name>@Baconbrix</name></author>
+    <category term="edition-2026-12-06"/>
+    <summary>• Pick the Grok Bot widget, not the Grok one: There are separate widgets for the Grok app and the Grok Bot app. If tapping your widget opens Grok, switch to the Grok Bot widget so it launches the new app. (Source: https://x.com/Baconbrix/status/2129240939852140762)</summary>
+  </entry>
   <entry>
     <title>Grok Bot › Shopping &amp; travel: Book a seat from a photo</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2129060104440107167"/>
@@ -661,124 +783,5 @@
 • 33:30 Use a skill without installing it: You don&#x27;t always need to install a skill: tell the agent to clone the repo, read the skill file and do what it says.
 • 50:01 Have the agent write the plan with default decisions filled in: Instead of an interview phase, have the model write the whole plan doc with every decision already made using its default recommendation, then correct only what you disagree with. Changing one decision is treated as accepting the ones before it and invalidating everything after it.
 • 58:16 Adopt the phrasing that works: When you have to steer the model and find a phrasing that works better, switch to using that phrasing every time yourself, rather than building more harness to force the behavior. (Source: https://x.com/dexhorthy/status/2127507969290195366)</summary>
-  </entry>
-  <entry>
-    <title>Models &amp; evaluation › Model picks: Simplest model routing: let the agent pick per task</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2127593648540066143"/>
-    <link rel="related" href="https://x.com/ccheever/status/2127593648540066143"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2127593648540066143</id>
-    <published>2026-12-01T02:40:29.000Z</published>
-    <updated>2026-12-01T05:05:53-07:00</updated>
-    <author><name>@ccheever</name></author>
-    <category term="edition-2026-12-01"/>
-    <summary>• Simplest model routing: let the agent pick per task: Charlie Cheever&#x27;s model routing is ad hoc prompting: &quot;Pick whatever model you think would be the best for each task between ...&quot; followed by a list of models. He admits it&#x27;s not sophisticated and has no feedback loop to tell whether the right model was chosen. (Source: https://x.com/ccheever/status/2127593648540066143)</summary>
-  </entry>
-  <entry>
-    <title>Grok Bot › Connectors &amp; apps: Grok Bot designs and 3D prints custom keycaps</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2127563561908187603"/>
-    <link rel="related" href="https://x.com/Baconbrix/status/2127563561908187603"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2127563561908187603</id>
-    <published>2026-12-01T00:40:56.000Z</published>
-    <updated>2026-12-01T05:05:53-07:00</updated>
-    <author><name>@Baconbrix</name></author>
-    <category term="edition-2026-12-01"/>
-    <summary>• Have Grok Bot walk you through a 3D print and send it to the printer: Evan Bacon asked Grok Bot to 3D print custom keycaps: it built interactive 3D diagrams in the app to walk him through the process, then sent the job to his printer.
-• Put Grok Bot desktop on a spare machine with your tools: Evan runs a Mac mini with the Grok Bot desktop app and Blender installed. Grok Bot can remote-control any of your devices and use local tools automatically. (Source: https://x.com/Baconbrix/status/2127563561908187603)</summary>
-  </entry>
-  <entry>
-    <title>Code quality › API design: Teach agents a new language with on-demand error messages</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2127530567776530912"/>
-    <link rel="related" href="https://x.com/ccheever/status/2127530567776530912"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2127530567776530912</id>
-    <published>2026-11-30T22:29:49.000Z</published>
-    <updated>2026-12-01T05:05:53-07:00</updated>
-    <author><name>@ccheever</name></author>
-    <category term="edition-2026-12-01"/>
-    <summary>• Teach agents a new language with on-demand error messages: Agents can learn a language that isn&#x27;t in their training data if you&#x27;re thoughtful about it. Building Contract, an agent-native way to describe UIs and state, Charlie found that error messages that teach on demand were the most helpful technique. (Source: https://x.com/ccheever/status/2127530567776530912)</summary>
-  </entry>
-  <entry>
-    <title>Workflows › Delegation &amp; agent teams: Read High Output Management to manage agents better</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2127525487660683349"/>
-    <link rel="related" href="https://x.com/poteto/status/2127525487660683349"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2127525487660683349</id>
-    <published>2026-11-30T22:09:38.000Z</published>
-    <updated>2026-12-01T05:05:53-07:00</updated>
-    <author><name>@poteto</name></author>
-    <category term="edition-2026-12-01"/>
-    <summary>• Read High Output Management to manage agents better: poteto: you can learn a lot about managing agents by reading High Output Management. (Source: https://x.com/poteto/status/2127525487660683349)</summary>
-  </entry>
-  <entry>
-    <title>Models &amp; evaluation › Benchmarking &amp; evaluation: Benchmarking harnesses with the same model</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2127520361696608681"/>
-    <link rel="related" href="https://x.com/zachlloydtweets/status/2127520361696608681"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2127520361696608681</id>
-    <published>2026-11-30T21:49:16.000Z</published>
-    <updated>2026-12-01T05:05:53-07:00</updated>
-    <author><name>@zachlloydtweets</name></author>
-    <category term="edition-2026-12-01"/>
-    <summary>Zach Lloyd demos a benchmark that runs Pi, Warp and Claude Code with the same model on the same internal tasks and skills: Pi was most efficient, Warp most correct, and Claude Code was not on the Pareto curve. He says this isn&#x27;t a general claim; the point is to test harnesses on your own data.
-• 1:07 Benchmark harnesses with the model held fixed: To see how much the harness matters, keep the model fixed and vary only the harness on your own tasks. Don&#x27;t assume a model lab&#x27;s own harness is the best way to use its model; in Warp&#x27;s run it wasn&#x27;t.
-• 2:27 Route workflow stages to different harnesses: Use benchmark results for harness routing, not just model routing: in a factory workflow, send stages where cost matters to the most efficient harness and stages where quality matters, such as code review, to the most correct one. (Source: https://x.com/zachlloydtweets/status/2127520361696608681)</summary>
-  </entry>
-  <entry>
-    <title>Code quality › Review &amp; judgment: Slop is only bad when it undermines the outcome (clip)</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2127462668659261796"/>
-    <link rel="related" href="https://x.com/dexhorthy/status/2127462668659261796"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2127462668659261796</id>
-    <published>2026-11-30T18:00:01.000Z</published>
-    <updated>2026-12-01T05:05:53-07:00</updated>
-    <author><name>@dexhorthy</name></author>
-    <category term="edition-2026-12-01"/>
-    <summary>39-second clip of Dex Horthy on when &quot;slop&quot; (unreviewed output) matters, citing SlopCodeBench from @GOrlanski at UW Madison. Full conversation: https://youtu.be/3WSxv4vzLhM
-• 0:06 Judge unreviewed output by the outcome, not by looks: Slop, or unreviewed output, isn&#x27;t always bad. It&#x27;s bad when it undermines the goal: a usable product, a maintainable system, or saving time and energy. Code that is bad for humans but fine for agents can be acceptable if you can keep building on it.
-• 0:25 Human code smells also trip up agents: SlopCodeBench data suggests the patterns humans find hard to maintain are the same ones that challenge models maintaining complex systems, so trust your sense of what&#x27;s messy: if it&#x27;s bad for people, it&#x27;s probably bad for agents too. (Source: https://x.com/dexhorthy/status/2127462668659261796)</summary>
-  </entry>
-  <entry>
-    <title>Grok Bot › Teams &amp; delegation: Grok Bot group chats: usage cost and the coordinator-bot pattern</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2127458558119706729"/>
-    <link rel="related" href="https://x.com/ericzakariasson/status/2127458558119706729"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2127458558119706729</id>
-    <published>2026-11-30T17:43:41.000Z</published>
-    <updated>2026-12-01T05:05:53-07:00</updated>
-    <author><name>@ericzakariasson</name></author>
-    <category term="edition-2026-12-01"/>
-    <summary>Eric Zakariasson on why Grok Bot group chats burn usage (every bot in the room reads every message) and how to use a coordinator bot instead. Update (Dec 2, https://x.com/ericzakariasson/status/2128275568068292972): group chats will NOT be deprecated and stay around for the foreseeable future, though that may be revisited later.
-• Use one coordinator bot instead of a group chat: Group chats burn through usage because every bot in the room reads every message. Pick one main bot as your coordinator and ask it to hand tasks to your specialist bots directly, so only the bots needed for the job wake up.
-• Keep shared rules in skills and shared state in a file: Turn standing rules into skills (just ask the bot to create them) and keep shared project state in a file on your bot computer. All your bots share the same computer, so they stay in sync without you repeating yourself across chats.
-• Want a shared room? Use a Slack or Teams channel: If you still want a shared room where you can watch bots and teammates work together, add your bots to a Slack or Teams channel instead of a Grok Bot group chat. (Source: https://x.com/ericzakariasson/status/2127458558119706729)</summary>
-  </entry>
-  <entry>
-    <title>Software factories › Measurement &amp; improvement: Factory engineering: engineer your agents like infrastructure</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2127417378174845123"/>
-    <link rel="related" href="https://x.com/zachlloydtweets/status/2127417378174845123"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2127417378174845123</id>
-    <published>2026-11-30T15:00:03.000Z</published>
-    <updated>2026-12-01T05:05:53-07:00</updated>
-    <author><name>@zachlloydtweets</name></author>
-    <category term="edition-2026-12-01"/>
-    <summary>• Engineer your agents like infrastructure: Treat your system of coding agents like infrastructure: define the workflow in code, record what happens, evaluate the output, benchmark changes and feed what you learn back in. Ask whether agents produce good changes, what each PR costs, where they repeat mistakes, and whether a workflow change actually improves results on your own codebase. (Source: https://x.com/zachlloydtweets/status/2127417378174845123)</summary>
-  </entry>
-  <entry>
-    <title>Prompting › Steering &amp; context: Sprinkle &quot;empirically&quot; into your prompts</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2127183911050690606"/>
-    <link rel="related" href="https://x.com/poteto/status/2127183911050690606"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2127183911050690606</id>
-    <published>2026-11-29T23:32:20.000Z</published>
-    <updated>2026-11-30T05:05:20-07:00</updated>
-    <author><name>@poteto</name></author>
-    <category term="edition-2026-11-30"/>
-    <summary>• Sprinkle &quot;empirically&quot; into your prompts: poteto calls it a cheat code: add &quot;empirical(ly)&quot; to prompts, for example &quot;be empirical&quot; or &quot;prove empirically&quot;, to push the agent toward evidence-backed work. (Source: https://x.com/poteto/status/2127183911050690606)</summary>
-  </entry>
-  <entry>
-    <title>Code quality › API design: LibraryBench: agents reinvent libraries instead of installing them (clip)</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2127130475567391070"/>
-    <link rel="related" href="https://x.com/dexhorthy/status/2127130475567391070"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2127130475567391070</id>
-    <published>2026-11-29T20:00:00.000Z</published>
-    <updated>2026-11-30T05:05:20-07:00</updated>
-    <author><name>@dexhorthy</name></author>
-    <category term="edition-2026-11-30"/>
-    <summary>26-second clip shared by Dex Horthy on a finding from @GOrlanski&#x27;s new LibraryBench (same lab as SlopCodeBench): agents avoid installing libraries, rewrite them from scratch even when told to use one, and when they design libraries they copy the names and shapes of mainstream ones without making them more usable. The thread links the full conversation: https://youtu.be/3WSxv4vzLhM
-• 0:14 Agent-designed libraries copy mainstream shapes without adding usability: LibraryBench found that agents often reinvent functionality instead of installing a library, and when they do build one they roughly reproduce a mainstream library&#x27;s names and structure in a custom implementation without making it any more usable. When an agent proposes a hand-rolled library, ask whether an existing dependency already does the job. (Source: https://x.com/dexhorthy/status/2127130475567391070)</summary>
   </entry>
 </feed>
