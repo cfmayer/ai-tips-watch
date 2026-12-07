@@ -5,8 +5,151 @@
   <link rel="self" type="application/atom+xml" href="https://cfmayer.github.io/ai-tips-watch/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/"/>
   <id>https://cfmayer.github.io/ai-tips-watch/</id>
-  <updated>2026-12-06T05:09:22-07:00</updated>
+  <updated>2026-12-07T05:07:49-07:00</updated>
   <author><name>Grok Bot Tips Watch</name></author>
+  <entry>
+    <title>Testing &amp; verification › Runtime &amp; end-to-end checks: Agent-friendly means fast, deterministic scenario runs</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2129795265284702473"/>
+    <link rel="related" href="https://x.com/ccheever/status/2129795265284702473"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2129795265284702473</id>
+    <published>2026-12-07T04:28:55.000Z</published>
+    <updated>2026-12-07T05:07:49-07:00</updated>
+    <author><name>@ccheever</name></author>
+    <category term="edition-2026-12-07"/>
+    <summary>• Agent-friendly means fast, deterministic scenario runs: What makes a framework agent-friendly: give agents very fast, deterministic ways to run through scenarios and verify things about them. @ccheever said this about the Exact game engine. (Source: https://x.com/ccheever/status/2129795265284702473)</summary>
+  </entry>
+  <entry>
+    <title>Prompting › Steering &amp; context: One context window per task, and trust compaction</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2129794822898864402"/>
+    <link rel="related" href="https://x.com/GeoffreyHuntley/status/2129794822898864402"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2129794822898864402</id>
+    <published>2026-12-07T04:27:10.000Z</published>
+    <updated>2026-12-07T05:07:49-07:00</updated>
+    <author><name>@GeoffreyHuntley</name></author>
+    <category term="edition-2026-12-07"/>
+    <summary>• One context window per task, and trust compaction: Use one context window per task, don&#x27;t be reckless with what you load into it, and lean on compaction. Huntley isn&#x27;t sure &quot;the dumb zone&quot; still applies: compaction is pretty great now, unlike 1.5 years ago when the term was coined. (Source: https://x.com/GeoffreyHuntley/status/2129794822898864402)</summary>
+  </entry>
+  <entry>
+    <title>Workflows › Delegation &amp; agent teams: Factory Workstreams for many agent threads</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2129727600247353720"/>
+    <link rel="related" href="https://x.com/EnoReyes/status/2129727600247353720"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2129727600247353720</id>
+    <published>2026-12-07T00:00:02.000Z</published>
+    <updated>2026-12-07T05:07:49-07:00</updated>
+    <author><name>@EnoReyes</name></author>
+    <category term="edition-2026-12-07"/>
+    <summary>• Factory Workstreams for many agent threads: Tired of keeping track of dozens of separate agent conversations in Factory? @EnoReyes suggests trying Workstreams, which should make that experience more streamlined. (Source: https://x.com/EnoReyes/status/2129727600247353720)</summary>
+  </entry>
+  <entry>
+    <title>Software factories › Measurement &amp; improvement: The Case for AI Systems Engineering</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-url-latent-space-aisys"/>
+    <link rel="related" href="https://latent.space/p/aisys/"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-url-latent-space-aisys</id>
+    <published>2026-12-06T23:27:08.000Z</published>
+    <updated>2026-12-07T05:07:49-07:00</updated>
+    <author><name>@swyx</name></author>
+    <category term="edition-2026-12-07"/>
+    <summary>• Diagnose with the four bounds: When AI can&#x27;t do a task, find which bound you&#x27;re hitting: intelligence (the model isn&#x27;t smart enough at any budget), efficiency (too expensive in time or money), context (the agent isn&#x27;t given what it needs: RAG, context layer, memory), or throughput (not enough compute, rate limits, sandbox CPU or memory). Then reach for that bound&#x27;s standard fixes.
+• Apply the Theory of Constraints to AI work: Use Goldratt&#x27;s loop: identify the constraint, decide how to exploit it, subordinate everything else to that, elevate it, repeat. If throughput is capped at a bottleneck and AI floods work in progress (PRs, prototypes, branches), cycle time explodes instead of shrinking, and most constraints are policy (handoffs, batching, rituals), not physics.
+• Give agents their own performance logs: Higher-leverage than tweaking reasoning effort, skills or harnesses: fix missing information flows and feedback loops. Giving agents (or humans) access to their own performance, production, build or token-efficiency logs is often enough for them to improve themselves. (Source: https://latent.space/p/aisys/)</summary>
+  </entry>
+  <entry>
+    <title>Workflows › Planning &amp; process: Software factory rules 2-4 (AIE talk clip)</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2129689840921006381"/>
+    <link rel="related" href="https://x.com/dexhorthy/status/2129689840921006381"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2129689840921006381</id>
+    <published>2026-12-06T21:30:00.000Z</published>
+    <updated>2026-12-07T05:07:49-07:00</updated>
+    <author><name>@dexhorthy</name></author>
+    <category term="edition-2026-12-07"/>
+    <summary>92-second clip from Dex&#x27;s &#x27;12 Rules for a Software Factory That Doesn&#x27;t Ship Slop&#x27; talk covering know your enemy, plan before you build and don&#x27;t over-plan (expected pain = chance you&#x27;ll change it x how painful the change is). Rules 3-4 are covered in the full talk&#x27;s card; full talk: https://www.youtube.com/watch?v=-NFMsM2y0Vk
+• 0:00 Know your enemy: keep your own system understanding: Left unattended, models don&#x27;t do a great job of maintaining or improving codebase quality over time, so for a codebase that has to last, the team keeps its own understanding of the system and the code. (Source: https://x.com/dexhorthy/status/2129689840921006381)</summary>
+  </entry>
+  <entry>
+    <title>Code quality › Lint rules &amp; bans: the answer to ai is engineering</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-url-ghuntley-answer"/>
+    <link rel="related" href="https://ghuntley.com/answer/"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-url-ghuntley-answer</id>
+    <published>2026-12-06T20:33:52.000Z</published>
+    <updated>2026-12-07T05:07:49-07:00</updated>
+    <author><name>@GeoffreyHuntley</name></author>
+    <category term="edition-2026-12-07"/>
+    <summary>• Engineering guardrails over skill packs: As models get smarter, add more guardrails of the engineering variety and rely less on skill packs and AGENTS.md. Huntley&#x27;s write-up of the idea is linked on this card.
+• One environment definition for laptops, CI, sandboxes and prod: Define packages and services once (Huntley uses devenv, a gentle intro to Nix) and generate developer laptops, CI/CD, agent sandboxes and production Docker images from that one file. Separate agent-sandbox setups are just another source of drift; his ghuntley/nix-demo repo on GitHub shows the pattern.
+• Turn architecture review into a static check: Rules like &quot;the SQL domain must never reference the API domain&quot; used to be architecture-review items, and agents will break them anyway. Encode them as static or semantic analysis (using your language service) and block pushes with hooks, so much of the need for code review is engineered away.
+• Generate or vendor higher-level dependencies: For small, well-specified pieces like a command-line argument parser, have the agent build it first-party in a loop, or vendor the open-source code into your repo so the agent can modify and extend it. Keep a trusted core (kernel, DNS servers, crypto) and cut down the supply-chain and Dependabot time spent on the rest. (Source: https://ghuntley.com/answer/)</summary>
+  </entry>
+  <entry>
+    <title>Software factories › Concepts &amp; adoption: Don&#x27;t impose token budgets on engineers</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2129662071524725004"/>
+    <link rel="related" href="https://x.com/poteto/status/2129662071524725004"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2129662071524725004</id>
+    <published>2026-12-06T19:39:39.000Z</published>
+    <updated>2026-12-07T05:07:49-07:00</updated>
+    <author><name>@poteto</name></author>
+    <category term="edition-2026-12-07"/>
+    <summary>• Don&#x27;t impose token budgets on engineers: Let your engineers experiment with AI and upgrade their craft rather than imposing token budgets on them. @poteto points to @GeoffreyHuntley&#x27;s post: if your team is too busy with their normal job to experiment with AI, you&#x27;re preparing them to be replaced. (Source: https://x.com/poteto/status/2129662071524725004)</summary>
+  </entry>
+  <entry>
+    <title>Workflows › Automation loops: Hand chores to KTLO agents</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2129659946304442814"/>
+    <link rel="related" href="https://x.com/poteto/status/2129659946304442814"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2129659946304442814</id>
+    <published>2026-12-06T19:31:13.000Z</published>
+    <updated>2026-12-07T05:07:49-07:00</updated>
+    <author><name>@poteto</name></author>
+    <category term="edition-2026-12-07"/>
+    <summary>• Hand chores to KTLO agents: For keep-the-lights-on work (bug fixes, docs pages, maintenance, chores), set up KTLO agents: it&#x27;s trivial now, and most harnesses let you do it. (Source: https://x.com/poteto/status/2129659946304442814)</summary>
+  </entry>
+  <entry>
+    <title>Code quality › Lint rules &amp; bans: AI Agents Can Rewrite Entire Codebases… But Can They Write GOOD Code?</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-yt-pg9lbGDUZUs"/>
+    <link rel="related" href="https://www.youtube.com/watch?v=pg9lbGDUZUs"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-yt-pg9lbGDUZUs</id>
+    <published>2026-12-06T19:00:00.000Z</published>
+    <updated>2026-12-07T05:07:49-07:00</updated>
+    <author><name>@dexhorthy</name></author>
+    <category term="edition-2026-12-07"/>
+    <summary>51-minute episode with @vaibcode and @codeshaunted on turning code-quality vibes into deterministic metrics (cognitive complexity, cyclomatic, NPath, nesting, exits) that agents check while writing, using BAML&#x27;s codequality command, with eval charts and a review of before/after code. Dex&#x27;s 24-second teaser clip (https://x.com/dexhorthy/status/2129652093384589631) frames the metrics as back pressure for the agent.
+• 13:28 Judge agent code with complexity metrics, not vibes: Replace &quot;vibes&quot; with measurable code-quality metrics the agent can see: cognitive complexity (each if, loop and match adds one, plus one per nesting level), cyclomatic complexity (independent paths), NPath (possible execution paths; branches in a row multiply), nesting depth, and exits (each return and throw). Measurable feedback gives the agent its own loop instead of a human telling it to try again.
+• 18:45 Prompt rule: prefer a functional style: A rule that pushes those metrics down: &quot;prefer a functional style, especially on containers. transform arrays with filter, map, and friends instead of looping and mutating an accumulator.&quot;
+• 22:28 Check code quality as you go, without hill-climbing: Have the agent run the quality tool while it writes, not just at the end. The prompt shown: &quot;check code quality as you go, not just at the end. run baml codequality --functions each time you finish a function or a piece of a feature, and look for anything that stands out... simplify those while the code is fresh, keeping the tests passing.&quot; It adds: &quot;don&#x27;t hill-climb the numbers: the metrics point at code worth a second look, and they aren&#x27;t a score to lower.&quot; (baml codequality is BAML&#x27;s CLI command for these metrics.)
+• 31:30 Evals: the quality skill cut worst-case complexity: Across their test tasks (regex, Conduit, chess, GTFS), runs where the agent had the code-quality skill showed much lower worst-case complexity scores on every metric, and the reviewed code came out flatter and less nested.
+• 45:51 Keep complexity metrics advisory, not hard CI gates: Don&#x27;t turn these numbers into hard gates that fail the build: strict limits make the agent over-optimize with odd workarounds. Use them as advisory signals that show the agent where to spend its effort refactoring. (Source: https://www.youtube.com/watch?v=pg9lbGDUZUs)</summary>
+  </entry>
+  <entry>
+    <title>Code quality › Comments &amp; docs: Eval whether ADRs help or hurt your agents</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2129636897622516071"/>
+    <link rel="related" href="https://x.com/poteto/status/2129636897622516071"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2129636897622516071</id>
+    <published>2026-12-06T17:59:37.000Z</published>
+    <updated>2026-12-07T05:07:49-07:00</updated>
+    <author><name>@poteto</name></author>
+    <category term="edition-2026-12-07"/>
+    <summary>• Eval whether ADRs help or hurt your agents: Don&#x27;t assume ADRs help: run evals to check whether they help or hurt your agents. @poteto argues most unstructured text in a codebase is a liability that can hurt model performance, and it&#x27;s better to make decisions obvious in code. (Source: https://x.com/poteto/status/2129636897622516071)</summary>
+  </entry>
+  <entry>
+    <title>Software factories › Concepts &amp; adoption: Let the codebase govern itself instead of a central workflow</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2129624509712138361"/>
+    <link rel="related" href="https://x.com/poteto/status/2129624509712138361"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2129624509712138361</id>
+    <published>2026-12-06T17:10:24.000Z</published>
+    <updated>2026-12-07T05:07:49-07:00</updated>
+    <author><name>@poteto</name></author>
+    <category term="edition-2026-12-07"/>
+    <summary>• Let the codebase govern itself instead of a central workflow: Invest in your codebase, static analysis and verification so your code and workflows govern themselves. @poteto would rather have a small team of strong engineers than a large one forced into a centralized workflow defined by management: engineers don&#x27;t want a centralized factory, CTOs do. (Source: https://x.com/poteto/status/2129624509712138361)</summary>
+  </entry>
+  <entry>
+    <title>Agent skills &amp; setup › Skill packs &amp; updates: pstack is meant to disappear</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2129623012693725272"/>
+    <link rel="related" href="https://x.com/poteto/status/2129623012693725272"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2129623012693725272</id>
+    <published>2026-12-06T17:04:27.000Z</published>
+    <updated>2026-12-07T05:07:49-07:00</updated>
+    <author><name>@poteto</name></author>
+    <category term="edition-2026-12-07"/>
+    <summary>• pstack is meant to disappear: @poteto calls pstack a disappearing plugin: think of it as a temporary patch that will shrink until nothing is left, as models start doing these things on their own. (Source: https://x.com/poteto/status/2129623012693725272)</summary>
+  </entry>
   <entry>
     <title>Prompting › Prompt templates: Ask your assistant what it could teach you</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2129547403154084008"/>
@@ -621,167 +764,5 @@
     <author><name>@Baconbrix</name></author>
     <category term="edition-2026-12-02"/>
     <summary>• Warm the bed when work wraps up: Grok Bot connects directly to Eight Sleep. Evan has it warm the bed when it sees him wrapping up work. (Source: https://x.com/Baconbrix/status/2127939852964647271)</summary>
-  </entry>
-  <entry>
-    <title>Grok Bot › Releases &amp; features: Grok Bot 1.6.0: steadier routines and voice calls</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2127901427809095719"/>
-    <link rel="related" href="https://x.com/ericzakariasson/status/2127901427809095719"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2127901427809095719</id>
-    <published>2026-12-01T23:03:29.000Z</published>
-    <updated>2026-12-02T05:11:47-07:00</updated>
-    <author><name>@ericzakariasson</name></author>
-    <category term="edition-2026-12-02"/>
-    <summary>Reliability and polish release (includes 1.5.0). Details drawn from the changelog: https://x.ai/changelog/bot
-• Routines that can&#x27;t read now pause and tell you: If a routine&#x27;s Gmail trigger can read no mail, the bot asks you to connect Gmail or moves the routine to a watch or schedule. A routine whose page stays blocked, whose setup is unfinished, or that reads nothing for a day pauses and says so.
-• Ask for drafts during a voice call: On a call, ask for text, code or a draft and the bot writes it into the chat and only confirms aloud. After the call, the bot can read what was said, including the middle of a long call, from the main chat.
-• Moving a hotel stay is safer: When the bot moves a stay, it keeps your existing reservation until the replacement is confirmed at the total you approved. (Source: https://x.com/ericzakariasson/status/2127901427809095719)</summary>
-  </entry>
-  <entry>
-    <title>Grok Bot › Automation &amp; routines: Use subscription events for always-on agents</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2127883922952581223"/>
-    <link rel="related" href="https://x.com/aninibread/status/2127883922952581223"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2127883922952581223</id>
-    <published>2026-12-01T21:53:56.000Z</published>
-    <updated>2026-12-02T05:11:47-07:00</updated>
-    <author><name>@aninibread</name></author>
-    <category term="edition-2026-12-02"/>
-    <summary>• Use subscription events for always-on agents: Event subscriptions matter most for 24/7 agents. The quoted example: an HR intake routine went from 285 checks a day to 12 runs when new emails arrived, cutting token usage by 94%. (Source: https://x.com/aninibread/status/2127883922952581223)</summary>
-  </entry>
-  <entry>
-    <title>Models &amp; evaluation › Benchmarking &amp; evaluation: Be ambitious, and be skeptical (clip)</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2127870360469045747"/>
-    <link rel="related" href="https://x.com/dexhorthy/status/2127870360469045747"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2127870360469045747</id>
-    <published>2026-12-01T21:00:02.000Z</published>
-    <updated>2026-12-02T05:11:47-07:00</updated>
-    <author><name>@dexhorthy</name></author>
-    <category term="edition-2026-12-02"/>
-    <summary>24-second clip from AI That Works with @vaibcode (full episode: https://youtu.be/a3T9Du5rOvo).
-• 0:00 Be ambitious, then be skeptical: With a new model generation, keep asking it to do things you don&#x27;t think it can do, and just try. But a result that looks good from the outside isn&#x27;t necessarily right: trust, but verify. (Source: https://x.com/dexhorthy/status/2127870360469045747)</summary>
-  </entry>
-  <entry>
-    <title>Prompting › Prompt templates: Two prompts for a performance pass</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2127851987467444559"/>
-    <link rel="related" href="https://x.com/swyx/status/2127851987467444559"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2127851987467444559</id>
-    <published>2026-12-01T19:47:02.000Z</published>
-    <updated>2026-12-02T05:11:47-07:00</updated>
-    <author><name>@swyx</name></author>
-    <category term="edition-2026-12-02"/>
-    <summary>• Two prompts for a performance pass: swyx used two prompts with Gemini Neon as a performance engineer: &quot;find speed issues&quot;, then &quot;fix for perf and perceived perf&quot;. (Source: https://x.com/swyx/status/2127851987467444559)</summary>
-  </entry>
-  <entry>
-    <title>Grok Bot › Automation &amp; routines: Why event triggers save tokens</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2127829681835794866"/>
-    <link rel="related" href="https://x.com/Baconbrix/status/2127829681835794866"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2127829681835794866</id>
-    <published>2026-12-01T18:18:23.000Z</published>
-    <updated>2026-12-02T05:11:47-07:00</updated>
-    <author><name>@Baconbrix</name></author>
-    <category term="edition-2026-12-02"/>
-    <summary>• Why event triggers save tokens: Grok Bot used to check in on tasks with timers, which spent tokens on every update and often responded late. Exact triggers give big token savings and more accurate, on-time results. (Source: https://x.com/Baconbrix/status/2127829681835794866)</summary>
-  </entry>
-  <entry>
-    <title>Grok Bot › Automation &amp; routines: Grok Bot 1.4.0: event-triggered routines</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2127826563123278297"/>
-    <link rel="related" href="https://x.com/ericzakariasson/status/2127826563123278297"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2127826563123278297</id>
-    <published>2026-12-01T18:06:00.000Z</published>
-    <updated>2026-12-02T05:11:47-07:00</updated>
-    <author><name>@ericzakariasson</name></author>
-    <category term="edition-2026-12-02"/>
-    <summary>1.4.0 release post. Details drawn from the linked changelog: https://x.ai/changelog/bot
-• Move your routines to event triggers: Routines can now start when something happens instead of on a schedule, and an event-triggered routine runs only when its event arrives, so it spends no credits on scheduled checks. To migrate, tell your bot &quot;@bot update my routines&quot;.
-• Event sources and filters: Triggers fire instantly from Slack, GitHub, Origin, Microsoft Teams, Linear, Sentry, PagerDuty, Gmail, a bot&#x27;s own email inbox, and webhooks. Add filters so a routine starts only when specific conditions are met and ignores the noise.
-• Let a routine buy within a limit: A routine you allow can finish a checkout within a limit you set, or leave an order card for you to pay. Each routine row has a Let this routine buy button, and the card shows which saved card it pays with so you can switch. (Source: https://x.com/ericzakariasson/status/2127826563123278297)</summary>
-  </entry>
-  <entry>
-    <title>Grok Bot › Automation &amp; routines: Routines now run the moment something happens (promo)</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2127825509849743636"/>
-    <link rel="related" href="https://x.com/bot/status/2127825509849743636"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2127825509849743636</id>
-    <published>2026-12-01T18:01:49.000Z</published>
-    <updated>2026-12-02T05:11:47-07:00</updated>
-    <author><name>@bot</name></author>
-    <category term="edition-2026-12-02"/>
-    <summary>25-second @bot promo for event-triggered routines, quoted by @poteto, @Baconbrix and @aninibread. Music only, no narration.
-• 0:07 Rewrite &quot;every 10 minutes&quot; checks as &quot;whenever&quot; triggers: The demo turns schedule wording like &quot;Check Gong calls every 10 minutes&quot; into event wording like &quot;Whenever a Gong call finishes&quot;, so the routine runs the moment the thing happens.
-• 0:15 Reply arrives, bot updates the CRM and drafts the follow-up: When a prospect&#x27;s pricing reply lands in the inbox, the bot updates HubSpot and drafts a follow-up in the same minute, then shows the draft on a card with Send and Edit so you approve before anything goes out. (Source: https://x.com/bot/status/2127825509849743636)</summary>
-  </entry>
-  <entry>
-    <title>Models &amp; evaluation › Benchmarking &amp; evaluation: Models struggle with design even at 10-20k lines (clip)</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2127825058257051918"/>
-    <link rel="related" href="https://x.com/dexhorthy/status/2127825058257051918"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2127825058257051918</id>
-    <published>2026-12-01T18:00:01.000Z</published>
-    <updated>2026-12-02T05:11:47-07:00</updated>
-    <author><name>@dexhorthy</name></author>
-    <category term="edition-2026-12-02"/>
-    <summary>51-second clip from the SlopCodeBench conversation (full video: https://youtu.be/3WSxv4vzLhM).
-• 0:00 Design breaks down sooner than you think: In SlopCodeBench, models start to struggle on clear dimensions after shipping 5-10 large features, even in a 10-20k line project with a clear spec. If design slips at that size, expect it in any real codebase.
-• 0:18 Watch for changes that shotgun out: Agent-built codebases can grow to 50k-100k lines in about half a day, so design problems arrive early. A telltale symptom is tight coupling: one change that ripples out into 50 other places. (Source: https://x.com/dexhorthy/status/2127825058257051918)</summary>
-  </entry>
-  <entry>
-    <title>Software factories › Architecture &amp; orchestration: Introducing Factory Blueprints (Warp)</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2127817777096384544"/>
-    <link rel="related" href="https://x.com/warpdotdev/status/2127817777096384544"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2127817777096384544</id>
-    <published>2026-12-01T17:31:05.000Z</published>
-    <updated>2026-12-02T05:11:47-07:00</updated>
-    <author><name>@warpdotdev</name></author>
-    <category term="edition-2026-12-02"/>
-    <summary>4-minute Warp launch video for Factory Blueprints, a YAML format that defines a software factory&#x27;s stages, transitions, human gates and workers, with a live diagram. Shared by @zachlloydtweets, who says teams building factories from markdown prompts and skill files found them hard to maintain and measure.
-• 0:45 Let agents route between stages, with human gates: Define stages (triage, spec, implement, handoff) in YAML with conditional transitions: the triage agent researches an issue and decides whether to implement, ask for a spec, or hand off to a person. Add gates where the agent blocks for human judgment, as in spec writing, where it cycles with you until you agree on how to build the feature.
-• 2:41 Bind stages to workers to trade latency, cost and quality: Assign each stage to a worker (for example a researcher or a task worker), each in its own sandbox with its own permissions. Choose when you need separate sandboxes and when to combine them, then benchmark configurations to see what works best.
-• 3:46 Start with zero stages and codify what works: You can start with a factory that has no stages and let the agent orchestrate everything. As you find patterns you like, encode stages like triage, research and implementation to get predictability you can measure and improve. (Source: https://x.com/warpdotdev/status/2127817777096384544)</summary>
-  </entry>
-  <entry>
-    <title>Grok Bot › Releases &amp; features: Make USDZ 3D models and preview them in AR</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2127795106421846087"/>
-    <link rel="related" href="https://x.com/Baconbrix/status/2127795106421846087"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2127795106421846087</id>
-    <published>2026-12-01T16:01:00.000Z</published>
-    <updated>2026-12-02T05:11:47-07:00</updated>
-    <author><name>@Baconbrix</name></author>
-    <category term="edition-2026-12-02"/>
-    <summary>23-second iPhone screen recording of a coming Grok Bot feature: a bot generates an animated .usdz lamp, which opens in AR Quick Look on a real desk.
-• 0:00 Make USDZ 3D models and view them in AR: Coming in the next version: ask your bot for a .usdz model (here an animated desk lamp with clearance between moving parts), tap the file on iPhone, and it opens in AR Quick Look on your real desk, where you can scale it or switch to Object view. Useful for interior design, 3D printing and manufacturing. (Source: https://x.com/Baconbrix/status/2127795106421846087)</summary>
-  </entry>
-  <entry>
-    <title>Workflows › Delegation &amp; agent teams: How the Grok Build team rewrote Cursor from scratch with agents</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2127474814063645003"/>
-    <link rel="related" href="https://x.com/poteto/status/2127474814063645003"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2127474814063645003</id>
-    <published>2026-11-30T18:48:16.000Z</published>
-    <updated>2026-12-01T05:05:53-07:00</updated>
-    <author><name>@poteto</name></author>
-    <category term="edition-2026-12-01"/>
-    <summary>poteto on the rewrite behind the Cursor-to-Grok Build launch (quoting https://x.com/build/status/2127470300136964424), plus a follow-up quoting @paulr_co&#x27;s stats post (https://x.com/paulr_co/status/2127618643630706848).
-• Prototype a rewrite with a swarm of agents, then bring in the team: @paulr_co spun up a swarm of agents in Projects to build a proof of concept of the rewrite by himself. Because it reused the same client framework Grok Bot is built on (dune), the agents could rewrite everything on solid agent-ready foundations; it took about 6 weeks from start to full parity, with the rest of the team joining through multiplayer Projects for parity and polish.
-• Cursor is now Grok Build, rewritten from scratch: Cursor became Grok Build and was rewritten from scratch; the announcement says it is 3-10x faster and uses less memory.
-• Run a big rewrite in one multiplayer Project: The Grok Build rewrite was almost all done in a single multiplayer Project with about 30 people collaborating. (Source: https://x.com/poteto/status/2127474814063645003)</summary>
-  </entry>
-  <entry>
-    <title>Agent skills &amp; setup › Skill packs &amp; updates: AI That Works: agentic coding workflows for the new model generation</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2127507969290195366"/>
-    <link rel="related" href="https://x.com/dexhorthy/status/2127507969290195366"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2127507969290195366</id>
-    <published>2026-11-30T21:00:01.000Z</published>
-    <updated>2026-12-01T05:05:53-07:00</updated>
-    <author><name>@dexhorthy</name></author>
-    <category term="edition-2026-12-01"/>
-    <summary>60-minute AI That Works episode with Dex Horthy and @vaibcode: running everything through an orchestrator thread over subagents, rewriting skill files and AGENTS.md for each model generation, output formatting, the next-gen /rpi skill, moving from skill packs to monolithic instruction bundles, small PRs and plan docs. Also on YouTube: https://youtu.be/a3T9Du5rOvo
-• Install the next-gen /rpi skill: The next-gen /rpi skill for research, planning and the rest of the QRSPI flow installs with: npx skills add humanlayer/skills --skill rpi
-• A monolithic instruction bundle doesn&#x27;t mean reading every file: Asked whether one big instruction bundle floods context, Dex says the agent doesn&#x27;t read every file: they&#x27;re skill references, and each file points to a few others.
-• 0:50 Give yourself review work while subagents run: While subagents work, ask the orchestrator to show you code that looks suspicious or matters for the design, and read it yourself. It gives you something useful to do in the downtime so you don&#x27;t drift into multitasking.
-• 3:26 Drive every task from one main orchestrator thread: Dump everything into one main chat thread and let it drive each task by spawning subagents. About 80% of the chatting stays with the orchestrator so it keeps the overall status; if a decision needs more than two back-and-forths, spin it out into a side task.
-• 11:40 Steer newer models away from tables: Newer models love tables, but they&#x27;re an awkward format to read. Steer the model to use them less and write denser, linear output instead.
-• 18:14 Push back on slop early and kindly: The more slop flies around a team, the more people lose the will to fight it and stop reviewing. If someone sends you slop, tell them kindly and ask them to fix it.
-• 20:41 Let low-risk agent PRs merge without human review: Define criteria for agent PRs that don&#x27;t need a human (for example, small and not touching core logic). If a PR meets them and passes automated review, it is eligible to merge without human review, so you ship faster.
-• 22:04 Inject instructions as user messages, not tool output: Models are tuned to follow instructions in user messages, so instructions injected as a user message get followed more closely than the same text returned as tool-call content.
-• 24:50 Slice agent work into small PRs with full context: Make PRs as small as possible: a 4k-line PR takes far longer to merge than ten 400-line PRs. Have each PR description explain what goes into it and how it fits into the larger change.
-• 33:30 Use a skill without installing it: You don&#x27;t always need to install a skill: tell the agent to clone the repo, read the skill file and do what it says.
-• 50:01 Have the agent write the plan with default decisions filled in: Instead of an interview phase, have the model write the whole plan doc with every decision already made using its default recommendation, then correct only what you disagree with. Changing one decision is treated as accepting the ones before it and invalidating everything after it.
-• 58:16 Adopt the phrasing that works: When you have to steer the model and find a phrasing that works better, switch to using that phrasing every time yourself, rather than building more harness to force the behavior. (Source: https://x.com/dexhorthy/status/2127507969290195366)</summary>
   </entry>
 </feed>

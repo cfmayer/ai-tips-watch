@@ -6,7 +6,7 @@
   "scope_short": "Grok Bot, Cursor, agent skills, prompting and AI coding workflows",
   "scope_about": "Grok Bot and other AI tools (coding agents, Cursor, Claude Code, Codex, agent skills, prompting and workflows)"
  },
- "last_run": "2026-12-06T05:09:22-07:00",
+ "last_run": "2026-12-07T05:07:49-07:00",
  "window": {
   "start": "2026-11-12",
   "end": "2026-11-19"
@@ -179,6 +179,14 @@
    "window": "2026-12-05T12:10:00Z/2026-12-06T12:10:00Z",
    "tips_added": 13,
    "sources_added": 9,
+   "source_summaries_updated": 0
+  },
+  {
+   "at": "2026-12-07T05:07:49-07:00",
+   "edition": "2026-12-07",
+   "window": "2026-12-06T12:10:00Z/2026-12-07T12:00:00Z",
+   "tips_added": 21,
+   "sources_added": 12,
    "source_summaries_updated": 0
   }
  ],
@@ -8330,6 +8338,425 @@
    "tip": "A fun prompt for a walk: \"Let's switch gears. Based on everything we've talked about in the past, what's something you think I'd find interesting that you could teach me about today?\"",
    "added_at": "2026-12-06T05:09:22-07:00",
    "edition": "2026-12-06"
+  },
+  {
+   "id": "x-2129624509712138361",
+   "source_id": "x-2129624509712138361",
+   "author": "poteto",
+   "source_url": "https://x.com/poteto/status/2129624509712138361",
+   "source_type": "post",
+   "posted_at": "2026-12-06T17:10:24.000Z",
+   "date": "2026-12-06",
+   "topic": "Software factories",
+   "subcategory": "Concepts & adoption",
+   "title": "Let the codebase govern itself instead of a central workflow",
+   "tags": [
+    "static analysis",
+    "verification",
+    "teams"
+   ],
+   "tip": "Invest in your codebase, static analysis and verification so your code and workflows govern themselves. @poteto would rather have a small team of strong engineers than a large one forced into a centralized workflow defined by management: engineers don't want a centralized factory, CTOs do.",
+   "added_at": "2026-12-07T05:07:49-07:00",
+   "edition": "2026-12-07"
+  },
+  {
+   "id": "x-2129636897622516071",
+   "source_id": "x-2129636897622516071",
+   "author": "poteto",
+   "source_url": "https://x.com/poteto/status/2129636897622516071",
+   "source_type": "post",
+   "posted_at": "2026-12-06T17:59:37.000Z",
+   "date": "2026-12-06",
+   "topic": "Code quality",
+   "subcategory": "Comments & docs",
+   "title": "Eval whether ADRs help or hurt your agents",
+   "tags": [
+    "ADRs",
+    "evals",
+    "unstructured text"
+   ],
+   "tip": "Don't assume ADRs help: run evals to check whether they help or hurt your agents. @poteto argues most unstructured text in a codebase is a liability that can hurt model performance, and it's better to make decisions obvious in code.",
+   "added_at": "2026-12-07T05:07:49-07:00",
+   "edition": "2026-12-07"
+  },
+  {
+   "id": "x-2129659946304442814",
+   "source_id": "x-2129659946304442814",
+   "author": "poteto",
+   "source_url": "https://x.com/poteto/status/2129659946304442814",
+   "source_type": "post",
+   "posted_at": "2026-12-06T19:31:13.000Z",
+   "date": "2026-12-06",
+   "topic": "Workflows",
+   "subcategory": "Automation loops",
+   "title": "Hand chores to KTLO agents",
+   "tags": [
+    "maintenance",
+    "background agents"
+   ],
+   "tip": "For keep-the-lights-on work (bug fixes, docs pages, maintenance, chores), set up KTLO agents: it's trivial now, and most harnesses let you do it.",
+   "added_at": "2026-12-07T05:07:49-07:00",
+   "edition": "2026-12-07"
+  },
+  {
+   "id": "x-2129623012693725272",
+   "source_id": "x-2129623012693725272",
+   "author": "poteto",
+   "source_url": "https://x.com/poteto/status/2129623012693725272",
+   "source_type": "post",
+   "posted_at": "2026-12-06T17:04:27.000Z",
+   "date": "2026-12-06",
+   "topic": "Agent skills & setup",
+   "subcategory": "Skill packs & updates",
+   "title": "pstack is meant to disappear",
+   "tags": [
+    "pstack",
+    "harnesses"
+   ],
+   "tip": "@poteto calls pstack a disappearing plugin: think of it as a temporary patch that will shrink until nothing is left, as models start doing these things on their own.",
+   "added_at": "2026-12-07T05:07:49-07:00",
+   "edition": "2026-12-07"
+  },
+  {
+   "id": "x-2129662071524725004",
+   "source_id": "x-2129662071524725004",
+   "author": "poteto",
+   "source_url": "https://x.com/poteto/status/2129662071524725004",
+   "source_type": "post",
+   "posted_at": "2026-12-06T19:39:39.000Z",
+   "date": "2026-12-06",
+   "topic": "Software factories",
+   "subcategory": "Concepts & adoption",
+   "title": "Don't impose token budgets on engineers",
+   "tags": [
+    "token budgets",
+    "teams"
+   ],
+   "tip": "Let your engineers experiment with AI and upgrade their craft rather than imposing token budgets on them. @poteto points to @GeoffreyHuntley's post: if your team is too busy with their normal job to experiment with AI, you're preparing them to be replaced.",
+   "added_at": "2026-12-07T05:07:49-07:00",
+   "edition": "2026-12-07"
+  },
+  {
+   "id": "x-2129794822898864402",
+   "source_id": "x-2129794822898864402",
+   "author": "GeoffreyHuntley",
+   "source_url": "https://x.com/GeoffreyHuntley/status/2129794822898864402",
+   "source_type": "post",
+   "posted_at": "2026-12-07T04:27:10.000Z",
+   "date": "2026-12-07",
+   "topic": "Prompting",
+   "subcategory": "Steering & context",
+   "title": "One context window per task, and trust compaction",
+   "tags": [
+    "context window",
+    "compaction"
+   ],
+   "tip": "Use one context window per task, don't be reckless with what you load into it, and lean on compaction. Huntley isn't sure \"the dumb zone\" still applies: compaction is pretty great now, unlike 1.5 years ago when the term was coined.",
+   "added_at": "2026-12-07T05:07:49-07:00",
+   "edition": "2026-12-07"
+  },
+  {
+   "id": "x-2129675713532019098",
+   "source_id": "url-ghuntley-answer",
+   "author": "GeoffreyHuntley",
+   "source_url": "https://x.com/GeoffreyHuntley/status/2129675713532019098",
+   "source_type": "post",
+   "posted_at": "2026-12-06T20:33:52.000Z",
+   "date": "2026-12-06",
+   "topic": "Code quality",
+   "subcategory": "Lint rules & bans",
+   "title": "Engineering guardrails over skill packs",
+   "tags": [
+    "guardrails",
+    "agents.md"
+   ],
+   "tip": "As models get smarter, add more guardrails of the engineering variety and rely less on skill packs and AGENTS.md. Huntley's write-up of the idea is linked on this card.",
+   "added_at": "2026-12-07T05:07:49-07:00",
+   "edition": "2026-12-07"
+  },
+  {
+   "id": "url-ghuntley-answer-source-of-truth",
+   "source_id": "url-ghuntley-answer",
+   "author": "GeoffreyHuntley",
+   "source_url": "https://ghuntley.com/answer/",
+   "source_type": "article",
+   "posted_at": "2026-12-06T20:33:52.000Z",
+   "date": "2026-12-06",
+   "topic": "Agent skills & setup",
+   "subcategory": "Harnesses & tools",
+   "title": "One environment definition for laptops, CI, sandboxes and prod",
+   "tags": [
+    "nix",
+    "devenv",
+    "sandboxes"
+   ],
+   "tip": "Define packages and services once (Huntley uses devenv, a gentle intro to Nix) and generate developer laptops, CI/CD, agent sandboxes and production Docker images from that one file. Separate agent-sandbox setups are just another source of drift; his ghuntley/nix-demo repo on GitHub shows the pattern.",
+   "added_at": "2026-12-07T05:07:49-07:00",
+   "edition": "2026-12-07"
+  },
+  {
+   "id": "url-ghuntley-answer-domain-rules",
+   "source_id": "url-ghuntley-answer",
+   "author": "GeoffreyHuntley",
+   "source_url": "https://ghuntley.com/answer/",
+   "source_type": "article",
+   "posted_at": "2026-12-06T20:33:52.000Z",
+   "date": "2026-12-06",
+   "topic": "Code quality",
+   "subcategory": "Lint rules & bans",
+   "title": "Turn architecture review into a static check",
+   "tags": [
+    "static analysis",
+    "back pressure",
+    "hooks"
+   ],
+   "tip": "Rules like \"the SQL domain must never reference the API domain\" used to be architecture-review items, and agents will break them anyway. Encode them as static or semantic analysis (using your language service) and block pushes with hooks, so much of the need for code review is engineered away.",
+   "added_at": "2026-12-07T05:07:49-07:00",
+   "edition": "2026-12-07"
+  },
+  {
+   "id": "url-ghuntley-answer-deps",
+   "source_id": "url-ghuntley-answer",
+   "author": "GeoffreyHuntley",
+   "source_url": "https://ghuntley.com/answer/",
+   "source_type": "article",
+   "posted_at": "2026-12-06T20:33:52.000Z",
+   "date": "2026-12-06",
+   "topic": "Code quality",
+   "subcategory": "Codebase structure",
+   "title": "Generate or vendor higher-level dependencies",
+   "tags": [
+    "dependencies",
+    "supply chain"
+   ],
+   "tip": "For small, well-specified pieces like a command-line argument parser, have the agent build it first-party in a loop, or vendor the open-source code into your repo so the agent can modify and extend it. Keep a trusted core (kernel, DNS servers, crypto) and cut down the supply-chain and Dependabot time spent on the rest.",
+   "added_at": "2026-12-07T05:07:49-07:00",
+   "edition": "2026-12-07"
+  },
+  {
+   "id": "x-2129689840921006381-0",
+   "source_id": "x-2129689840921006381",
+   "author": "dexhorthy",
+   "source_url": "https://x.com/dexhorthy/status/2129689840921006381",
+   "source_type": "video",
+   "posted_at": "2026-12-06T21:30:00.000Z",
+   "date": "2026-12-06",
+   "topic": "Workflows",
+   "subcategory": "Planning & process",
+   "title": "Know your enemy: keep your own system understanding",
+   "tip": "Left unattended, models don't do a great job of maintaining or improving codebase quality over time, so for a codebase that has to last, the team keeps its own understanding of the system and the code.",
+   "tags": [
+    "software factory",
+    "maintenance",
+    "video"
+   ],
+   "video_timestamp": "0:00",
+   "added_at": "2026-12-07T05:07:49-07:00",
+   "edition": "2026-12-07"
+  },
+  {
+   "id": "yt-pg9lbGDUZUs-808",
+   "source_id": "yt-pg9lbGDUZUs",
+   "author": "dexhorthy",
+   "source_url": "https://www.youtube.com/watch?v=pg9lbGDUZUs&t=808",
+   "source_type": "video",
+   "posted_at": "2026-12-06T19:00:00.000Z",
+   "date": "2026-12-06",
+   "topic": "Code quality",
+   "subcategory": "Lint rules & bans",
+   "title": "Judge agent code with complexity metrics, not vibes",
+   "tags": [
+    "complexity",
+    "metrics",
+    "back pressure",
+    "video"
+   ],
+   "video_timestamp": "13:28",
+   "tip": "Replace \"vibes\" with measurable code-quality metrics the agent can see: cognitive complexity (each if, loop and match adds one, plus one per nesting level), cyclomatic complexity (independent paths), NPath (possible execution paths; branches in a row multiply), nesting depth, and exits (each return and throw). Measurable feedback gives the agent its own loop instead of a human telling it to try again.",
+   "added_at": "2026-12-07T05:07:49-07:00",
+   "edition": "2026-12-07"
+  },
+  {
+   "id": "yt-pg9lbGDUZUs-1125",
+   "source_id": "yt-pg9lbGDUZUs",
+   "author": "dexhorthy",
+   "source_url": "https://www.youtube.com/watch?v=pg9lbGDUZUs&t=1125",
+   "source_type": "video",
+   "posted_at": "2026-12-06T19:00:00.000Z",
+   "date": "2026-12-06",
+   "topic": "Prompting",
+   "subcategory": "Prompt templates",
+   "title": "Prompt rule: prefer a functional style",
+   "tags": [
+    "functional style",
+    "rules",
+    "video"
+   ],
+   "video_timestamp": "18:45",
+   "tip": "A rule that pushes those metrics down: \"prefer a functional style, especially on containers. transform arrays with filter, map, and friends instead of looping and mutating an accumulator.\"",
+   "added_at": "2026-12-07T05:07:49-07:00",
+   "edition": "2026-12-07"
+  },
+  {
+   "id": "yt-pg9lbGDUZUs-1348",
+   "source_id": "yt-pg9lbGDUZUs",
+   "author": "dexhorthy",
+   "source_url": "https://www.youtube.com/watch?v=pg9lbGDUZUs&t=1348",
+   "source_type": "video",
+   "posted_at": "2026-12-06T19:00:00.000Z",
+   "date": "2026-12-06",
+   "topic": "Code quality",
+   "subcategory": "Lint rules & bans",
+   "title": "Check code quality as you go, without hill-climbing",
+   "tags": [
+    "BAML",
+    "codequality",
+    "prompt",
+    "video"
+   ],
+   "video_timestamp": "22:28",
+   "tip": "Have the agent run the quality tool while it writes, not just at the end. The prompt shown: \"check code quality as you go, not just at the end. run baml codequality --functions each time you finish a function or a piece of a feature, and look for anything that stands out... simplify those while the code is fresh, keeping the tests passing.\" It adds: \"don't hill-climb the numbers: the metrics point at code worth a second look, and they aren't a score to lower.\" (baml codequality is BAML's CLI command for these metrics.)",
+   "added_at": "2026-12-07T05:07:49-07:00",
+   "edition": "2026-12-07"
+  },
+  {
+   "id": "yt-pg9lbGDUZUs-1890",
+   "source_id": "yt-pg9lbGDUZUs",
+   "author": "dexhorthy",
+   "source_url": "https://www.youtube.com/watch?v=pg9lbGDUZUs&t=1890",
+   "source_type": "video",
+   "posted_at": "2026-12-06T19:00:00.000Z",
+   "date": "2026-12-06",
+   "topic": "Testing & verification",
+   "subcategory": "Code review agents",
+   "title": "Evals: the quality skill cut worst-case complexity",
+   "tags": [
+    "evals",
+    "complexity",
+    "video"
+   ],
+   "video_timestamp": "31:30",
+   "tip": "Across their test tasks (regex, Conduit, chess, GTFS), runs where the agent had the code-quality skill showed much lower worst-case complexity scores on every metric, and the reviewed code came out flatter and less nested.",
+   "added_at": "2026-12-07T05:07:49-07:00",
+   "edition": "2026-12-07"
+  },
+  {
+   "id": "yt-pg9lbGDUZUs-2751",
+   "source_id": "yt-pg9lbGDUZUs",
+   "author": "dexhorthy",
+   "source_url": "https://www.youtube.com/watch?v=pg9lbGDUZUs&t=2751",
+   "source_type": "video",
+   "posted_at": "2026-12-06T19:00:00.000Z",
+   "date": "2026-12-06",
+   "topic": "Code quality",
+   "subcategory": "Lint rules & bans",
+   "title": "Keep complexity metrics advisory, not hard CI gates",
+   "tags": [
+    "CI",
+    "metrics",
+    "video"
+   ],
+   "video_timestamp": "45:51",
+   "tip": "Don't turn these numbers into hard gates that fail the build: strict limits make the agent over-optimize with odd workarounds. Use them as advisory signals that show the agent where to spend its effort refactoring.",
+   "added_at": "2026-12-07T05:07:49-07:00",
+   "edition": "2026-12-07"
+  },
+  {
+   "id": "url-latent-space-aisys-bounds",
+   "source_id": "url-latent-space-aisys",
+   "author": "swyx",
+   "source_url": "https://latent.space/p/aisys/",
+   "source_type": "article",
+   "posted_at": "2026-12-06T23:27:08.000Z",
+   "date": "2026-12-06",
+   "topic": "Workflows",
+   "subcategory": "Planning & process",
+   "title": "Diagnose with the four bounds",
+   "tags": [
+    "bounds",
+    "debugging agents"
+   ],
+   "tip": "When AI can't do a task, find which bound you're hitting: intelligence (the model isn't smart enough at any budget), efficiency (too expensive in time or money), context (the agent isn't given what it needs: RAG, context layer, memory), or throughput (not enough compute, rate limits, sandbox CPU or memory). Then reach for that bound's standard fixes.",
+   "added_at": "2026-12-07T05:07:49-07:00",
+   "edition": "2026-12-07"
+  },
+  {
+   "id": "url-latent-space-aisys-constraints",
+   "source_id": "url-latent-space-aisys",
+   "author": "swyx",
+   "source_url": "https://latent.space/p/aisys/",
+   "source_type": "article",
+   "posted_at": "2026-12-06T23:27:08.000Z",
+   "date": "2026-12-06",
+   "topic": "Software factories",
+   "subcategory": "Measurement & improvement",
+   "title": "Apply the Theory of Constraints to AI work",
+   "tags": [
+    "theory of constraints",
+    "WIP",
+    "bottlenecks"
+   ],
+   "tip": "Use Goldratt's loop: identify the constraint, decide how to exploit it, subordinate everything else to that, elevate it, repeat. If throughput is capped at a bottleneck and AI floods work in progress (PRs, prototypes, branches), cycle time explodes instead of shrinking, and most constraints are policy (handoffs, batching, rituals), not physics.",
+   "added_at": "2026-12-07T05:07:49-07:00",
+   "edition": "2026-12-07"
+  },
+  {
+   "id": "url-latent-space-aisys-feedback",
+   "source_id": "url-latent-space-aisys",
+   "author": "swyx",
+   "source_url": "https://latent.space/p/aisys/",
+   "source_type": "article",
+   "posted_at": "2026-12-06T23:27:08.000Z",
+   "date": "2026-12-06",
+   "topic": "Software factories",
+   "subcategory": "Measurement & improvement",
+   "title": "Give agents their own performance logs",
+   "tags": [
+    "feedback loops",
+    "systems thinking"
+   ],
+   "tip": "Higher-leverage than tweaking reasoning effort, skills or harnesses: fix missing information flows and feedback loops. Giving agents (or humans) access to their own performance, production, build or token-efficiency logs is often enough for them to improve themselves.",
+   "added_at": "2026-12-07T05:07:49-07:00",
+   "edition": "2026-12-07"
+  },
+  {
+   "id": "x-2129795265284702473",
+   "source_id": "x-2129795265284702473",
+   "author": "ccheever",
+   "source_url": "https://x.com/ccheever/status/2129795265284702473",
+   "source_type": "post",
+   "posted_at": "2026-12-07T04:28:55.000Z",
+   "date": "2026-12-07",
+   "topic": "Testing & verification",
+   "subcategory": "Runtime & end-to-end checks",
+   "title": "Agent-friendly means fast, deterministic scenario runs",
+   "tags": [
+    "determinism",
+    "verification",
+    "Exact"
+   ],
+   "tip": "What makes a framework agent-friendly: give agents very fast, deterministic ways to run through scenarios and verify things about them. @ccheever said this about the Exact game engine.",
+   "added_at": "2026-12-07T05:07:49-07:00",
+   "edition": "2026-12-07"
+  },
+  {
+   "id": "x-2129727600247353720",
+   "source_id": "x-2129727600247353720",
+   "author": "EnoReyes",
+   "source_url": "https://x.com/EnoReyes/status/2129727600247353720",
+   "source_type": "post",
+   "posted_at": "2026-12-07T00:00:02.000Z",
+   "date": "2026-12-07",
+   "topic": "Workflows",
+   "subcategory": "Delegation & agent teams",
+   "title": "Factory Workstreams for many agent threads",
+   "tags": [
+    "Factory",
+    "Workstreams"
+   ],
+   "tip": "Tired of keeping track of dozens of separate agent conversations in Factory? @EnoReyes suggests trying Workstreams, which should make that experience more streamlined.",
+   "added_at": "2026-12-07T05:07:49-07:00",
+   "edition": "2026-12-07"
   }
  ],
  "sources": [
@@ -10710,6 +11137,139 @@
    "date": "2026-12-06",
    "added_at": "2026-12-06T05:09:22-07:00",
    "edition": "2026-12-06"
+  },
+  {
+   "id": "url-ghuntley-answer",
+   "type": "article",
+   "title": "the answer to ai is engineering",
+   "author": "GeoffreyHuntley",
+   "url": "https://ghuntley.com/answer/",
+   "posted_in": "https://x.com/GeoffreyHuntley/status/2129675713532019098",
+   "date": "2026-12-06",
+   "added_at": "2026-12-07T05:07:49-07:00",
+   "edition": "2026-12-07"
+  },
+  {
+   "id": "url-latent-space-aisys",
+   "type": "article",
+   "title": "The Case for AI Systems Engineering",
+   "author": "swyx",
+   "url": "https://latent.space/p/aisys/",
+   "posted_in": "https://x.com/swyx/status/2129719320594812968",
+   "date": "2026-12-06",
+   "added_at": "2026-12-07T05:07:49-07:00",
+   "edition": "2026-12-07"
+  },
+  {
+   "id": "x-2129689840921006381",
+   "type": "video",
+   "title": "Software factory rules 2-4 (AIE talk clip)",
+   "author": "dexhorthy",
+   "url": "https://x.com/dexhorthy/status/2129689840921006381",
+   "posted_in": "https://x.com/dexhorthy/status/2129689840921006381",
+   "date": "2026-12-06",
+   "duration_s": 92,
+   "summary_status": "done",
+   "has_local_copy": true,
+   "summary": "92-second clip from Dex's '12 Rules for a Software Factory That Doesn't Ship Slop' talk covering know your enemy, plan before you build and don't over-plan (expected pain = chance you'll change it x how painful the change is). Rules 3-4 are covered in the full talk's card; full talk: https://www.youtube.com/watch?v=-NFMsM2y0Vk",
+   "added_at": "2026-12-07T05:07:49-07:00",
+   "edition": "2026-12-07"
+  },
+  {
+   "id": "yt-pg9lbGDUZUs",
+   "type": "video",
+   "title": "AI Agents Can Rewrite Entire Codebases… But Can They Write GOOD Code?",
+   "author": "dexhorthy",
+   "url": "https://www.youtube.com/watch?v=pg9lbGDUZUs",
+   "posted_in": "https://x.com/dexhorthy/status/2129652093384589631",
+   "date": "2026-12-06",
+   "duration_s": 3067,
+   "summary_status": "done",
+   "has_local_copy": true,
+   "has_transcript": false,
+   "summary": "51-minute episode with @vaibcode and @codeshaunted on turning code-quality vibes into deterministic metrics (cognitive complexity, cyclomatic, NPath, nesting, exits) that agents check while writing, using BAML's codequality command, with eval charts and a review of before/after code. Dex's 24-second teaser clip (https://x.com/dexhorthy/status/2129652093384589631) frames the metrics as back pressure for the agent.",
+   "added_at": "2026-12-07T05:07:49-07:00",
+   "edition": "2026-12-07"
+  },
+  {
+   "id": "x-2129624509712138361",
+   "type": "post",
+   "title": null,
+   "author": "poteto",
+   "url": "https://x.com/poteto/status/2129624509712138361",
+   "date": "2026-12-06",
+   "added_at": "2026-12-07T05:07:49-07:00",
+   "edition": "2026-12-07"
+  },
+  {
+   "id": "x-2129636897622516071",
+   "type": "post",
+   "title": null,
+   "author": "poteto",
+   "url": "https://x.com/poteto/status/2129636897622516071",
+   "date": "2026-12-06",
+   "added_at": "2026-12-07T05:07:49-07:00",
+   "edition": "2026-12-07"
+  },
+  {
+   "id": "x-2129659946304442814",
+   "type": "post",
+   "title": null,
+   "author": "poteto",
+   "url": "https://x.com/poteto/status/2129659946304442814",
+   "date": "2026-12-06",
+   "added_at": "2026-12-07T05:07:49-07:00",
+   "edition": "2026-12-07"
+  },
+  {
+   "id": "x-2129623012693725272",
+   "type": "post",
+   "title": null,
+   "author": "poteto",
+   "url": "https://x.com/poteto/status/2129623012693725272",
+   "date": "2026-12-06",
+   "added_at": "2026-12-07T05:07:49-07:00",
+   "edition": "2026-12-07"
+  },
+  {
+   "id": "x-2129662071524725004",
+   "type": "post",
+   "title": null,
+   "author": "poteto",
+   "url": "https://x.com/poteto/status/2129662071524725004",
+   "date": "2026-12-06",
+   "added_at": "2026-12-07T05:07:49-07:00",
+   "edition": "2026-12-07"
+  },
+  {
+   "id": "x-2129794822898864402",
+   "type": "post",
+   "title": null,
+   "author": "GeoffreyHuntley",
+   "url": "https://x.com/GeoffreyHuntley/status/2129794822898864402",
+   "date": "2026-12-07",
+   "added_at": "2026-12-07T05:07:49-07:00",
+   "edition": "2026-12-07"
+  },
+  {
+   "id": "x-2129795265284702473",
+   "type": "post",
+   "title": null,
+   "author": "ccheever",
+   "url": "https://x.com/ccheever/status/2129795265284702473",
+   "date": "2026-12-07",
+   "added_at": "2026-12-07T05:07:49-07:00",
+   "edition": "2026-12-07"
+  },
+  {
+   "id": "x-2129727600247353720",
+   "type": "post",
+   "title": null,
+   "author": "EnoReyes",
+   "url": "https://x.com/EnoReyes/status/2129727600247353720",
+   "date": "2026-12-07",
+   "added_at": "2026-12-07T05:07:49-07:00",
+   "edition": "2026-12-07"
   }
  ],
  "schema_version": 2
