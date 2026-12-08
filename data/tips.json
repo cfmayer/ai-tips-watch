@@ -6,7 +6,7 @@
   "scope_short": "Grok Bot, Cursor, agent skills, prompting and AI coding workflows",
   "scope_about": "Grok Bot and other AI tools (coding agents, Cursor, Claude Code, Codex, agent skills, prompting and workflows)"
  },
- "last_run": "2026-12-07T05:07:49-07:00",
+ "last_run": "2026-12-08T05:03:37-07:00",
  "window": {
   "start": "2026-11-12",
   "end": "2026-11-19"
@@ -187,6 +187,14 @@
    "window": "2026-12-06T12:10:00Z/2026-12-07T12:00:00Z",
    "tips_added": 21,
    "sources_added": 12,
+   "source_summaries_updated": 0
+  },
+  {
+   "at": "2026-12-08T05:03:37-07:00",
+   "edition": "2026-12-08",
+   "window": "2026-12-07T12:00:00Z/2026-12-08T12:00:00Z",
+   "tips_added": 26,
+   "sources_added": 18,
    "source_summaries_updated": 0
   }
  ],
@@ -8757,6 +8765,529 @@
    "tip": "Tired of keeping track of dozens of separate agent conversations in Factory? @EnoReyes suggests trying Workstreams, which should make that experience more streamlined.",
    "added_at": "2026-12-07T05:07:49-07:00",
    "edition": "2026-12-07"
+  },
+  {
+   "source_type": "post",
+   "tags": [
+    "types",
+    "codemods",
+    "dead code"
+   ],
+   "source_id": "x-2130046873268334977",
+   "author": "poteto",
+   "source_url": "https://x.com/poteto/status/2130046873268334977",
+   "posted_at": "2026-12-07T21:08:43.000Z",
+   "date": "2026-12-07",
+   "id": "x-2130046873268334977-1",
+   "topic": "Code quality",
+   "subcategory": "Codebase structure",
+   "title": "Make the right thing the easy thing",
+   "tip": "Shape the codebase so agents fall into the right pattern: type systems that make illegal states unrepresentable (even refinement types), refactoring into deep modules with clear boundaries, codemods that edit the syntax tree instead of find-and-replace for repo-wide changes, and deleting dead code and legacy APIs so agents can't copy the wrong pattern.",
+   "added_at": "2026-12-08T05:03:37-07:00",
+   "edition": "2026-12-08"
+  },
+  {
+   "source_type": "post",
+   "tags": [
+    "lint",
+    "static analysis",
+    "architecture checks"
+   ],
+   "source_id": "x-2130046873268334977",
+   "author": "poteto",
+   "source_url": "https://x.com/poteto/status/2130046873268334977",
+   "posted_at": "2026-12-07T21:08:43.000Z",
+   "date": "2026-12-07",
+   "id": "x-2130046873268334977-2",
+   "topic": "Code quality",
+   "subcategory": "Lint rules & bans",
+   "title": "Static analysis catches problems before anything runs",
+   "tip": "Layer static analysis: type checking, custom lint rules and formatters, architecture and import-boundary checks with dependency rules, and dead-code and unused-export detection.",
+   "added_at": "2026-12-08T05:03:37-07:00",
+   "edition": "2026-12-08"
+  },
+  {
+   "source_type": "post",
+   "tags": [
+    "testing",
+    "mutation testing",
+    "golden tests"
+   ],
+   "source_id": "x-2130046873268334977",
+   "author": "poteto",
+   "source_url": "https://x.com/poteto/status/2130046873268334977",
+   "posted_at": "2026-12-07T21:08:43.000Z",
+   "date": "2026-12-07",
+   "id": "x-2130046873268334977-3",
+   "topic": "Testing & verification",
+   "subcategory": "Runtime & end-to-end checks",
+   "title": "Favor integration and end-to-end tests, and test your tests",
+   "tip": "Lean on integration and end-to-end tests (fewer unit tests), snapshot/expect and golden tests, and use mutation testing to check whether your tests would actually catch a bug.",
+   "added_at": "2026-12-08T05:03:37-07:00",
+   "edition": "2026-12-08"
+  },
+  {
+   "source_type": "post",
+   "tags": [
+    "property-based testing",
+    "fuzzing",
+    "formal methods"
+   ],
+   "source_id": "x-2130046873268334977",
+   "author": "poteto",
+   "source_url": "https://x.com/poteto/status/2130046873268334977",
+   "posted_at": "2026-12-07T21:08:43.000Z",
+   "date": "2026-12-07",
+   "id": "x-2130046873268334977-4",
+   "topic": "Testing & verification",
+   "subcategory": "Property-based, fuzzing & formal",
+   "title": "From property tests to proofs",
+   "tip": "Go beyond examples: property-based testing and fuzzing, model-based and differential testing (comparing two implementations), contract tests, and for behavior on all inputs, formal methods: model checking with TLA+, proof assistants like Lean or Coq, SMT solvers like Z3, and design by contract.",
+   "added_at": "2026-12-08T05:03:37-07:00",
+   "edition": "2026-12-08"
+  },
+  {
+   "source_type": "post",
+   "tags": [
+    "runtime verification",
+    "simulation testing",
+    "observability"
+   ],
+   "source_id": "x-2130046873268334977",
+   "author": "poteto",
+   "source_url": "https://x.com/poteto/status/2130046873268334977",
+   "posted_at": "2026-12-07T21:08:43.000Z",
+   "date": "2026-12-07",
+   "id": "x-2130046873268334977-5",
+   "topic": "Testing & verification",
+   "subcategory": "Runtime & end-to-end checks",
+   "title": "Check what actually happens in production",
+   "tip": "Add runtime checks (runtime verification, assertions, invariants), deterministic simulation testing (as FoundationDB and Antithesis do) with record and replay, and observability, tracing, feature flags and canary releases. Make it all usable by agents with CI gates, hermetic reproducible builds, sandboxed environments and fast test loops.",
+   "added_at": "2026-12-08T05:03:37-07:00",
+   "edition": "2026-12-08"
+  },
+  {
+   "source_type": "post",
+   "tags": [
+    "determinism",
+    "evals",
+    "skills"
+   ],
+   "source_id": "x-2130046873268334977",
+   "author": "poteto",
+   "source_url": "https://x.com/poteto/status/2130046873268334977",
+   "posted_at": "2026-12-07T21:08:43.000Z",
+   "date": "2026-12-07",
+   "id": "x-2130046873268334977-6",
+   "topic": "Software factories",
+   "subcategory": "Concepts & adoption",
+   "title": "Keep agent judgment for what no tool can decide",
+   "tip": "Push agent judgment into determinism for more predictable results and better token efficiency, with no vendor lock-in since it's code you own. Keep rules, skills, prompts and code review only for the sliver no tool can decide, and eval those to confirm they actually improve outcomes; you can ask your agent to build that eval suite with any harness.",
+   "added_at": "2026-12-08T05:03:37-07:00",
+   "edition": "2026-12-08"
+  },
+  {
+   "source_type": "video",
+   "tags": [
+    "Grok Build",
+    "multiplayer",
+    "Slack"
+   ],
+   "source_id": "x-2130018821020987417",
+   "author": "poteto",
+   "posted_at": "2026-12-07T20:18:31.000Z",
+   "date": "2026-12-07",
+   "id": "x-2130018821020987417-0",
+   "source_url": "https://x.com/build/status/2130018821020987417",
+   "video_timestamp": "0:14",
+   "topic": "Grok Bot",
+   "subcategory": "Teams & delegation",
+   "title": "Tag @Build where your team already works",
+   "tip": "Grok Build agents are multiplayer by default: tag @Build in Slack, Microsoft Teams, Linear, Jira or GitHub and teammates can steer the same agent while it works. It replies right away, posts live progress, and asks the right person in the thread for permission, such as using their own Datadog connection.",
+   "added_at": "2026-12-08T05:03:37-07:00",
+   "edition": "2026-12-08"
+  },
+  {
+   "source_type": "post",
+   "tags": [
+    "multiplayer",
+    "projects",
+    "teams"
+   ],
+   "source_id": "x-2130018821020987417",
+   "author": "poteto",
+   "posted_at": "2026-12-07T20:18:31.000Z",
+   "date": "2026-12-07",
+   "id": "x-2130034239722971458-1",
+   "source_url": "https://x.com/poteto/status/2130034239722971458",
+   "topic": "Workflows",
+   "subcategory": "Delegation & agent teams",
+   "title": "Replace standups with one multiplayer project",
+   "tip": "Collaborate where the work gets done: in one multiplayer project it's immediately obvious what's done and what's next, which cuts mythical-man-month communication overhead and replaces standups and planning meetings. @poteto says the team rewrote all of Cursor, 3-10x faster on multiple metrics, in a single multiplayer project with 28 people in one chat over 69 days.",
+   "added_at": "2026-12-08T05:03:37-07:00",
+   "edition": "2026-12-08"
+  },
+  {
+   "source_type": "post",
+   "tags": [
+    "team bots",
+    "context"
+   ],
+   "source_id": "x-2130018821020987417",
+   "author": "poteto",
+   "posted_at": "2026-12-07T20:18:31.000Z",
+   "date": "2026-12-07",
+   "id": "x-2130034239722971458-2",
+   "source_url": "https://x.com/poteto/status/2130034239722971458",
+   "topic": "Grok Bot",
+   "subcategory": "Teams & delegation",
+   "title": "Borrow teammates' expert bots",
+   "tip": "Use team bots to share expertise: @poteto regularly uses bots others have built, from data bots to GTM bots set up by domain experts, so his own bots get high-quality context.",
+   "added_at": "2026-12-08T05:03:37-07:00",
+   "edition": "2026-12-08"
+  },
+  {
+   "source_type": "video",
+   "tags": [
+    "Pages",
+    "comments",
+    "dashboards"
+   ],
+   "source_id": "x-2130059351486570836",
+   "author": "Baconbrix",
+   "source_url": "https://x.com/bot/status/2130059351486570836",
+   "posted_at": "2026-12-07T23:07:21.000Z",
+   "date": "2026-12-07",
+   "id": "x-2130059351486570836-8",
+   "video_timestamp": "0:08",
+   "topic": "Grok Bot",
+   "subcategory": "Links & docs",
+   "title": "Comment on a Page to change it",
+   "tip": "Comment on any part of a report, memo or dashboard Page and the bot makes the change: click a chart or metric and type an instruction like \"Split this by team\" or \"Flag this in red if it's over 30 days\".",
+   "added_at": "2026-12-08T05:03:37-07:00",
+   "edition": "2026-12-08"
+  },
+  {
+   "source_type": "video",
+   "tags": [
+    "Pages",
+    "live data",
+    "schedule"
+   ],
+   "source_id": "x-2130059351486570836",
+   "author": "Baconbrix",
+   "source_url": "https://x.com/bot/status/2130059351486570836",
+   "posted_at": "2026-12-07T23:07:21.000Z",
+   "date": "2026-12-07",
+   "id": "x-2130059351486570836-28",
+   "video_timestamp": "0:28",
+   "topic": "Grok Bot",
+   "subcategory": "Automation & routines",
+   "title": "Keep a Page fresh on a schedule",
+   "tip": "Pages can pull live data from your connected apps. Type something like \"Update this every morning at 8 AM with the latest numbers\" in the Page's input to schedule refreshes.",
+   "added_at": "2026-12-08T05:03:37-07:00",
+   "edition": "2026-12-08"
+  },
+  {
+   "source_type": "post",
+   "tags": [
+    "Pages",
+    "finance",
+    "routines"
+   ],
+   "id": "x-2130001578413469878",
+   "source_id": "x-2130001578413469878",
+   "author": "Baconbrix",
+   "source_url": "https://x.com/Baconbrix/status/2130001578413469878",
+   "posted_at": "2026-12-07T18:08:44.000Z",
+   "date": "2026-12-07",
+   "topic": "Grok Bot",
+   "subcategory": "Personal admin & money",
+   "title": "Have a finance bot update an overview page daily",
+   "tip": "Baconbrix has his finance bot update an overview page every morning.",
+   "added_at": "2026-12-08T05:03:37-07:00",
+   "edition": "2026-12-08"
+  },
+  {
+   "source_type": "video",
+   "tags": [
+    "changelog",
+    "iPhone",
+    "Android"
+   ],
+   "id": "x-2130036541796102233-0",
+   "source_id": "x-2130036541796102233",
+   "author": "ericzakariasson",
+   "source_url": "https://x.com/ericzakariasson/status/2130036541796102233",
+   "posted_at": "2026-12-07T20:27:40.000Z",
+   "date": "2026-12-07",
+   "video_timestamp": "0:00",
+   "topic": "Grok Bot",
+   "subcategory": "Releases & features",
+   "title": "Check mobile release notes too",
+   "tip": "The Grok Bot changelog (https://grok.com/product/bot/changelog) now covers the iPhone and Android apps: switch between the Desktop, iPhone and Android tabs to see each platform's releases.",
+   "added_at": "2026-12-08T05:03:37-07:00",
+   "edition": "2026-12-08"
+  },
+  {
+   "source_type": "post",
+   "tags": [
+    "mobile",
+    "updates"
+   ],
+   "id": "x-2130128645524214020",
+   "source_id": "x-2130128645524214020",
+   "author": "Baconbrix",
+   "source_url": "https://x.com/Baconbrix/status/2130128645524214020",
+   "posted_at": "2026-12-08T02:33:39.000Z",
+   "date": "2026-12-08",
+   "topic": "Grok Bot",
+   "subcategory": "Releases & features",
+   "title": "Use the Grok Bot app for the newest features",
+   "tip": "The Grok Bot app gets the latest updates a bit faster than the standalone Grok apps.",
+   "added_at": "2026-12-08T05:03:37-07:00",
+   "edition": "2026-12-08"
+  },
+  {
+   "source_type": "post",
+   "tags": [
+    "custom connector",
+    "notifications"
+   ],
+   "id": "x-2130126812214907343",
+   "source_id": "x-2130126812214907343",
+   "author": "Baconbrix",
+   "source_url": "https://x.com/Baconbrix/status/2130126812214907343",
+   "posted_at": "2026-12-08T02:26:22.000Z",
+   "date": "2026-12-08",
+   "topic": "Grok Bot",
+   "subcategory": "Connectors & apps",
+   "title": "Ask your bot to build a custom connector",
+   "tip": "Ask your bot to build a custom connector for a service you use. Baconbrix had his build one for his apartment's package pickup; now he gets an interactive card and a notification with the temporary code to unlock the package room.",
+   "added_at": "2026-12-08T05:03:37-07:00",
+   "edition": "2026-12-08"
+  },
+  {
+   "source_type": "video",
+   "tags": [
+    "verification",
+    "browsers",
+    "simulators",
+    "video"
+   ],
+   "id": "x-2130044688296214741-0",
+   "source_id": "x-2130044688296214741",
+   "author": "dexhorthy",
+   "source_url": "https://x.com/dexhorthy/status/2130044688296214741",
+   "posted_at": "2026-12-07T21:00:02.000Z",
+   "date": "2026-12-07",
+   "video_timestamp": "0:00",
+   "topic": "Testing & verification",
+   "subcategory": "Runtime & end-to-end checks",
+   "title": "Give agents a way to test their own work",
+   "tip": "Help agents test their work with whatever you can give them (screenshots, browsers, videos, curl, local stacks, simulators) so they can hill-climb toward an outcome. If you're building an iOS app, make sure the agent can build, run and test it in whatever environment it runs in.",
+   "added_at": "2026-12-08T05:03:37-07:00",
+   "edition": "2026-12-08"
+  },
+  {
+   "source_type": "video",
+   "tags": [
+    "rewrites",
+    "back pressure",
+    "verification",
+    "video"
+   ],
+   "id": "x-2129999390169292821-0",
+   "source_id": "x-2129999390169292821",
+   "author": "dexhorthy",
+   "source_url": "https://x.com/dexhorthy/status/2129999390169292821",
+   "posted_at": "2026-12-07T18:00:02.000Z",
+   "date": "2026-12-07",
+   "video_timestamp": "0:00",
+   "topic": "Code quality",
+   "subcategory": "Codebase structure",
+   "title": "Verification makes rewrites cheap",
+   "credit": "@NotTuxedoSam and @vaibcode",
+   "tip": "Treat it as a test of your verification and back pressure: if you can check that the system does what you want, you can rewrite the whole codebase whenever you want, even every quarter or every week.",
+   "added_at": "2026-12-08T05:03:37-07:00",
+   "edition": "2026-12-08"
+  },
+  {
+   "source_type": "post",
+   "tags": [
+    "planning",
+    "specs",
+    "review"
+   ],
+   "id": "x-2129983192631517350",
+   "source_id": "x-2129983192631517350",
+   "author": "dexhorthy",
+   "source_url": "https://x.com/dexhorthy/status/2129983192631517350",
+   "posted_at": "2026-12-07T16:55:40.000Z",
+   "date": "2026-12-07",
+   "topic": "Workflows",
+   "subcategory": "Planning & process",
+   "title": "Order agent plans from product down to program design",
+   "credit": "Credits @lucasmeijer's AI Engineer talk",
+   "tip": "Structure what the agent writes for you top-down: product, behavior and error handling first, then system architecture, then program design. You can read top to bottom, change the big stuff early, and spend less attention as it gets into details.",
+   "added_at": "2026-12-08T05:03:37-07:00",
+   "edition": "2026-12-08"
+  },
+  {
+   "source_type": "post",
+   "tags": [
+    "evals",
+    "rules",
+    "skills",
+    "docs"
+   ],
+   "id": "x-2130080052738203742",
+   "source_id": "x-2130080052738203742",
+   "author": "poteto",
+   "source_url": "https://x.com/poteto/status/2130080052738203742",
+   "posted_at": "2026-12-07T23:20:34.000Z",
+   "date": "2026-12-07",
+   "topic": "Models & evaluation",
+   "subcategory": "Benchmarking & evaluation",
+   "title": "Eval the unstructured text in your repo",
+   "tip": "Build your own eval suite over all the unstructured text in your repo (rules, skills, docs) to see whether each piece improves or hurts agent performance.",
+   "added_at": "2026-12-08T05:03:37-07:00",
+   "edition": "2026-12-08"
+  },
+  {
+   "source_type": "post",
+   "tags": [
+    "rules",
+    "skills",
+    "models"
+   ],
+   "id": "x-2130075631274623336",
+   "source_id": "x-2130075631274623336",
+   "author": "poteto",
+   "source_url": "https://x.com/poteto/status/2130075631274623336",
+   "posted_at": "2026-12-07T23:03:00.000Z",
+   "date": "2026-12-07",
+   "topic": "Agent skills & setup",
+   "subcategory": "Skill packs & updates",
+   "title": "Rules and skills are temporary bugfixes",
+   "tip": "Think of rules and skills as temporary bugfixes for model behavior: @poteto expects models to absorb more of the harness and \"factory\" through self-improving loops as they get more capable.",
+   "added_at": "2026-12-08T05:03:37-07:00",
+   "edition": "2026-12-08"
+  },
+  {
+   "source_type": "post",
+   "tags": [
+    "deterministic checks",
+    "teams"
+   ],
+   "id": "x-2130101150418346219",
+   "source_id": "x-2130101150418346219",
+   "author": "poteto",
+   "source_url": "https://x.com/poteto/status/2130101150418346219",
+   "posted_at": "2026-12-08T00:44:24.000Z",
+   "date": "2026-12-08",
+   "topic": "Software factories",
+   "subcategory": "Concepts & adoption",
+   "title": "Your codebase is the team's shared memory",
+   "tip": "Let everyone prompt and use whatever workflows or skills they like; deterministic checks in the codebase are what keep quality standard across every builder, including designers and PMs contributing code.",
+   "added_at": "2026-12-08T05:03:37-07:00",
+   "edition": "2026-12-08"
+  },
+  {
+   "source_type": "post",
+   "tags": [
+    "languages",
+    "harness"
+   ],
+   "id": "x-2130059661785133223",
+   "source_id": "x-2130059661785133223",
+   "author": "poteto",
+   "source_url": "https://x.com/poteto/status/2130059661785133223",
+   "posted_at": "2026-12-07T21:59:32.000Z",
+   "date": "2026-12-07",
+   "topic": "Agent skills & setup",
+   "subcategory": "Harnesses & tools",
+   "title": "Your programming language is part of the harness",
+   "tip": "Your choice of programming language is itself a form of harness for your agent.",
+   "added_at": "2026-12-08T05:03:37-07:00",
+   "edition": "2026-12-08"
+  },
+  {
+   "source_type": "post",
+   "tags": [
+    "TLA+",
+    "Lean",
+    "formal methods"
+   ],
+   "id": "x-2130051332526489634",
+   "source_id": "x-2130051332526489634",
+   "author": "poteto",
+   "source_url": "https://x.com/poteto/status/2130051332526489634",
+   "posted_at": "2026-12-07T21:26:26.000Z",
+   "date": "2026-12-07",
+   "topic": "Testing & verification",
+   "subcategory": "Property-based, fuzzing & formal",
+   "title": "TLA+ and Lean specs find distributed bugs",
+   "tip": "The Grok Bot team has started writing more TLA+ and Lean specs for parts of its code. Keeping them in sync with the code is still hard, but they've helped find and fix distributed-system bugs, such as in user notifications.",
+   "added_at": "2026-12-08T05:03:37-07:00",
+   "edition": "2026-12-08"
+  },
+  {
+   "source_type": "post",
+   "tags": [
+    "Grok Build",
+    "models"
+   ],
+   "id": "x-2130074724189303104",
+   "source_id": "x-2130074724189303104",
+   "author": "poteto",
+   "source_url": "https://x.com/poteto/status/2130074724189303104",
+   "posted_at": "2026-12-07T22:59:23.000Z",
+   "date": "2026-12-07",
+   "topic": "Models & evaluation",
+   "subcategory": "Model picks",
+   "title": "Grok Build runs any model",
+   "tip": "You can use any model in Grok Build, not just Grok models; @poteto calls it a great choice for enterprises and teams. Grok Bot and Grok Build projects work model-neutrally (https://cursor.com/blog/projects).",
+   "added_at": "2026-12-08T05:03:37-07:00",
+   "edition": "2026-12-08"
+  },
+  {
+   "source_type": "post",
+   "tags": [
+    "Glean",
+    "plugin"
+   ],
+   "id": "x-2130211855461233111",
+   "source_id": "x-2130211855461233111",
+   "author": "poteto",
+   "source_url": "https://x.com/poteto/status/2130211855461233111",
+   "posted_at": "2026-12-08T08:04:18.000Z",
+   "date": "2026-12-08",
+   "topic": "Grok Bot",
+   "subcategory": "Connectors & apps",
+   "title": "Glean plugin",
+   "tip": "Grok Bot has a Glean plugin: https://x.ai/bot/plugin/734",
+   "added_at": "2026-12-08T05:03:37-07:00",
+   "edition": "2026-12-08"
+  },
+  {
+   "source_type": "post",
+   "tags": [
+    "metrics",
+    "PRs"
+   ],
+   "id": "x-2130183219127460228",
+   "source_id": "x-2130183219127460228",
+   "author": "poteto",
+   "source_url": "https://x.com/poteto/status/2130183219127460228",
+   "posted_at": "2026-12-08T06:10:30.000Z",
+   "date": "2026-12-08",
+   "topic": "Software factories",
+   "subcategory": "Measurement & improvement",
+   "title": "Use PR counts as a background signal, not a goal",
+   "tip": "Shipping lots of PRs isn't the goal, but PR counts are a useful background signal at the tails: someone shipping the same amount as before agents raises questions about where their time goes, and someone shipping high-quality work far faster than everyone is an outlier worth learning from.",
+   "added_at": "2026-12-08T05:03:37-07:00",
+   "edition": "2026-12-08"
   }
  ],
  "sources": [
@@ -11270,6 +11801,213 @@
    "date": "2026-12-07",
    "added_at": "2026-12-07T05:07:49-07:00",
    "edition": "2026-12-07"
+  },
+  {
+   "id": "x-2130046873268334977",
+   "type": "post",
+   "title": "Concrete techniques instead of \"software factory\"",
+   "author": "poteto",
+   "url": "https://x.com/poteto/status/2130046873268334977",
+   "date": "2026-12-07",
+   "summary": "@poteto's list of techniques extracted from his AIE talk (https://www.youtube.com/watch?v=O_zcc6Xl12g) that push agent judgment into determinism, grouped from codebase shape to agent judgment. He suggests asking your agent to research and explain each one, then implementing it yourself in code you own.",
+   "added_at": "2026-12-08T05:03:37-07:00",
+   "edition": "2026-12-08"
+  },
+  {
+   "id": "x-2130018821020987417",
+   "type": "video",
+   "title": "Grok Build agents are now multiplayer by default (via @build)",
+   "author": "poteto",
+   "url": "https://x.com/build/status/2130018821020987417",
+   "posted_in": "https://x.com/poteto/status/2130034239722971458",
+   "date": "2026-12-07",
+   "duration_s": 31,
+   "summary_status": "done",
+   "has_local_copy": true,
+   "summary": "@poteto quoting @build's 31-second silent promo: a teammate tags @Build in Slack to implement a Figma design, others add requests in the thread, the agent asks one teammate to allow their personal Datadog connection, then replies with the PR, a dashboard and a video demo. Works from Slack, Microsoft Teams, Linear, Jira and GitHub.",
+   "added_at": "2026-12-08T05:03:37-07:00",
+   "edition": "2026-12-08"
+  },
+  {
+   "id": "x-2130059351486570836",
+   "type": "video",
+   "title": "Grok Bot edits Pages from your comments (via @bot)",
+   "author": "Baconbrix",
+   "url": "https://x.com/bot/status/2130059351486570836",
+   "posted_in": "https://x.com/Baconbrix/status/2130076729813418137",
+   "date": "2026-12-07",
+   "duration_s": 48,
+   "summary_status": "done",
+   "has_local_copy": true,
+   "summary": "Baconbrix quoting @bot's 48-second silent demo: a hiring-plan Page built from Greenhouse, edited by clicking chart elements and typing changes, a sales Page set to refresh every morning, and a \"Needs you\" Page with a button that sends an invoice.",
+   "note": "Feels so good to annotate pages and give more precise feedback to the bot.",
+   "added_at": "2026-12-08T05:03:37-07:00",
+   "edition": "2026-12-08"
+  },
+  {
+   "id": "x-2130036541796102233",
+   "type": "video",
+   "title": "Grok Bot changelog adds iPhone and Android",
+   "author": "ericzakariasson",
+   "url": "https://x.com/ericzakariasson/status/2130036541796102233",
+   "posted_in": "https://x.com/ericzakariasson/status/2130036541796102233",
+   "date": "2026-12-07",
+   "duration_s": 13,
+   "summary_status": "done",
+   "has_local_copy": true,
+   "summary": "13-second silent screen recording of the release notes page switching between Desktop, iPhone and Android tabs.",
+   "added_at": "2026-12-08T05:03:37-07:00",
+   "edition": "2026-12-08"
+  },
+  {
+   "id": "x-2130044688296214741",
+   "type": "video",
+   "title": "Software factory rules 6-9 (AIE talk clip)",
+   "author": "dexhorthy",
+   "url": "https://x.com/dexhorthy/status/2130044688296214741",
+   "posted_in": "https://x.com/dexhorthy/status/2130044688296214741",
+   "date": "2026-12-07",
+   "duration_s": 52,
+   "summary_status": "done",
+   "has_local_copy": true,
+   "summary": "52-second clip from Dex's '12 Rules for a Software Factory That Doesn't Ship Slop' talk: help agents test their work, fight slop with deterministic tools, slop is a tool, and give models feature flags and metrics. Rules 7-9 are already on this site from the full talk: https://www.youtube.com/watch?v=-NFMsM2y0Vk",
+   "added_at": "2026-12-08T05:03:37-07:00",
+   "edition": "2026-12-08"
+  },
+  {
+   "id": "x-2129999390169292821",
+   "type": "video",
+   "title": "Every 6 months, delete your codebase",
+   "author": "dexhorthy",
+   "url": "https://x.com/dexhorthy/status/2129999390169292821",
+   "posted_in": "https://x.com/dexhorthy/status/2129999390169292821",
+   "date": "2026-12-07",
+   "duration_s": 25,
+   "summary_status": "done",
+   "has_local_copy": true,
+   "summary": "25-second clip from the AI That Works code-quality episode (full episode https://youtu.be/pg9lbGDUZUs, already on this site), riffing on @NotTuxedoSam's post: if you liked 'every 6 months delete your CLAUDE.md', you'll love 'every 6 months delete your codebase'.",
+   "added_at": "2026-12-08T05:03:37-07:00",
+   "edition": "2026-12-08"
+  },
+  {
+   "id": "x-2130001578413469878",
+   "type": "post",
+   "title": null,
+   "author": "Baconbrix",
+   "url": "https://x.com/Baconbrix/status/2130001578413469878",
+   "date": "2026-12-07",
+   "added_at": "2026-12-08T05:03:37-07:00",
+   "edition": "2026-12-08"
+  },
+  {
+   "id": "x-2130128645524214020",
+   "type": "post",
+   "title": null,
+   "author": "Baconbrix",
+   "url": "https://x.com/Baconbrix/status/2130128645524214020",
+   "date": "2026-12-08",
+   "added_at": "2026-12-08T05:03:37-07:00",
+   "edition": "2026-12-08"
+  },
+  {
+   "id": "x-2130126812214907343",
+   "type": "post",
+   "title": null,
+   "author": "Baconbrix",
+   "url": "https://x.com/Baconbrix/status/2130126812214907343",
+   "date": "2026-12-08",
+   "added_at": "2026-12-08T05:03:37-07:00",
+   "edition": "2026-12-08"
+  },
+  {
+   "id": "x-2129983192631517350",
+   "type": "post",
+   "title": null,
+   "author": "dexhorthy",
+   "url": "https://x.com/dexhorthy/status/2129983192631517350",
+   "date": "2026-12-07",
+   "added_at": "2026-12-08T05:03:37-07:00",
+   "edition": "2026-12-08"
+  },
+  {
+   "id": "x-2130080052738203742",
+   "type": "post",
+   "title": null,
+   "author": "poteto",
+   "url": "https://x.com/poteto/status/2130080052738203742",
+   "date": "2026-12-07",
+   "added_at": "2026-12-08T05:03:37-07:00",
+   "edition": "2026-12-08"
+  },
+  {
+   "id": "x-2130075631274623336",
+   "type": "post",
+   "title": null,
+   "author": "poteto",
+   "url": "https://x.com/poteto/status/2130075631274623336",
+   "date": "2026-12-07",
+   "added_at": "2026-12-08T05:03:37-07:00",
+   "edition": "2026-12-08"
+  },
+  {
+   "id": "x-2130101150418346219",
+   "type": "post",
+   "title": null,
+   "author": "poteto",
+   "url": "https://x.com/poteto/status/2130101150418346219",
+   "date": "2026-12-08",
+   "added_at": "2026-12-08T05:03:37-07:00",
+   "edition": "2026-12-08"
+  },
+  {
+   "id": "x-2130059661785133223",
+   "type": "post",
+   "title": null,
+   "author": "poteto",
+   "url": "https://x.com/poteto/status/2130059661785133223",
+   "date": "2026-12-07",
+   "added_at": "2026-12-08T05:03:37-07:00",
+   "edition": "2026-12-08"
+  },
+  {
+   "id": "x-2130051332526489634",
+   "type": "post",
+   "title": null,
+   "author": "poteto",
+   "url": "https://x.com/poteto/status/2130051332526489634",
+   "date": "2026-12-07",
+   "added_at": "2026-12-08T05:03:37-07:00",
+   "edition": "2026-12-08"
+  },
+  {
+   "id": "x-2130074724189303104",
+   "type": "post",
+   "title": null,
+   "author": "poteto",
+   "url": "https://x.com/poteto/status/2130074724189303104",
+   "date": "2026-12-07",
+   "added_at": "2026-12-08T05:03:37-07:00",
+   "edition": "2026-12-08"
+  },
+  {
+   "id": "x-2130211855461233111",
+   "type": "post",
+   "title": null,
+   "author": "poteto",
+   "url": "https://x.com/poteto/status/2130211855461233111",
+   "date": "2026-12-08",
+   "added_at": "2026-12-08T05:03:37-07:00",
+   "edition": "2026-12-08"
+  },
+  {
+   "id": "x-2130183219127460228",
+   "type": "post",
+   "title": null,
+   "author": "poteto",
+   "url": "https://x.com/poteto/status/2130183219127460228",
+   "date": "2026-12-08",
+   "added_at": "2026-12-08T05:03:37-07:00",
+   "edition": "2026-12-08"
   }
  ],
  "schema_version": 2
