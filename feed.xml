@@ -5,8 +5,123 @@
   <link rel="self" type="application/atom+xml" href="https://cfmayer.github.io/ai-tips-watch/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/"/>
   <id>https://cfmayer.github.io/ai-tips-watch/</id>
-  <updated>2026-12-08T05:03:37-07:00</updated>
+  <updated>2026-12-09T05:14:10-07:00</updated>
   <author><name>Grok Bot Tips Watch</name></author>
+  <entry>
+    <title>Grok Bot › Automation &amp; routines: Let email access tell the bot what you repeat</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2130472706437198209"/>
+    <link rel="related" href="https://x.com/Baconbrix/status/2130472706437198209"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2130472706437198209</id>
+    <published>2026-12-09T01:20:00.000Z</published>
+    <updated>2026-12-09T05:14:10-07:00</updated>
+    <author><name>@Baconbrix</name></author>
+    <category term="edition-2026-12-09"/>
+    <summary>• Let email access tell the bot what you repeat: When setting up a bot, you don&#x27;t have to list the tasks you repeat every week yourself: give it email access and it can generally work that out on its own. (Source: https://x.com/Baconbrix/status/2130472706437198209)</summary>
+  </entry>
+  <entry>
+    <title>Grok Bot › Connectors &amp; apps: Use your bots from a Tesla</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2130403295336562797"/>
+    <link rel="related" href="https://x.com/Baconbrix/status/2130403295336562797"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2130403295336562797</id>
+    <published>2026-12-08T20:45:00.000Z</published>
+    <updated>2026-12-09T05:14:10-07:00</updated>
+    <author><name>@Baconbrix</name></author>
+    <category term="edition-2026-12-09"/>
+    <summary>• Use your bots from a Tesla: You can now talk to your Grok bots and send text messages from a Tesla. Use the drive to remote-control devices, audit your finances or plan your day.
+• Shop on the drive, then navigate to pickups: Do your holiday shopping by voice while driving, then ask Grok to navigate you to pick up the presents. (Source: https://x.com/Baconbrix/status/2130403295336562797)</summary>
+  </entry>
+  <entry>
+    <title>Grok Bot › Shopping &amp; travel: Keep a cart in chat (1.9.0)</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2130380212487541032"/>
+    <link rel="related" href="https://x.com/ericzakariasson/status/2130380212487541032"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2130380212487541032</id>
+    <published>2026-12-08T19:13:00.000Z</published>
+    <updated>2026-12-09T05:14:10-07:00</updated>
+    <author><name>@ericzakariasson</name></author>
+    <category term="edition-2026-12-09"/>
+    <summary>• Keep a cart in chat (1.9.0): Add to cart on a product puts it in an in-chat cart; a Cart button with the item count appears in the chat header. The cart lists items by store, and Checkout asks the bot to check out everything from one place (Clear cart, Remove and Cancel checkout are in its menus).
+• Flight bag and change rules up front (1.9.0): Flight details now spell out bag and change rules (e.g. No change fee), and a search can list the fare that includes the bag or change flexibility you asked for. When no airline site is on record for a fare, the bot looks up who sells the flight by flight number and asks you before booking there.
+• Other 1.9.0 additions: The changelog is now in the account menu; with Outlook connected the bot can save a whole message as an .eml file; Settings &gt; Computer &gt; Trusted CA certificates lets you add certificate authorities the bot&#x27;s computer and connectors trust (useful behind corporate or self-signed TLS); Connect apps shows each installed app&#x27;s state, such as Connected or Blocked by team admin. (Source: https://x.com/ericzakariasson/status/2130380212487541032)</summary>
+  </entry>
+  <entry>
+    <title>Software factories › Measurement &amp; improvement: Warp Learn Unit 3: software factories that self-improve</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2130362146437697544"/>
+    <link rel="related" href="https://x.com/warpdotdev/status/2130362146437697544"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2130362146437697544</id>
+    <published>2026-12-08T18:26:00.000Z</published>
+    <updated>2026-12-09T05:14:10-07:00</updated>
+    <author><name>@zachlloydtweets</name></author>
+    <category term="edition-2026-12-09"/>
+    <summary>@warpdotdev&#x27;s 66-second launch video, quoted by Zach Lloyd: a multi-stage factory workflow, a spending dashboard, scorer judge instructions, a self-improvement view that turns a found problem into an agent PR, and benchmark runs plotting cost against correctness.
+• 0:30 Free course: factories that self-improve: Warp Learn Unit 3 is a free, hands-on course on building scoring agents that grade past runs against a rubric, self-improvement flows that mine past conversations for where agents went wrong, and benchmarks that compare cost against correctness. Start with the self-improvement and benchmarking lessons. (Source: https://x.com/warpdotdev/status/2130362146437697544)</summary>
+  </entry>
+  <entry>
+    <title>Code quality › Review &amp; judgment: Do great results still require great engineers?</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2130361769436832080"/>
+    <link rel="related" href="https://x.com/dexhorthy/status/2130361769436832080"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2130361769436832080</id>
+    <published>2026-12-08T18:00:00.000Z</published>
+    <updated>2026-12-09T05:14:10-07:00</updated>
+    <author><name>@dexhorthy</name></author>
+    <category term="edition-2026-12-09"/>
+    <summary>48-second AI That Works clip: Dex would like RL training to include more gyms for centralization, abstraction and deletion.
+• 0:15 Models rebuild well but structure code poorly: Models can rebuild an existing system like Redis in an afternoon but can&#x27;t redesign it from scratch; centralization, abstraction and refactoring as they go is the dimension improving slowest. Until that changes, keeping agents on track still takes a skilled engineer steering them. (Source: https://x.com/dexhorthy/status/2130361769436832080)</summary>
+  </entry>
+  <entry>
+    <title>Software factories › Security &amp; identity: Software Factories vs Agent Teams: The Truth Is in the Middle (Insecure Agents podcast)</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2130316973280268542"/>
+    <link rel="related" href="https://x.com/insecureagents/status/2130316973280268542"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2130316973280268542</id>
+    <published>2026-12-08T16:45:00.000Z</published>
+    <updated>2026-12-09T05:14:10-07:00</updated>
+    <author><name>@zachlloydtweets</name></author>
+    <category term="edition-2026-12-09"/>
+    <summary>40-minute Insecure Agents episode with Zach Lloyd (Warp), shared by Zach, who says both &#x27;factory&#x27; and &#x27;agent team&#x27; are useful metaphors. Covers coding agents as team infrastructure, factories as code, a factory&#x27;s security boundaries and just-in-time credentials, a credential proxy outside the sandbox, why agents shouldn&#x27;t act as people, a Warp Factories demo and self-improving factories. Points already on this site (factories as code, lifting the floor, don&#x27;t let agents act as you) weren&#x27;t repeated.
+• 5:42 Make agent work multiplayer: Start agent work in a shared space like Slack, so when you&#x27;re unsure how to proceed you can tag in a senior engineer or a designer on the same run instead of working alone.
+• 14:32 Just-in-time credentials, no standing keys: Don&#x27;t give agents long-standing access. Issue short-lived credentials per step of the workflow and deny the rest; a factory running for two days logged thousands of issuances and denials, which shows how often access is actually requested.
+• 15:28 Default-deny network rules per sandbox: Scope sandbox network rules to the job: an agent may send logs to its own observability project but not pull logs from any other project, because it has no reason to. Agent Baseline (https://agentbaseline.org) sums it up as putting your coding agent behind a sandbox and a default-deny proxy.
+• 19:40 Keep secrets outside the agent sandbox: Run a credential proxy outside the sandbox so the agent never holds the secrets itself; give the agent its own identity (e.g. via a device-code flow) so it can ask which tools it&#x27;s allowed to use.
+• 36:44 Track spend, cost components and agent hours: Because a factory is one central system, measure it: spend over time, cost split into inference, compute and platform, and agent hours, to see how efficient it is and what you&#x27;re getting for the money. (Source: https://x.com/insecureagents/status/2130316973280268542)</summary>
+  </entry>
+  <entry>
+    <title>Grok Bot › Personal admin &amp; money: What&#x27;s new in Grok Bot (video by @mattyp)</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2130300671098490942"/>
+    <link rel="related" href="https://x.com/mattyp/status/2130300671098490942"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2130300671098490942</id>
+    <published>2026-12-08T16:25:00.000Z</published>
+    <updated>2026-12-09T05:14:10-07:00</updated>
+    <author><name>@Baconbrix</name></author>
+    <category term="edition-2026-12-09"/>
+    <summary>@mattyp&#x27;s 6-minute walk-and-talk of the week&#x27;s Grok Bot features, posted by @Baconbrix (who added that most new features come from feedback on X): event-based triggers, calls from your own number, Apple Health, iOS widgets, usage breakdown, Eight Sleep and public LinkedIn reading, asking &quot;what&#x27;s new?&quot;, Grok for Builders, routines that buy, team analytics and new connectors.
+• 1:30 Why calls should come from your own number: When the bot calls an office or support line for you, have it call from your own number: some businesses identify you by your phone number, and it avoids the spam flags calls from random numbers get.
+• 2:41 Ask Grok Bot to optimize its own usage: Open the usage breakdown to see where usage goes, then just ask Grok Bot to optimize itself: in the demo it suggests pausing scheduled routines that haven&#x27;t found anything new in two weeks. Too many routines is the usual cause of heavy usage.
+• 3:24 Read public LinkedIn pages without logging in: Grok Bot can now read public LinkedIn profiles and company pages (overview, recent posts) without you logging in, which is handy for company or people research.
+• 3:39 Ask &quot;what&#x27;s new?&quot;: Instead of hunting through the changelog, ask &quot;what&#x27;s new?&quot; in chat and Grok Bot lists the latest features.
+• 4:26 Routines that watch a price and buy: Set a routine to watch an item or a reservation and buy or book it when it hits your condition (e.g. a price at or below a target). Logins it needs can come from your Vault, and it goes ahead once you approve the action.
+• 5:33 Team analytics and admin control: On Teams, a team bot&#x27;s dashboard shows usage analytics and top users, and an admin can manage members&#x27; routines from chat, such as pausing a specific user&#x27;s routine. (Source: https://x.com/mattyp/status/2130300671098490942)</summary>
+  </entry>
+  <entry>
+    <title>Software factories › Concepts &amp; adoption: A factory only automates what your agents already write</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2130306877506679129"/>
+    <link rel="related" href="https://x.com/poteto/status/2130306877506679129"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2130306877506679129</id>
+    <published>2026-12-08T14:21:00.000Z</published>
+    <updated>2026-12-09T05:14:10-07:00</updated>
+    <author><name>@poteto</name></author>
+    <category term="edition-2026-12-09"/>
+    <summary>• A factory only automates what your agents already write: A software factory is just automation, event- or cron-based, that you can set up in any harness. If your agents write slop, automating them just produces more slop, so fix output quality first. (Source: https://x.com/poteto/status/2130306877506679129)</summary>
+  </entry>
+  <entry>
+    <title>Workflows › Planning &amp; process: Know your enemy (AIE Code Summit clip)</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2130407071958909302"/>
+    <link rel="related" href="https://x.com/dexhorthy/status/2130407071958909302"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2130407071958909302</id>
+    <published>2026-12-08T00:00:00Z</published>
+    <updated>2026-12-09T05:14:10-07:00</updated>
+    <author><name>@dexhorthy</name></author>
+    <category term="edition-2026-12-09"/>
+    <summary>110-second recap of rule 2, &#x27;know your enemy&#x27;, from Dex&#x27;s 12 Rules for a Software Factory talk (full talk: https://www.youtube.com/watch?v=-NFMsM2y0Vk): a model&#x27;s ability to build something impressive isn&#x27;t its ability to maintain a system over time, backed by SlopCodeBench research by @GOrlanski. The points are already on this site under the full talk and the &#x27;Know your enemy&#x27; tip. (Source: https://x.com/dexhorthy/status/2130407071958909302)</summary>
+  </entry>
   <entry>
     <title>Grok Bot › Connectors &amp; apps: Glean plugin</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2130211855461233111"/>
@@ -613,128 +728,5 @@
     <summary>40-second silent demo: asking Grok Bot to show how to build Lego sets brings up an inline 3D card; full screen, a slider animates the build step by step, a Parts list shows every piece, and you can orbit the model.
 • Animated Lego build guides in chat: Add the Lego instructions MCP server (https://lego.bacon.md/mcp) and ask @bot to use it: ask how to build a set and you get an inline 3D card with a step slider that animates the build, a Parts list for sorting bricks, and a model you can orbit. It also does sculpture creation for Lego models.
 • Inline cards come from MCP UI: The interactive inline cards in Grok Bot chat are MCP UI, which also works for other visual tools like Excalidraw and Canva. (Source: https://x.com/Baconbrix/status/2128894599921914193)</summary>
-  </entry>
-  <entry>
-    <title>Software factories › Measurement &amp; improvement: Pi agent harness in Warp software factories</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2128896938829291642"/>
-    <link rel="related" href="https://x.com/zachlloydtweets/status/2128896938829291642"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2128896938829291642</id>
-    <published>2026-12-04T16:59:00Z</published>
-    <updated>2026-12-05T05:09:05-07:00</updated>
-    <author><name>@zachlloydtweets</name></author>
-    <category term="edition-2026-12-05"/>
-    <summary>Zach Lloyd quoting @warpdotdev: Warp factories can now use the Pi agent harness. The 13-second silent clip shows picking a worker&#x27;s Harness (Warp, Claude Code, Codex or Pi), adding a provider key, and a blueprint (triage, spec, implement, handoff) whose builder worker runs on Pi.
-• Benchmark harnesses on your own tasks: Don&#x27;t pick a harness on reputation: benchmark Pi, Claude Code, Codex and Warp by sampling your own tasks.
-• 0:00 Pick the harness per worker: In a Warp factory, each worker has its own Harness setting (Warp, Claude Code, Codex or Pi). Mix harnesses for different stages of work, e.g. run the implementing worker on Pi with a key from any Pi provider. (Source: https://x.com/zachlloydtweets/status/2128896938829291642)</summary>
-  </entry>
-  <entry>
-    <title>Software factories › Concepts &amp; adoption: Give non-engineers a paved path</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2128895341328036072"/>
-    <link rel="related" href="https://x.com/zachlloydtweets/status/2128895341328036072"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2128895341328036072</id>
-    <published>2026-12-04T16:52:00Z</published>
-    <updated>2026-12-05T05:09:05-07:00</updated>
-    <author><name>@zachlloydtweets</name></author>
-    <category term="edition-2026-12-05"/>
-    <summary>• Give non-engineers a paved path: Centralize skills, workflows and sandboxes in a cloud factory so design, product, sales and ops can contribute through a standard workflow, instead of each person checking out repos, setting up skills and MCPs, and picking agents and models on their own. It&#x27;s better for productivity and security. (Source: https://x.com/zachlloydtweets/status/2128895341328036072)</summary>
-  </entry>
-  <entry>
-    <title>Workflows › Automation loops: Geoffrey Huntley on Ralph loop, curiosity and the cost of defense</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-url-shiftmag-huntley-ralph-defense"/>
-    <link rel="related" href="https://shiftmag.dev/geoffrey-huntley-ralph-ai-defense-verification-13682/"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-url-shiftmag-huntley-ralph-defense</id>
-    <published>2026-12-04T08:20:13.000Z</published>
-    <updated>2026-12-04T05:14:05-07:00</updated>
-    <author><name>@GeoffreyHuntley</name></author>
-    <category term="edition-2026-12-04"/>
-    <summary>ShiftMag interview after Huntley&#x27;s AI DevCon talk: why Ralph worked, patching a whole fleet with Nix and agents, removing an agent&#x27;s abilities instead of asking it not to, and why deterministic verification is the harder problem.
-• Have the agent leave a cleanup note in AGENTS.md: When a CA flaw hit his NixOS fleet, Huntley asked an agent whether he was affected; it patched the fleet and left a note in AGENTS.md to remove the patch once the upstream fix landed, and a week later the next agent on that machine read the note and cleaned up. With Nix, one patch reaches everything that depends on the package.
-• Remove the ability instead of asking the agent not to: His agent sandboxes get a patched git with force push disabled: an agent chasing a goal can cause incidents, so take away the ability rather than telling it not to. Agents run as root only on throwaway dev machines, never on production hosts or production databases.
-• Keep the loop from closing on wrong code: Ralph was always about stopping the loop when the code is wrong, which takes deterministic checks: pre-commit hooks that block commits that don&#x27;t compile, static analysis, and property-based testing (Antithesis&#x27;s Hegel, successor to Hypothesis).
-• Ralph was a stepping stone: Ralph worked because it kept context small with one objective per pass when models were weaker. Huntley now works with plan mode and goals, keeps loops for decompiling software, and rechecks every couple of months whether his approach is still right. (Source: https://shiftmag.dev/geoffrey-huntley-ralph-ai-defense-verification-13682/)</summary>
-  </entry>
-  <entry>
-    <title>Grok Bot › Teams &amp; delegation: Why Bots are Hot: Deep Dive on Grok Bot 1.0 (Latent Space)</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-yt-wyM8cSv85hk"/>
-    <link rel="related" href="https://www.youtube.com/watch?v=wyM8cSv85hk"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-yt-wyM8cSv85hk</id>
-    <published>2026-12-04T05:34:31.000Z</published>
-    <updated>2026-12-04T05:14:05-07:00</updated>
-    <author><name>@swyx</name></author>
-    <category term="edition-2026-12-04"/>
-    <summary>62-minute Latent Space episode recorded at AI Engineer CODE: @swyx and co-host talk with Lauren (@poteto) and Matt (@mattyp) about what happens when everyone on a team has a Grok Bot: bots in Slack, bots talking to bots, skills and how to evaluate them, why each bot gets its own VM, and how the team ships.
-• 9:35 Ask which of your work you&#x27;d hire someone for: To find what to hand a bot, look over your day-to-day work and ask: if I were going to hire someone to do this, could I hire a bot to do it instead? That&#x27;s the step from assistant to AI teammate.
-• 9:49 Chain bots into a team: The next level is teams of bots: e.g. one bot watches X for feedback and hands what it finds to another bot that kicks off cloud agents to work on it.
-• 12:37 Send your bot to meetings to catch what you&#x27;d miss: A bot that knows what you&#x27;re working on can attend a meeting for you and flag ideas that matter to your project, like a performance idea someone mentioned in passing.
-• 13:19 Animated GIF avatars show up in meetings: Easter egg: set your bot&#x27;s avatar to an animated GIF and it stays animated when the bot joins your meetings.
-• 15:25 Most of the PR volume should go to polish, not features: The Grok Bot team shipped 11,000 pull requests in a month, and less than 20% went to new features; the rest went to polish, bug fixes, reliability and performance. High agent throughput isn&#x27;t a reason to pile on features.
-• 17:14 The one-sentence &quot;In Your Own Words&quot; skill: Lauren&#x27;s favorite skill is one sentence: it tells the agent to repeat back what you said in its own words. Agents write good code by default now, so the bottleneck is intent; this lets you check the agent understood what you want before it builds.
-• 21:14 Turn a session that worked into a skill: First talk an agent through a task until it works, then ask how to abstract that up a level so an agent could repeat the process for any similar case (e.g. extracting any UI), and save it as a skill. Tear skills down each model generation so obsolete ones don&#x27;t pile into context.
-• 21:57 There&#x27;s a practical limit on how many skills you load: Too many skills split the context, down to their descriptions getting cut, and one skill&#x27;s presence can affect another. Around 100 skills was called the absolute maximum.
-• 22:57 Make skills opt-in with disable-model-invocation: Put the disable-model-invocation frontmatter field on a skill to tell the harness not to auto-inject its description into the default context window, so it only loads when invoked. Most harnesses respect it; pstack&#x27;s skills use it.
-• 26:57 Grade skills with a judge from a different model family: pstack&#x27;s evaluation playbook works with you to build a rubric, then runs evals with an LLM judge, and cross-checks with a judge from a different model family, because models tend to favor responses from their own family.
-• 34:24 Have two coworkers&#x27; bots work out a PR together: Tell your bot to go chat with a coworker&#x27;s bot in Slack, figure out the change, and come back with a PR. Lauren runs 10 to 15 bots that talk to each other; models still struggle with who is speaking and social cues in group chats, so expect the harness to help there.
-• 43:52 Each bot gets its own VM: Every Grok Bot has its own computer (a virtual machine) instead of living only on your laptop; once a bot has its own machine it starts to feel like a colleague with its own stuff.
-• 48:25 Ship only what wins internally behind a flag: Build experiments behind feature flags, opt teammates in, and ask if they love or hate it. The Grok Bot team doesn&#x27;t ship features that don&#x27;t get internal product-market fit, and unships things all the time.
-• 56:32 Watch out for productivity theater: Ask whether you got done what you meant to. If your goal was to ship and you spend your time configuring your factory setup instead, that&#x27;s a poor use of tokens, which are money. Setups you built and dropped are only worth it if you learned from them.
-• 1:00:57 Tell your bot to send feedback to the Grok Bot team: You can tell your bot to send feedback to the Grok Bot team; it lands as a message in the team&#x27;s Slack channel, where bots pick it up and start working on it. (Source: https://www.youtube.com/watch?v=wyM8cSv85hk)</summary>
-  </entry>
-  <entry>
-    <title>Software factories › Measurement &amp; improvement: Flag agent runs that are cost outliers</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2128674703963312478"/>
-    <link rel="related" href="https://x.com/zachlloydtweets/status/2128674703963312478"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2128674703963312478</id>
-    <published>2026-12-04T02:16:12.000Z</published>
-    <updated>2026-12-04T05:14:05-07:00</updated>
-    <author><name>@zachlloydtweets</name></author>
-    <category term="edition-2026-12-04"/>
-    <summary>• Flag agent runs that are cost outliers: Score every agent trace and build a cost baseline per worker type (in Warp&#x27;s iOS factory, costs per type were roughly log-normal over 4,000+ runs). Automatically flag runs far above their type&#x27;s norm (e.g. 3σ) and investigate them for harness or infra bugs like flaky tool calls, looping verification or idle sandboxes. (Source: https://x.com/zachlloydtweets/status/2128674703963312478)</summary>
-  </entry>
-  <entry>
-    <title>Testing &amp; verification › Property-based, fuzzing &amp; formal: Prompt an agent to combine netem with property-based tests</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2128653314648920532"/>
-    <link rel="related" href="https://x.com/GeoffreyHuntley/status/2128653314648920532"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2128653314648920532</id>
-    <published>2026-12-04T00:51:13.000Z</published>
-    <updated>2026-12-04T05:14:05-07:00</updated>
-    <author><name>@GeoffreyHuntley</name></author>
-    <category term="edition-2026-12-04"/>
-    <summary>• Prompt an agent to combine netem with property-based tests: Prompt an agent to use netem (Linux network fault emulation) together with Hegel (hegel.dev) property-based tests to shake out bugs under bad network conditions. (Source: https://x.com/GeoffreyHuntley/status/2128653314648920532)</summary>
-  </entry>
-  <entry>
-    <title>Agent skills &amp; setup › Skill packs &amp; updates: migrate-post-quantum: open-source skill to audit crypto</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2128621059784233125"/>
-    <link rel="related" href="https://x.com/EnoReyes/status/2128621059784233125"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2128621059784233125</id>
-    <published>2026-12-03T22:43:03.000Z</published>
-    <updated>2026-12-04T05:14:05-07:00</updated>
-    <author><name>@EnoReyes</name></author>
-    <category term="edition-2026-12-04"/>
-    <summary>• migrate-post-quantum: open-source skill to audit crypto: Factory&#x27;s open-source migrate-post-quantum skill (github.com/Factory-AI/migrate-post-quantum) inventories uses of RSA, ECDSA, ECDH, EdDSA, X25519, DH and DSA across code, infra, vendors and dependencies, produces a report and remediation plan (the audit is read-only), then can open and shepherd PRs for the fixes. Merging, key rotation, production changes and vendor contact stay with a person. It works in any agent, best in an outcome-based multi-agent setup like workstreams. (Source: https://x.com/EnoReyes/status/2128621059784233125)</summary>
-  </entry>
-  <entry>
-    <title>Code quality › Comments &amp; docs: Unstructured text in your codebase is a liability</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2128593148456898836"/>
-    <link rel="related" href="https://x.com/poteto/status/2128593148456898836"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2128593148456898836</id>
-    <published>2026-12-03T20:52:08.000Z</published>
-    <updated>2026-12-04T05:14:05-07:00</updated>
-    <author><name>@poteto</name></author>
-    <category term="edition-2026-12-04"/>
-    <summary>Lauren (@poteto) argues most agent-facing prose (AGENTS.md, rules, skills, spec docs) should become code, types, lints and tests, and that whatever text stays should have to prove itself in evals. Follow-up reply has a full audit prompt.
-• Treat agent-facing prose as a liability: Most unstructured text in a codebase (AGENTS.md, rules, docs for agents) is a liability and can even hurt model performance; run evals to check, and prefer making things obvious in code so no text is needed.
-• Prompt: audit and replace agent-facing text with code: Ask an agent to inventory every doc, rule and skill file, sort each claim into restates code (delete), mechanically enforceable (turn into a lint, compiler check, typed API or test, then delete the prose) or irreducible judgment (keep only if concise). Then run a blinded ablation eval: 1-2 real tasks with an objective rubric, a prune rule fixed in advance, 3 fresh replicates each for full instructions vs domain-only vs minimal root instructions, check transcripts for which files were actually opened, and grade blinded diffs with a separate judge model. Delete what fails, and turn recurring failures into tests or lints, not new prose. (Source: https://x.com/poteto/status/2128593148456898836)</summary>
-  </entry>
-  <entry>
-    <title>Workflows › Planning &amp; process: Priorities are more important than ever (clip)</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2128595126796914808"/>
-    <link rel="related" href="https://x.com/dexhorthy/status/2128595126796914808"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2128595126796914808</id>
-    <published>2026-12-03T21:00:00.000Z</published>
-    <updated>2026-12-04T05:14:05-07:00</updated>
-    <author><name>@dexhorthy</name></author>
-    <category term="edition-2026-12-04"/>
-    <summary>33-second AI That Works clip: coding got easier, but choosing what to work on is now the most important decision of the day (full episode: https://youtu.be/a3T9Du5rOvo).
-• 0:17 Cap parallel work at two or three things: The urge to parallelize with agents fights with doing fewer, right things well. You can only seriously do two or three things at once, maybe just one if you&#x27;re also in meetings and talking to customers, so choosing what to work on is the most important decision of the day. (Source: https://x.com/dexhorthy/status/2128595126796914808)</summary>
   </entry>
 </feed>
