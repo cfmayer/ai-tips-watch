@@ -6,7 +6,7 @@
   "scope_short": "Grok Bot, Cursor, agent skills, prompting and AI coding workflows",
   "scope_about": "Grok Bot and other AI tools (coding agents, Cursor, Claude Code, Codex, agent skills, prompting and workflows)"
  },
- "last_run": "2026-12-09T05:14:10-07:00",
+ "last_run": "2026-12-10T05:11:02-07:00",
  "window": {
   "start": "2026-11-12",
   "end": "2026-11-19"
@@ -203,6 +203,14 @@
    "window": "2026-12-08T12:00:00Z/2026-12-09T12:05:00Z",
    "tips_added": 20,
    "sources_added": 9,
+   "source_summaries_updated": 0
+  },
+  {
+   "at": "2026-12-10T05:11:02-07:00",
+   "edition": "2026-12-10",
+   "window": "2026-12-09T12:05:00Z/2026-12-10T12:06:00Z",
+   "tips_added": 14,
+   "sources_added": 5,
    "source_summaries_updated": 0
   }
  ],
@@ -9693,6 +9701,275 @@
    "tip": "Because a factory is one central system, measure it: spend over time, cost split into inference, compute and platform, and agent hours, to see how efficient it is and what you're getting for the money.",
    "added_at": "2026-12-09T05:14:10-07:00",
    "edition": "2026-12-09"
+  },
+  {
+   "tags": [
+    "1.10.0",
+    "bots"
+   ],
+   "source_type": "post",
+   "source_id": "x-2130783296376230139",
+   "source_url": "https://x.com/ericzakariasson/status/2130783296376230139",
+   "author": "ericzakariasson",
+   "posted_at": "2026-12-09T21:55:00.000Z",
+   "date": "2026-12-09",
+   "id": "x-2130783296376230139-hidden",
+   "topic": "Grok Bot",
+   "subcategory": "Releases & features",
+   "title": "Hide bots you don't use (1.10.0)",
+   "tip": "Drag a Bot onto Hidden Bots to hide it from your list; drag it back onto the list to show it again.",
+   "added_at": "2026-12-10T05:11:02-07:00",
+   "edition": "2026-12-10"
+  },
+  {
+   "tags": [
+    "1.10.0",
+    "bots"
+   ],
+   "source_type": "post",
+   "source_id": "x-2130783296376230139",
+   "source_url": "https://x.com/ericzakariasson/status/2130783296376230139",
+   "author": "ericzakariasson",
+   "posted_at": "2026-12-09T21:55:00.000Z",
+   "date": "2026-12-09",
+   "id": "x-2130783296376230139-avatar",
+   "topic": "Grok Bot",
+   "subcategory": "Directory & templates",
+   "title": "Custom bot pictures now animate (1.10.0)",
+   "tip": "Give a Bot a custom picture and it animates that picture while it works, thinks and listens, so you can see at a glance which bot is busy.",
+   "added_at": "2026-12-10T05:11:02-07:00",
+   "edition": "2026-12-10"
+  },
+  {
+   "tags": [
+    "1.10.0",
+    "email"
+   ],
+   "source_type": "post",
+   "source_id": "x-2130783296376230139",
+   "source_url": "https://x.com/ericzakariasson/status/2130783296376230139",
+   "author": "ericzakariasson",
+   "posted_at": "2026-12-09T21:55:00.000Z",
+   "date": "2026-12-09",
+   "id": "x-2130783296376230139-inbox",
+   "topic": "Grok Bot",
+   "subcategory": "Personal admin & money",
+   "title": "Clean up your inbox in one pass (1.10.0)",
+   "tip": "Ask the bot to clean up your inbox and it offers every suggested sender on one card, where you can tick several at once.",
+   "added_at": "2026-12-10T05:11:02-07:00",
+   "edition": "2026-12-10"
+  },
+  {
+   "tags": [
+    "1.10.0",
+    "phone calls"
+   ],
+   "source_type": "post",
+   "source_id": "x-2130783296376230139",
+   "source_url": "https://x.com/ericzakariasson/status/2130783296376230139",
+   "author": "ericzakariasson",
+   "posted_at": "2026-12-09T21:55:00.000Z",
+   "date": "2026-12-09",
+   "id": "x-2130783296376230139-dnc",
+   "topic": "Grok Bot",
+   "subcategory": "Personal admin & money",
+   "title": "Calls skip the Do Not Call list (1.10.0)",
+   "tip": "The Bot won't call a number on the Do Not Call list, and tells you that person asked not to be called.",
+   "added_at": "2026-12-10T05:11:02-07:00",
+   "edition": "2026-12-10"
+  },
+  {
+   "tags": [
+    "1.10.0",
+    "purchases"
+   ],
+   "source_type": "post",
+   "source_id": "x-2130783296376230139",
+   "source_url": "https://x.com/ericzakariasson/status/2130783296376230139",
+   "author": "ericzakariasson",
+   "posted_at": "2026-12-09T21:55:00.000Z",
+   "date": "2026-12-09",
+   "id": "x-2130783296376230139-autobuy",
+   "topic": "Grok Bot",
+   "subcategory": "Shopping & travel",
+   "title": "Auto-approved purchases cover one-item orders (1.10.0)",
+   "tip": "If you set purchases to approve automatically, the bot can pay for a one-item order you asked for even if you never saw its product card, as long as it fits your order and per-order limits. An order that doesn't match waits for you to tap Pay.",
+   "added_at": "2026-12-10T05:11:02-07:00",
+   "edition": "2026-12-10"
+  },
+  {
+   "tags": [
+    "1.10.0",
+    "shopping"
+   ],
+   "source_type": "post",
+   "source_id": "x-2130783296376230139",
+   "source_url": "https://x.com/ericzakariasson/status/2130783296376230139",
+   "author": "ericzakariasson",
+   "posted_at": "2026-12-09T21:55:00.000Z",
+   "date": "2026-12-09",
+   "id": "x-2130783296376230139-stock",
+   "topic": "Grok Bot",
+   "subcategory": "Shopping & travel",
+   "title": "Buy offers only for in-stock items (1.10.0)",
+   "tip": "After a product search the Bot only offers to buy options a source said are in stock, and offers to tell you when a sold-out one is back.",
+   "added_at": "2026-12-10T05:11:02-07:00",
+   "edition": "2026-12-10"
+  },
+  {
+   "tags": [
+    "1.10.0",
+    "flights"
+   ],
+   "source_type": "post",
+   "source_id": "x-2130783296376230139",
+   "source_url": "https://x.com/ericzakariasson/status/2130783296376230139",
+   "author": "ericzakariasson",
+   "posted_at": "2026-12-09T21:55:00.000Z",
+   "date": "2026-12-09",
+   "id": "x-2130783296376230139-flights",
+   "topic": "Grok Bot",
+   "subcategory": "Shopping & travel",
+   "title": "Flight fares in your currency, and cancel before ticketing (1.10.0)",
+   "tip": "Flight search can show fares in the currency you use. Asking to cancel a flight before its ticket is issued shows a cancel card that waits for the ticket, then cancels for the refund shown.",
+   "added_at": "2026-12-10T05:11:02-07:00",
+   "edition": "2026-12-10"
+  },
+  {
+   "tags": [
+    "1.10.0",
+    "teams"
+   ],
+   "source_type": "post",
+   "source_id": "x-2130783296376230139",
+   "source_url": "https://x.com/ericzakariasson/status/2130783296376230139",
+   "author": "ericzakariasson",
+   "posted_at": "2026-12-09T21:55:00.000Z",
+   "date": "2026-12-09",
+   "id": "x-2130783296376230139-transfer",
+   "topic": "Grok Bot",
+   "subcategory": "Teams & delegation",
+   "title": "Hand a Team Bot to a new owner (1.10.0)",
+   "tip": "Team admins can move a Team Bot to someone else with Transfer ownership; the Bot shows Transferring while it moves.",
+   "added_at": "2026-12-10T05:11:02-07:00",
+   "edition": "2026-12-10"
+  },
+  {
+   "tags": [
+    "1.10.0",
+    "connectors",
+    "tailscale"
+   ],
+   "source_type": "post",
+   "source_id": "x-2130783296376230139",
+   "source_url": "https://x.com/ericzakariasson/status/2130783296376230139",
+   "author": "ericzakariasson",
+   "posted_at": "2026-12-09T21:55:00.000Z",
+   "date": "2026-12-09",
+   "id": "x-2130783296376230139-connect",
+   "topic": "Grok Bot",
+   "subcategory": "Connectors & apps",
+   "title": "Clearer Connect apps and Tailscale reach (1.10.0)",
+   "tip": "Connect apps now marks a connector your team admin blocked with a Blocked by team admin pill and puts Add a custom connector below the whole catalog. The Tailscale page lists one row per tailnet you can use, and the Bot's computer reaches short names and 100.x addresses on your tailnet.",
+   "added_at": "2026-12-10T05:11:02-07:00",
+   "edition": "2026-12-10"
+  },
+  {
+   "tags": [
+    "sharing",
+    "teams"
+   ],
+   "source_type": "thread",
+   "source_id": "x-2130735950544150683",
+   "source_url": "https://x.com/ericzakariasson/status/2130735950544150683",
+   "author": "ericzakariasson",
+   "posted_at": "2026-12-09T18:46:52.000Z",
+   "date": "2026-12-09",
+   "id": "x-2130735950544150683",
+   "topic": "Grok Bot",
+   "subcategory": "Teams & delegation",
+   "title": "What carries over when you share a bot",
+   "tip": "Sharing a bot gives each person their own private chat with the same bot. Team things like skills and plugins carry over; personal things like your chats and todos stay with you, so a teammate won't see what you said to it.",
+   "added_at": "2026-12-10T05:11:02-07:00",
+   "edition": "2026-12-10"
+  },
+  {
+   "tags": [
+    "prompt suggestions",
+    "mobile"
+   ],
+   "source_type": "video",
+   "source_id": "x-2130744465354883106",
+   "source_url": "https://x.com/Baconbrix/status/2130744465354883106",
+   "author": "Baconbrix",
+   "posted_at": "2026-12-09T19:20:42.000Z",
+   "date": "2026-12-09",
+   "id": "x-2130744465354883106-1",
+   "video_timestamp": "0:01",
+   "topic": "Grok Bot",
+   "subcategory": "Releases & features",
+   "title": "Tap your next prompt from the keyboard",
+   "tip": "On iPhone, Grok Bot suggests your next prompt in the keyboard's suggestion row (in the demo, the two answer options to the bot's question); tap one to use it. Suggestions are generated on-device and don't use your plan's tokens.",
+   "added_at": "2026-12-10T05:11:02-07:00",
+   "edition": "2026-12-10"
+  },
+  {
+   "tags": [
+    "prompt suggestions",
+    "cards"
+   ],
+   "source_type": "post",
+   "source_id": "x-2130744465354883106",
+   "source_url": "https://x.com/Baconbrix/status/2130798299485712723",
+   "author": "Baconbrix",
+   "posted_at": "2026-12-09T22:54:37.000Z",
+   "date": "2026-12-09",
+   "id": "x-2130798299485712723",
+   "topic": "Grok Bot",
+   "subcategory": "Shopping & travel",
+   "title": "Use suggestions to steer product cards",
+   "tip": "Keyboard suggestions work on any kind of reply: ask for product recommendations and you get cards, and the suggestions nudge the bot toward a particular card.",
+   "added_at": "2026-12-10T05:11:02-07:00",
+   "edition": "2026-12-10"
+  },
+  {
+   "tags": [
+    "factory as code",
+    "warp"
+   ],
+   "source_type": "post",
+   "source_id": "x-2130779213808689422",
+   "source_url": "https://x.com/zachlloydtweets/status/2130779213808689422",
+   "author": "zachlloydtweets",
+   "posted_at": "2026-12-09T21:38:47.000Z",
+   "date": "2026-12-09",
+   "id": "x-2130779213808689422",
+   "topic": "Software factories",
+   "subcategory": "Architecture & orchestration",
+   "title": "Model factory workflows as code, not prose",
+   "tip": "Instead of describing a factory's stages in prose spread across skill files, define the workflow in a structured format. The flow becomes easy to read and refactor in one place, and you get throughput and bottleneck metrics, a live view of where work piles up, explicit human gates for sensitive changes, and a way to test different flows systematically. Warp Factories ships such a format plus a visual blueprint panel.",
+   "added_at": "2026-12-10T05:11:02-07:00",
+   "edition": "2026-12-10"
+  },
+  {
+   "tags": [
+    "forward pressure",
+    "incidents"
+   ],
+   "source_type": "video",
+   "source_id": "x-2130769459430433076",
+   "source_url": "https://x.com/dexhorthy/status/2130769459430433076",
+   "author": "dexhorthy",
+   "posted_at": "2026-12-09T21:00:01.000Z",
+   "date": "2026-12-09",
+   "id": "x-2130769459430433076-91",
+   "video_timestamp": "1:31",
+   "topic": "Software factories",
+   "subcategory": "Architecture & orchestration",
+   "title": "Route feature requests and incidents straight into the factory",
+   "tip": "Add forward pressure by sending user feature requests and monitoring incidents directly to your agents, so whoever gets paged at 3 AM opens a pull request that likely fixes it instead of just a stack trace.",
+   "added_at": "2026-12-10T05:11:02-07:00",
+   "edition": "2026-12-10"
   }
  ],
  "sources": [
@@ -12529,6 +12806,66 @@
    "date": "2026-12-09",
    "added_at": "2026-12-09T05:14:10-07:00",
    "edition": "2026-12-09"
+  },
+  {
+   "id": "x-2130783296376230139",
+   "type": "post",
+   "title": "Grok Bot 1.10.0",
+   "author": "ericzakariasson",
+   "url": "https://x.com/ericzakariasson/status/2130783296376230139",
+   "date": "2026-12-09",
+   "summary": "1.10.0 release post (animated bot pictures, multi-sender inbox cleanup, clearer app connecting); the other details come from the 1.10.0 entry of the Grok Bot changelog (grok.com/product/bot/changelog).",
+   "added_at": "2026-12-10T05:11:02-07:00",
+   "edition": "2026-12-10"
+  },
+  {
+   "id": "x-2130735950544150683",
+   "type": "thread",
+   "title": "How bot sharing works",
+   "author": "ericzakariasson",
+   "url": "https://x.com/ericzakariasson/status/2130735950544150683",
+   "date": "2026-12-09",
+   "summary": "Replies to @ryanflorence explaining what a shared bot shares (also https://x.com/ericzakariasson/status/2130749527325876322).",
+   "added_at": "2026-12-10T05:11:02-07:00",
+   "edition": "2026-12-10"
+  },
+  {
+   "id": "x-2130744465354883106",
+   "type": "video",
+   "title": "Prompt suggestions in the keyboard",
+   "author": "Baconbrix",
+   "url": "https://x.com/Baconbrix/status/2130744465354883106",
+   "date": "2026-12-09",
+   "duration_s": 3,
+   "summary_status": "done",
+   "has_local_copy": true,
+   "summary": "3-second silent demo: the bot's two answer options appear in the iPhone keyboard's suggestion row and one is tapped.",
+   "added_at": "2026-12-10T05:11:02-07:00",
+   "edition": "2026-12-10"
+  },
+  {
+   "id": "x-2130769459430433076",
+   "type": "video",
+   "title": "\"Software factories\" is just good engineering (clip)",
+   "author": "dexhorthy",
+   "url": "https://x.com/dexhorthy/status/2130769459430433076",
+   "date": "2026-12-09",
+   "duration_s": 138,
+   "summary_status": "done",
+   "has_local_copy": true,
+   "summary": "138-second clip of Dex's AI Engineer talk (full talk: https://www.youtube.com/watch?v=-NFMsM2y0Vk): a pre-AI software factory diagram becomes agentic by swapping 'someone builds the thing' for 'agent builds the thing', then adding forward pressure and back pressure. Most of it is already on the full-talk card; only the routing tip is new.",
+   "added_at": "2026-12-10T05:11:02-07:00",
+   "edition": "2026-12-10"
+  },
+  {
+   "id": "x-2130779213808689422",
+   "type": "post",
+   "title": null,
+   "author": "zachlloydtweets",
+   "url": "https://x.com/zachlloydtweets/status/2130779213808689422",
+   "date": "2026-12-09",
+   "added_at": "2026-12-10T05:11:02-07:00",
+   "edition": "2026-12-10"
   }
  ],
  "schema_version": 2
