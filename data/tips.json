@@ -6,7 +6,7 @@
   "scope_short": "Grok Bot, Cursor, agent skills, prompting and AI coding workflows",
   "scope_about": "Grok Bot and other AI tools (coding agents, Cursor, Claude Code, Codex, agent skills, prompting and workflows)"
  },
- "last_run": "2026-12-10T05:11:02-07:00",
+ "last_run": "2026-12-11T05:06:51-07:00",
  "window": {
   "start": "2026-11-12",
   "end": "2026-11-19"
@@ -211,6 +211,14 @@
    "window": "2026-12-09T12:05:00Z/2026-12-10T12:06:00Z",
    "tips_added": 14,
    "sources_added": 5,
+   "source_summaries_updated": 0
+  },
+  {
+   "at": "2026-12-11T05:06:51-07:00",
+   "edition": "2026-12-11",
+   "window": "2026-12-10T12:06:00Z/2026-12-11T12:05:00Z",
+   "tips_added": 26,
+   "sources_added": 10,
    "source_summaries_updated": 0
   }
  ],
@@ -9970,6 +9978,530 @@
    "tip": "Add forward pressure by sending user feature requests and monitoring incidents directly to your agents, so whoever gets paged at 3 AM opens a pull request that likely fixes it instead of just a stack trace.",
    "added_at": "2026-12-10T05:11:02-07:00",
    "edition": "2026-12-10"
+  },
+  {
+   "source_type": "post",
+   "date": "2026-12-10",
+   "source_id": "x-2131161580360614251",
+   "source_url": "https://x.com/ericzakariasson/status/2131161580360614251",
+   "author": "ericzakariasson",
+   "posted_at": "2026-12-10T22:58:10.000Z",
+   "id": "x-2131161580360614251-projects",
+   "topic": "Workflows",
+   "subcategory": "Delegation & agent teams",
+   "tags": [
+    "@build",
+    "projects"
+   ],
+   "title": "Start every workstream as a Build project",
+   "tip": "Start each new workstream as a @build project, solo or multiplayer and shared with the team. Each project spawns agents, creates PRs, reviews them and accumulates context over time.",
+   "added_at": "2026-12-11T05:06:51-07:00",
+   "edition": "2026-12-11"
+  },
+  {
+   "source_type": "post",
+   "date": "2026-12-10",
+   "source_id": "x-2131161580360614251",
+   "source_url": "https://x.com/ericzakariasson/status/2131161580360614251",
+   "author": "ericzakariasson",
+   "posted_at": "2026-12-10T22:58:10.000Z",
+   "id": "x-2131161580360614251-orchestrator",
+   "topic": "Grok Bot",
+   "subcategory": "Teams & delegation",
+   "tags": [
+    "orchestration",
+    "@build"
+   ],
+   "title": "One orchestration bot over all your projects",
+   "tip": "Put an orchestration Bot on top of your Build projects as the single interface to them: get an overview across projects, share context between them, and drop a random note to the bot. Because the bot knows your Build projects, it routes the note to the right one. Works from phone, desktop app, web, and even X Chat.",
+   "added_at": "2026-12-11T05:06:51-07:00",
+   "edition": "2026-12-11"
+  },
+  {
+   "source_type": "post",
+   "date": "2026-12-10",
+   "source_id": "x-2131161580360614251",
+   "source_url": "https://x.com/ericzakariasson/status/2131161580360614251",
+   "author": "ericzakariasson",
+   "posted_at": "2026-12-10T22:58:10.000Z",
+   "id": "x-2131161580360614251-nonsoftware",
+   "topic": "Grok Bot",
+   "subcategory": "Teams & delegation",
+   "tags": [
+    "coordination"
+   ],
+   "title": "Hand the bot a project's non-software work",
+   "tip": "Let the Bot handle a project's non-software tasks, like coordinating with other teams, updating tracking documents and gathering feedback from X, while the Build project's agents handle the code.",
+   "added_at": "2026-12-11T05:06:51-07:00",
+   "edition": "2026-12-11"
+  },
+  {
+   "source_type": "video",
+   "date": "2026-12-10",
+   "source_id": "x-2131129663707898296",
+   "source_url": "https://x.com/bot/status/2131129663707898296",
+   "author": "bot",
+   "posted_at": "2026-12-10T20:51:20.000Z",
+   "id": "x-2131129663707898296-2",
+   "video_timestamp": "0:02",
+   "topic": "Grok Bot",
+   "subcategory": "Releases & features",
+   "tags": [
+    "Apple Watch",
+    "voice calls"
+   ],
+   "title": "Call your bots from Apple Watch",
+   "tip": "Grok Bot has an Apple Watch app: scroll through your bots, tap the phone button to call one, and follow the live transcript of its reply on the watch, with mute, speaker and hang-up controls.",
+   "credit": "Also announced by @Baconbrix and @poteto",
+   "added_at": "2026-12-11T05:06:51-07:00",
+   "edition": "2026-12-11"
+  },
+  {
+   "source_type": "post",
+   "date": "2026-12-10",
+   "source_id": "x-2131129663707898296",
+   "source_url": "https://x.com/Baconbrix/status/2131143152270729268",
+   "author": "Baconbrix",
+   "posted_at": "2026-12-10T21:44:56.000Z",
+   "id": "x-2131143152270729268-handsfree",
+   "topic": "Grok Bot",
+   "subcategory": "Meetings",
+   "tags": [
+    "Apple Watch",
+    "voice calls"
+   ],
+   "title": "Learn hands-on with a quick watch call",
+   "tip": "Jump on a quick call with your bot from your watch while your hands are busy, like cooking or building something, to ask questions and keep learning as you work.",
+   "added_at": "2026-12-11T05:06:51-07:00",
+   "edition": "2026-12-11"
+  },
+  {
+   "source_type": "article",
+   "date": "2026-12-10",
+   "source_id": "url-warp-open-factory-spec",
+   "source_url": "https://www.warp.dev/open-source/open-factory-spec",
+   "author": "zachlloydtweets",
+   "posted_at": "2026-12-10T18:16:59.000Z",
+   "id": "url-warp-open-factory-spec-1",
+   "topic": "Software factories",
+   "subcategory": "Architecture & orchestration",
+   "tags": [
+    "Open Factory Spec",
+    "factory as code",
+    "Warp"
+   ],
+   "title": "Define your factory as code with the Open Factory Spec",
+   "tip": "Describe your software factory declaratively and keep it in version control: the Open Factory Spec (MIT license) is a factory.yaml plus supporting files that define agents (responsibilities, instructions, skills, model configs), workflows (how work moves between agents, humans and systems), automations (events, schedules, integrations), governance (permissions, execution environments, approval gates) and evaluation (how performance is measured, benchmarked and improved).",
+   "credit": "Spec by @warpdotdev; Warp Factories is one implementation",
+   "added_at": "2026-12-11T05:06:51-07:00",
+   "edition": "2026-12-11"
+  },
+  {
+   "source_type": "article",
+   "date": "2026-12-10",
+   "source_id": "url-warp-open-factory-spec",
+   "source_url": "https://www.warp.dev/open-source/open-factory-spec",
+   "author": "zachlloydtweets",
+   "posted_at": "2026-12-10T18:16:59.000Z",
+   "id": "url-warp-open-factory-spec-2",
+   "topic": "Software factories",
+   "subcategory": "Concepts & adoption",
+   "tags": [
+    "definitions"
+   ],
+   "title": "Agree on what a 'software factory' means",
+   "tip": "Debates about software factories often talk past each other because people define the term differently. A useful definition: a set of agent definitions, blueprints, runners, evals and benchmarks that lets an engineering team scale its coding agents like production systems.",
+   "added_at": "2026-12-11T05:06:51-07:00",
+   "edition": "2026-12-11"
+  },
+  {
+   "source_type": "post",
+   "date": "2026-12-10",
+   "source_id": "x-2131071541106647496",
+   "source_url": "https://x.com/zachlloydtweets/status/2131071541106647496",
+   "author": "zachlloydtweets",
+   "posted_at": "2026-12-10T17:00:23.000Z",
+   "id": "x-2131071541106647496-blueprints",
+   "topic": "Software factories",
+   "subcategory": "Architecture & orchestration",
+   "tags": [
+    "blueprints",
+    "workflow",
+    "human gates"
+   ],
+   "title": "Model the flow of work as semantic blueprints",
+   "tip": "Neither a rigid if-this-then-that graph nor pure dynamic orchestration works well for moving work through a factory. Define in code the stages (triage, spec, design, review), the rules for moving between them and explicit human gates, and write the rules as semantic rules an agent interprets, e.g. \"for large projects, always include a design phase\" or \"changes touching the database schema need an infra spec review\".",
+   "added_at": "2026-12-11T05:06:51-07:00",
+   "edition": "2026-12-11"
+  },
+  {
+   "source_type": "article",
+   "date": "2026-12-11",
+   "source_id": "url-uber-vibe",
+   "source_url": "https://www.uber.com/us/en/blog/ai-vibe-coding/",
+   "author": "poteto",
+   "posted_at": "2026-12-11T03:04:41.000Z",
+   "credit": "Article by Jason Varbedian (Uber)",
+   "id": "url-uber-vibe-mcp",
+   "topic": "Software factories",
+   "subcategory": "Architecture & orchestration",
+   "tags": [
+    "MCP",
+    "skills",
+    "internal apps"
+   ],
+   "title": "Build the platform as one MCP server plus skills",
+   "tip": "To let anyone build internal apps with agents, put the whole platform behind an MCP server and a set of skills (persistence and schema, frontend, access control), with the server also acting as test harness, observability and gateway to internal tools. Any agent that can load skills and call MCP tools can then build. As models improved, the skills got smaller and mostly point agents to tools with context and existing examples.",
+   "added_at": "2026-12-11T05:06:51-07:00",
+   "edition": "2026-12-11"
+  },
+  {
+   "source_type": "article",
+   "date": "2026-12-11",
+   "source_id": "url-uber-vibe",
+   "source_url": "https://www.uber.com/us/en/blog/ai-vibe-coding/",
+   "author": "poteto",
+   "posted_at": "2026-12-11T03:04:41.000Z",
+   "credit": "Article by Jason Varbedian (Uber)",
+   "id": "url-uber-vibe-staging",
+   "topic": "Testing & verification",
+   "subcategory": "Runtime & end-to-end checks",
+   "tags": [
+    "staging",
+    "headless browser",
+    "spec.md"
+   ],
+   "title": "Verify in a staging slot before publishing",
+   "tip": "Before publishing, have the agent push the new version to a staging slot and run full end-to-end tests in a headless browser (check what loads, click buttons, report problems). Keep an up-to-date spec.md describing what the app does and what to check.",
+   "added_at": "2026-12-11T05:06:51-07:00",
+   "edition": "2026-12-11"
+  },
+  {
+   "source_type": "article",
+   "date": "2026-12-11",
+   "source_id": "url-uber-vibe",
+   "source_url": "https://www.uber.com/us/en/blog/ai-vibe-coding/",
+   "author": "poteto",
+   "posted_at": "2026-12-11T03:04:41.000Z",
+   "credit": "Article by Jason Varbedian (Uber)",
+   "id": "url-uber-vibe-identity",
+   "topic": "Software factories",
+   "subcategory": "Security & identity",
+   "tags": [
+    "identity",
+    "permissions"
+   ],
+   "title": "Call services as the person, not the app",
+   "tip": "Give agent-built apps no credentials of their own: route every call to company services with the identity of the person using the app, so each service applies its existing permissions, and refuse calls with no verified person. Your own agents get the same access as the person they act for.",
+   "added_at": "2026-12-11T05:06:51-07:00",
+   "edition": "2026-12-11"
+  },
+  {
+   "source_type": "article",
+   "date": "2026-12-11",
+   "source_id": "url-uber-vibe",
+   "source_url": "https://www.uber.com/us/en/blog/ai-vibe-coding/",
+   "author": "poteto",
+   "posted_at": "2026-12-11T03:04:41.000Z",
+   "credit": "Article by Jason Varbedian (Uber)",
+   "id": "url-uber-vibe-confirm",
+   "topic": "Software factories",
+   "subcategory": "Security & identity",
+   "tags": [
+    "human in the loop",
+    "destructive actions"
+   ],
+   "title": "Agents can only request destructive actions",
+   "tip": "For actions like deleting or transferring an app, make the agent's tool only record the request; the platform then DMs the person a Confirm/Cancel button, and the action runs only if they confirm within 30 minutes.",
+   "added_at": "2026-12-11T05:06:51-07:00",
+   "edition": "2026-12-11"
+  },
+  {
+   "source_type": "article",
+   "date": "2026-12-11",
+   "source_id": "url-uber-vibe",
+   "source_url": "https://www.uber.com/us/en/blog/ai-vibe-coding/",
+   "author": "poteto",
+   "posted_at": "2026-12-11T03:04:41.000Z",
+   "credit": "Article by Jason Varbedian (Uber)",
+   "id": "url-uber-vibe-support",
+   "topic": "Workflows",
+   "subcategory": "Automation loops",
+   "tags": [
+    "support bot",
+    "evals"
+   ],
+   "title": "Pair a support bot with a bot that audits it",
+   "tip": "Run a support agent in your support channel with context on past work, root-cause-analysis skills and the freedom to verify things itself. A second agent regularly goes over the queue, checks whether problems were resolved or tool calls failed, and improves the first bot's setup with evals. Each time you fix a reported issue, add a verification from the person who reported it.",
+   "added_at": "2026-12-11T05:06:51-07:00",
+   "edition": "2026-12-11"
+  },
+  {
+   "source_type": "article",
+   "date": "2026-12-11",
+   "source_id": "url-uber-vibe",
+   "source_url": "https://www.uber.com/us/en/blog/ai-vibe-coding/",
+   "author": "poteto",
+   "posted_at": "2026-12-11T03:04:41.000Z",
+   "credit": "Article by Jason Varbedian (Uber)",
+   "id": "url-uber-vibe-migrations",
+   "topic": "Workflows",
+   "subcategory": "Planning & process",
+   "tags": [
+    "migrations",
+    "verification"
+   ],
+   "title": "Disposable migration code, backed by end-to-end checks",
+   "tip": "When agents can run and verify every app end to end, big migrations get cheap: have agents write disposable, single-purpose migration and dual-running code, verify everything moved, then delete that code just as fast.",
+   "added_at": "2026-12-11T05:06:51-07:00",
+   "edition": "2026-12-11"
+  },
+  {
+   "source_type": "post",
+   "date": "2026-12-11",
+   "source_id": "x-2131298900875382809",
+   "source_url": "https://x.com/ccheever/status/2131298900875382809",
+   "author": "ccheever",
+   "posted_at": "2026-12-11T08:03:50.000Z",
+   "id": "x-2131298900875382809-runahead",
+   "topic": "Workflows",
+   "subcategory": "Delegation & agent teams",
+   "tags": [
+    "parallel agents"
+   ],
+   "title": "Let agents run ahead, then throw work away",
+   "tip": "Task-switch between checking on many agents, and be willing to let them run ahead, then throw away the work and pull them back. That makes an agent going the wrong way cheaper.",
+   "added_at": "2026-12-11T05:06:51-07:00",
+   "edition": "2026-12-11"
+  },
+  {
+   "source_type": "post",
+   "date": "2026-12-11",
+   "source_id": "yt-w3WYdYyjek4",
+   "author": "ccheever",
+   "posted_at": "2026-12-11T08:31:12.000Z",
+   "id": "yt-w3WYdYyjek4-post",
+   "source_url": "https://x.com/ccheever/status/2131305790992769475",
+   "topic": "Workflows",
+   "subcategory": "Planning & process",
+   "tags": [
+    "design",
+    "TigerStyle"
+   ],
+   "title": "Plan gnarly systems carefully before agents build",
+   "tip": "When using agents to build gnarly, complex systems, plan carefully in advance and think through the design from many angles before they start.",
+   "added_at": "2026-12-11T05:06:51-07:00",
+   "edition": "2026-12-11"
+  },
+  {
+   "source_type": "video",
+   "date": "2026-12-11",
+   "source_id": "yt-w3WYdYyjek4",
+   "author": "ccheever",
+   "posted_at": "2026-12-11T08:31:12.000Z",
+   "id": "yt-w3WYdYyjek4-564",
+   "source_url": "https://www.youtube.com/watch?v=w3WYdYyjek4&t=564",
+   "video_timestamp": "9:24",
+   "credit": "Talk by Joran Dirk Greef (TigerBeetle)",
+   "topic": "Workflows",
+   "subcategory": "Planning & process",
+   "tags": [
+    "TigerStyle",
+    "design"
+   ],
+   "title": "Total time includes testing and incidents",
+   "tip": "Count total time as design + coding + testing + incidents, and defer coding until the design is roughly right: an hour or a day of design saves weeks or months of fixing bugs in production.",
+   "added_at": "2026-12-11T05:06:51-07:00",
+   "edition": "2026-12-11"
+  },
+  {
+   "source_type": "video",
+   "date": "2026-12-11",
+   "source_id": "yt-w3WYdYyjek4",
+   "author": "ccheever",
+   "posted_at": "2026-12-11T08:31:12.000Z",
+   "id": "yt-w3WYdYyjek4-1114",
+   "source_url": "https://www.youtube.com/watch?v=w3WYdYyjek4&t=1114",
+   "video_timestamp": "18:34",
+   "credit": "Talk by Joran Dirk Greef (TigerBeetle)",
+   "topic": "Workflows",
+   "subcategory": "Planning & process",
+   "tags": [
+    "TigerStyle",
+    "performance"
+   ],
+   "title": "Back-of-the-envelope math on network, disk, memory, CPU",
+   "tip": "Before writing code, do back-of-the-envelope calculations on the four resources, network, disk, memory and CPU, to check the design is physically possible without bottlenecks or latency spikes.",
+   "added_at": "2026-12-11T05:06:51-07:00",
+   "edition": "2026-12-11"
+  },
+  {
+   "source_type": "video",
+   "date": "2026-12-11",
+   "source_id": "yt-w3WYdYyjek4",
+   "author": "ccheever",
+   "posted_at": "2026-12-11T08:31:12.000Z",
+   "id": "yt-w3WYdYyjek4-1229",
+   "source_url": "https://www.youtube.com/watch?v=w3WYdYyjek4&t=1229",
+   "video_timestamp": "20:29",
+   "credit": "Talk by Joran Dirk Greef (TigerBeetle)",
+   "topic": "Workflows",
+   "subcategory": "Planning & process",
+   "tags": [
+    "TigerStyle",
+    "fault models"
+   ],
+   "title": "Write down your fault models up front",
+   "tip": "Define the fault model explicitly before building: which hardware and network faults the system must survive and how, and which it won't try to survive.",
+   "added_at": "2026-12-11T05:06:51-07:00",
+   "edition": "2026-12-11"
+  },
+  {
+   "source_type": "video",
+   "date": "2026-12-11",
+   "source_id": "yt-w3WYdYyjek4",
+   "author": "ccheever",
+   "posted_at": "2026-12-11T08:31:12.000Z",
+   "id": "yt-w3WYdYyjek4-1376",
+   "source_url": "https://www.youtube.com/watch?v=w3WYdYyjek4&t=1376",
+   "video_timestamp": "22:56",
+   "credit": "Talk by Joran Dirk Greef (TigerBeetle)",
+   "topic": "Code quality",
+   "subcategory": "Anti-patterns & fixes",
+   "tags": [
+    "TigerStyle",
+    "tech debt"
+   ],
+   "title": "Zero technical debt",
+   "tip": "Do the best you know how now; if you know a better way, don't leave it for later, because coming back to fix it costs far more than doing it right the first time.",
+   "added_at": "2026-12-11T05:06:51-07:00",
+   "edition": "2026-12-11"
+  },
+  {
+   "source_type": "video",
+   "date": "2026-12-11",
+   "source_id": "yt-w3WYdYyjek4",
+   "author": "ccheever",
+   "posted_at": "2026-12-11T08:31:12.000Z",
+   "id": "yt-w3WYdYyjek4-1587",
+   "source_url": "https://www.youtube.com/watch?v=w3WYdYyjek4&t=1587",
+   "video_timestamp": "26:27",
+   "credit": "Talk by Joran Dirk Greef (TigerBeetle)",
+   "topic": "Code quality",
+   "subcategory": "Safety & robustness",
+   "tags": [
+    "TigerStyle",
+    "assertions"
+   ],
+   "title": "Assertions as tripwires",
+   "tip": "Use lots of assertions as tripwires that check your expectations at runtime and crash immediately when one fails. Use them to catch programming bugs, not to handle expected operating errors such as running low on memory.",
+   "added_at": "2026-12-11T05:06:51-07:00",
+   "edition": "2026-12-11"
+  },
+  {
+   "source_type": "video",
+   "date": "2026-12-11",
+   "source_id": "yt-w3WYdYyjek4",
+   "author": "ccheever",
+   "posted_at": "2026-12-11T08:31:12.000Z",
+   "id": "yt-w3WYdYyjek4-1800",
+   "source_url": "https://www.youtube.com/watch?v=w3WYdYyjek4&t=1800",
+   "video_timestamp": "30:00",
+   "credit": "Talk by Joran Dirk Greef (TigerBeetle)",
+   "topic": "Code quality",
+   "subcategory": "Safety & robustness",
+   "tags": [
+    "TigerStyle",
+    "limits"
+   ],
+   "title": "Put explicit limits on everything",
+   "tip": "Make every limit explicit so the design handles the edge cases, e.g. loops with a fixed upper bound instead of while(true), and no dynamic memory allocation after startup.",
+   "added_at": "2026-12-11T05:06:51-07:00",
+   "edition": "2026-12-11"
+  },
+  {
+   "source_type": "video",
+   "date": "2026-12-11",
+   "source_id": "yt-w3WYdYyjek4",
+   "author": "ccheever",
+   "posted_at": "2026-12-11T08:31:12.000Z",
+   "id": "yt-w3WYdYyjek4-2220",
+   "source_url": "https://www.youtube.com/watch?v=w3WYdYyjek4&t=2220",
+   "video_timestamp": "37:00",
+   "credit": "Talk by Joran Dirk Greef (TigerBeetle)",
+   "topic": "Testing & verification",
+   "subcategory": "Property-based, fuzzing & formal",
+   "tags": [
+    "TigerStyle",
+    "simulation"
+   ],
+   "title": "Test with a deterministic simulator",
+   "tip": "Build a deterministic simulator that speeds up time and injects faults (network partitions, disk corruption, crashes), so rare distributed bugs show up and reproduce in seconds instead of years.",
+   "added_at": "2026-12-11T05:06:51-07:00",
+   "edition": "2026-12-11"
+  },
+  {
+   "source_type": "video",
+   "date": "2026-12-10",
+   "source_id": "x-2131139393570140582",
+   "source_url": "https://x.com/dexhorthy/status/2131139393570140582",
+   "video_timestamp": "0:00",
+   "author": "dexhorthy",
+   "posted_at": "2026-12-10T21:30:00.000Z",
+   "id": "x-2131139393570140582-0",
+   "topic": "Code quality",
+   "subcategory": "Review & judgment",
+   "tags": [
+    "review",
+    "No Slop"
+   ],
+   "title": "Always review something",
+   "tip": "Even if you stop reading most of the code, keep reviewing a plan, a design or the result; with no taste or judgment in the loop you get the same output as everyone else. Agent reviews, linters and verifiers help but aren't enough, so pick what to review by the stakes, and judge by what shipped and who it helps rather than lines of code, PRs, tokens or agent count.",
+   "added_at": "2026-12-11T05:06:51-07:00",
+   "edition": "2026-12-11"
+  },
+  {
+   "source_type": "video",
+   "date": "2026-12-10",
+   "source_id": "x-2131086549848912022",
+   "source_url": "https://x.com/dexhorthy/status/2131086549848912022",
+   "video_timestamp": "0:24",
+   "author": "dexhorthy",
+   "posted_at": "2026-12-10T18:00:01.000Z",
+   "id": "x-2131086549848912022-24",
+   "topic": "Workflows",
+   "subcategory": "Writing & docs",
+   "tags": [
+    "AI tells",
+    "writing"
+   ],
+   "title": "Own the quality and strip the AI tells",
+   "tip": "Whether or not AI wrote it, you own the quality. Edit out recognizable AI tells (in the clip, short three-word phrases strung together with commas), because readers can tell you skipped the thinking and it lowers their view of the author.",
+   "credit": "Clip of @vaibcode and @aaronvi",
+   "added_at": "2026-12-11T05:06:51-07:00",
+   "edition": "2026-12-11"
+  },
+  {
+   "source_type": "video",
+   "date": "2026-12-10",
+   "source_id": "x-2131110624755327248",
+   "source_url": "https://x.com/UzaAft/status/2131110624755327248",
+   "video_timestamp": "0:00",
+   "author": "UzaAft",
+   "posted_at": "2026-12-10T19:35:41.000Z",
+   "id": "x-2131110624755327248-0",
+   "topic": "Testing & verification",
+   "subcategory": "Property-based, fuzzing & formal",
+   "tags": [
+    "Bombadil",
+    "fuzzing",
+    "native UI"
+   ],
+   "title": "Fuzz native macOS and iOS UIs with Bombadil",
+   "tip": "Bombadil (by Antithesis) is getting external drivers that fuzz native UIs, shown on the same app on macOS and iOS, with no instrumentation or app support needed. It isn't an LLM agent, which makes it much faster than agent-driven UI testing.",
+   "credit": "Quoted by @owickstrom",
+   "added_at": "2026-12-11T05:06:51-07:00",
+   "edition": "2026-12-11"
   }
  ],
  "sources": [
@@ -12866,6 +13398,131 @@
    "date": "2026-12-09",
    "added_at": "2026-12-10T05:11:02-07:00",
    "edition": "2026-12-10"
+  },
+  {
+   "id": "x-2131161580360614251",
+   "type": "post",
+   "title": "How I build software with Build projects and an orchestration bot",
+   "author": "ericzakariasson",
+   "url": "https://x.com/ericzakariasson/status/2131161580360614251",
+   "date": "2026-12-10",
+   "added_at": "2026-12-11T05:06:51-07:00",
+   "edition": "2026-12-11"
+  },
+  {
+   "id": "x-2131129663707898296",
+   "type": "video",
+   "title": "Grok Bot is now on Apple Watch",
+   "author": "bot",
+   "url": "https://x.com/bot/status/2131129663707898296",
+   "date": "2026-12-10",
+   "duration_s": 17,
+   "summary_status": "done",
+   "has_local_copy": true,
+   "summary": "17-second promo (shared by @Baconbrix and @poteto): scroll a list of bots on an Apple Watch Ultra, call one, and see its reply transcribed live.",
+   "added_at": "2026-12-11T05:06:51-07:00",
+   "edition": "2026-12-11"
+  },
+  {
+   "id": "url-warp-open-factory-spec",
+   "type": "article",
+   "title": "Open Factory Spec (OFS)",
+   "author": "warpdotdev",
+   "url": "https://www.warp.dev/open-source/open-factory-spec",
+   "posted_in": "https://x.com/zachlloydtweets/status/2131090816403906643",
+   "date": "2026-12-10",
+   "summary": "Warp's open, MIT-licensed spec for defining software factories as code, announced by @warpdotdev and explained by Zach Lloyd.",
+   "added_at": "2026-12-11T05:06:51-07:00",
+   "edition": "2026-12-11"
+  },
+  {
+   "id": "x-2131071541106647496",
+   "type": "post",
+   "title": "Factory Blueprints: modeling the flow of work",
+   "author": "zachlloydtweets",
+   "url": "https://x.com/zachlloydtweets/status/2131071541106647496",
+   "date": "2026-12-10",
+   "added_at": "2026-12-11T05:06:51-07:00",
+   "edition": "2026-12-11"
+  },
+  {
+   "id": "url-uber-vibe",
+   "type": "article",
+   "title": "From Prompt to Solution: The Platform Behind 30,000 AI-Built Apps at Uber",
+   "author": "UberEng",
+   "url": "https://www.uber.com/us/en/blog/ai-vibe-coding/",
+   "posted_in": "https://x.com/poteto/status/2131223616629191101",
+   "date": "2026-12-10",
+   "summary": "Uber's Vibe platform for internal apps built by agents (30k+ apps, 25k+ users), shared by @poteto as a real-world software factory example and by @zachlloydtweets as a data point for factories at scale.",
+   "added_at": "2026-12-11T05:06:51-07:00",
+   "edition": "2026-12-11"
+  },
+  {
+   "id": "x-2131298900875382809",
+   "type": "post",
+   "author": "ccheever",
+   "url": "https://x.com/ccheever/status/2131298900875382809",
+   "date": "2026-12-11",
+   "added_at": "2026-12-11T05:06:51-07:00",
+   "edition": "2026-12-11"
+  },
+  {
+   "id": "yt-w3WYdYyjek4",
+   "type": "video",
+   "title": "TigerStyle! (Or How To Design Safer Systems in Less Time) — Joran Dirk Greef",
+   "author": "ccheever",
+   "url": "https://www.youtube.com/watch?v=w3WYdYyjek4",
+   "posted_in": "https://x.com/ccheever/status/2131305790992769475",
+   "date": "2026-12-11",
+   "duration_s": 3719,
+   "summary_status": "done",
+   "has_local_copy": true,
+   "summary": "62-minute TigerBeetle talk on TigerStyle, which @ccheever cites as inspiration for planning agent-built complex systems: design before code, four resources, naming, fault models, zero technical debt, assertions, explicit limits, and the VOPR deterministic simulator. The talk isn't about AI.",
+   "added_at": "2026-12-11T05:06:51-07:00",
+   "edition": "2026-12-11"
+  },
+  {
+   "id": "x-2131139393570140582",
+   "type": "video",
+   "title": "There will always be alpha in reviewing something (No Slop clip)",
+   "author": "dexhorthy",
+   "url": "https://x.com/dexhorthy/status/2131139393570140582",
+   "date": "2026-12-10",
+   "duration_s": 58,
+   "summary_status": "done",
+   "has_local_copy": true,
+   "summary": "58-second excerpt of Dex's AI Engineer Code Summit talk on the No Slop manifesto (slopmanifesto.com; full talk: https://www.youtube.com/watch?v=-NFMsM2y0Vk).",
+   "added_at": "2026-12-11T05:06:51-07:00",
+   "edition": "2026-12-11"
+  },
+  {
+   "id": "x-2131086549848912022",
+   "type": "video",
+   "title": "Is it ever okay to have AI write for you? (clip)",
+   "author": "dexhorthy",
+   "url": "https://x.com/dexhorthy/status/2131086549848912022",
+   "date": "2026-12-10",
+   "duration_s": 53,
+   "summary_status": "done",
+   "has_local_copy": true,
+   "summary": "53-second clip of @vaibcode and @aaronvi on AI-written posts and reputation (from the AI That Works writing episode family).",
+   "added_at": "2026-12-11T05:06:51-07:00",
+   "edition": "2026-12-11"
+  },
+  {
+   "id": "x-2131110624755327248",
+   "type": "video",
+   "title": "Fuzzing Rex on macOS and iOS with Bombadil",
+   "author": "UzaAft",
+   "url": "https://x.com/UzaAft/status/2131110624755327248",
+   "posted_in": "https://x.com/owickstrom/status/2131113737406857563",
+   "date": "2026-12-10",
+   "duration_s": 10,
+   "summary_status": "done",
+   "has_local_copy": true,
+   "summary": "10-second demo of Bombadil rapidly fuzzing the same terminal app on macOS and iOS through external drivers (2x speed).",
+   "added_at": "2026-12-11T05:06:51-07:00",
+   "edition": "2026-12-11"
   }
  ],
  "schema_version": 2

@@ -5,8 +5,141 @@
   <link rel="self" type="application/atom+xml" href="https://cfmayer.github.io/ai-tips-watch/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/"/>
   <id>https://cfmayer.github.io/ai-tips-watch/</id>
-  <updated>2026-12-10T05:11:02-07:00</updated>
+  <updated>2026-12-11T05:06:51-07:00</updated>
   <author><name>Grok Bot Tips Watch</name></author>
+  <entry>
+    <title>Workflows › Planning &amp; process: TigerStyle! (Or How To Design Safer Systems in Less Time) — Joran Dirk Greef</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-yt-w3WYdYyjek4"/>
+    <link rel="related" href="https://www.youtube.com/watch?v=w3WYdYyjek4"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-yt-w3WYdYyjek4</id>
+    <published>2026-12-11T08:31:12.000Z</published>
+    <updated>2026-12-11T05:06:51-07:00</updated>
+    <author><name>@ccheever</name></author>
+    <category term="edition-2026-12-11"/>
+    <summary>62-minute TigerBeetle talk on TigerStyle, which @ccheever cites as inspiration for planning agent-built complex systems: design before code, four resources, naming, fault models, zero technical debt, assertions, explicit limits, and the VOPR deterministic simulator. The talk isn&#x27;t about AI.
+• Plan gnarly systems carefully before agents build: When using agents to build gnarly, complex systems, plan carefully in advance and think through the design from many angles before they start.
+• 9:24 Total time includes testing and incidents: Count total time as design + coding + testing + incidents, and defer coding until the design is roughly right: an hour or a day of design saves weeks or months of fixing bugs in production.
+• 18:34 Back-of-the-envelope math on network, disk, memory, CPU: Before writing code, do back-of-the-envelope calculations on the four resources, network, disk, memory and CPU, to check the design is physically possible without bottlenecks or latency spikes.
+• 20:29 Write down your fault models up front: Define the fault model explicitly before building: which hardware and network faults the system must survive and how, and which it won&#x27;t try to survive.
+• 22:56 Zero technical debt: Do the best you know how now; if you know a better way, don&#x27;t leave it for later, because coming back to fix it costs far more than doing it right the first time.
+• 26:27 Assertions as tripwires: Use lots of assertions as tripwires that check your expectations at runtime and crash immediately when one fails. Use them to catch programming bugs, not to handle expected operating errors such as running low on memory.
+• 30:00 Put explicit limits on everything: Make every limit explicit so the design handles the edge cases, e.g. loops with a fixed upper bound instead of while(true), and no dynamic memory allocation after startup.
+• 37:00 Test with a deterministic simulator: Build a deterministic simulator that speeds up time and injects faults (network partitions, disk corruption, crashes), so rare distributed bugs show up and reproduce in seconds instead of years. (Source: https://www.youtube.com/watch?v=w3WYdYyjek4)</summary>
+  </entry>
+  <entry>
+    <title>Workflows › Delegation &amp; agent teams: Let agents run ahead, then throw work away</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2131298900875382809"/>
+    <link rel="related" href="https://x.com/ccheever/status/2131298900875382809"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2131298900875382809</id>
+    <published>2026-12-11T08:03:50.000Z</published>
+    <updated>2026-12-11T05:06:51-07:00</updated>
+    <author><name>@ccheever</name></author>
+    <category term="edition-2026-12-11"/>
+    <summary>• Let agents run ahead, then throw work away: Task-switch between checking on many agents, and be willing to let them run ahead, then throw away the work and pull them back. That makes an agent going the wrong way cheaper. (Source: https://x.com/ccheever/status/2131298900875382809)</summary>
+  </entry>
+  <entry>
+    <title>Software factories › Security &amp; identity: From Prompt to Solution: The Platform Behind 30,000 AI-Built Apps at Uber</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-url-uber-vibe"/>
+    <link rel="related" href="https://www.uber.com/us/en/blog/ai-vibe-coding/"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-url-uber-vibe</id>
+    <published>2026-12-11T03:04:41.000Z</published>
+    <updated>2026-12-11T05:06:51-07:00</updated>
+    <author><name>@UberEng</name></author>
+    <category term="edition-2026-12-11"/>
+    <summary>Uber&#x27;s Vibe platform for internal apps built by agents (30k+ apps, 25k+ users), shared by @poteto as a real-world software factory example and by @zachlloydtweets as a data point for factories at scale.
+• Build the platform as one MCP server plus skills: To let anyone build internal apps with agents, put the whole platform behind an MCP server and a set of skills (persistence and schema, frontend, access control), with the server also acting as test harness, observability and gateway to internal tools. Any agent that can load skills and call MCP tools can then build. As models improved, the skills got smaller and mostly point agents to tools with context and existing examples.
+• Verify in a staging slot before publishing: Before publishing, have the agent push the new version to a staging slot and run full end-to-end tests in a headless browser (check what loads, click buttons, report problems). Keep an up-to-date spec.md describing what the app does and what to check.
+• Call services as the person, not the app: Give agent-built apps no credentials of their own: route every call to company services with the identity of the person using the app, so each service applies its existing permissions, and refuse calls with no verified person. Your own agents get the same access as the person they act for.
+• Agents can only request destructive actions: For actions like deleting or transferring an app, make the agent&#x27;s tool only record the request; the platform then DMs the person a Confirm/Cancel button, and the action runs only if they confirm within 30 minutes.
+• Pair a support bot with a bot that audits it: Run a support agent in your support channel with context on past work, root-cause-analysis skills and the freedom to verify things itself. A second agent regularly goes over the queue, checks whether problems were resolved or tool calls failed, and improves the first bot&#x27;s setup with evals. Each time you fix a reported issue, add a verification from the person who reported it.
+• Disposable migration code, backed by end-to-end checks: When agents can run and verify every app end to end, big migrations get cheap: have agents write disposable, single-purpose migration and dual-running code, verify everything moved, then delete that code just as fast. (Source: https://www.uber.com/us/en/blog/ai-vibe-coding/)</summary>
+  </entry>
+  <entry>
+    <title>Grok Bot › Teams &amp; delegation: How I build software with Build projects and an orchestration bot</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2131161580360614251"/>
+    <link rel="related" href="https://x.com/ericzakariasson/status/2131161580360614251"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2131161580360614251</id>
+    <published>2026-12-10T22:58:10.000Z</published>
+    <updated>2026-12-11T05:06:51-07:00</updated>
+    <author><name>@ericzakariasson</name></author>
+    <category term="edition-2026-12-11"/>
+    <summary>• Start every workstream as a Build project: Start each new workstream as a @build project, solo or multiplayer and shared with the team. Each project spawns agents, creates PRs, reviews them and accumulates context over time.
+• One orchestration bot over all your projects: Put an orchestration Bot on top of your Build projects as the single interface to them: get an overview across projects, share context between them, and drop a random note to the bot. Because the bot knows your Build projects, it routes the note to the right one. Works from phone, desktop app, web, and even X Chat.
+• Hand the bot a project&#x27;s non-software work: Let the Bot handle a project&#x27;s non-software tasks, like coordinating with other teams, updating tracking documents and gathering feedback from X, while the Build project&#x27;s agents handle the code. (Source: https://x.com/ericzakariasson/status/2131161580360614251)</summary>
+  </entry>
+  <entry>
+    <title>Grok Bot › Meetings: Grok Bot is now on Apple Watch</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2131129663707898296"/>
+    <link rel="related" href="https://x.com/bot/status/2131129663707898296"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2131129663707898296</id>
+    <published>2026-12-10T20:51:20.000Z</published>
+    <updated>2026-12-11T05:06:51-07:00</updated>
+    <author><name>@bot</name></author>
+    <category term="edition-2026-12-11"/>
+    <summary>17-second promo (shared by @Baconbrix and @poteto): scroll a list of bots on an Apple Watch Ultra, call one, and see its reply transcribed live.
+• Learn hands-on with a quick watch call: Jump on a quick call with your bot from your watch while your hands are busy, like cooking or building something, to ask questions and keep learning as you work.
+• 0:02 Call your bots from Apple Watch: Grok Bot has an Apple Watch app: scroll through your bots, tap the phone button to call one, and follow the live transcript of its reply on the watch, with mute, speaker and hang-up controls. (Source: https://x.com/bot/status/2131129663707898296)</summary>
+  </entry>
+  <entry>
+    <title>Code quality › Review &amp; judgment: There will always be alpha in reviewing something (No Slop clip)</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2131139393570140582"/>
+    <link rel="related" href="https://x.com/dexhorthy/status/2131139393570140582"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2131139393570140582</id>
+    <published>2026-12-10T21:30:00.000Z</published>
+    <updated>2026-12-11T05:06:51-07:00</updated>
+    <author><name>@dexhorthy</name></author>
+    <category term="edition-2026-12-11"/>
+    <summary>58-second excerpt of Dex&#x27;s AI Engineer Code Summit talk on the No Slop manifesto (slopmanifesto.com; full talk: https://www.youtube.com/watch?v=-NFMsM2y0Vk).
+• 0:00 Always review something: Even if you stop reading most of the code, keep reviewing a plan, a design or the result; with no taste or judgment in the loop you get the same output as everyone else. Agent reviews, linters and verifiers help but aren&#x27;t enough, so pick what to review by the stakes, and judge by what shipped and who it helps rather than lines of code, PRs, tokens or agent count. (Source: https://x.com/dexhorthy/status/2131139393570140582)</summary>
+  </entry>
+  <entry>
+    <title>Testing &amp; verification › Property-based, fuzzing &amp; formal: Fuzzing Rex on macOS and iOS with Bombadil</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2131110624755327248"/>
+    <link rel="related" href="https://x.com/UzaAft/status/2131110624755327248"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2131110624755327248</id>
+    <published>2026-12-10T19:35:41.000Z</published>
+    <updated>2026-12-11T05:06:51-07:00</updated>
+    <author><name>@UzaAft</name></author>
+    <category term="edition-2026-12-11"/>
+    <summary>10-second demo of Bombadil rapidly fuzzing the same terminal app on macOS and iOS through external drivers (2x speed).
+• 0:00 Fuzz native macOS and iOS UIs with Bombadil: Bombadil (by Antithesis) is getting external drivers that fuzz native UIs, shown on the same app on macOS and iOS, with no instrumentation or app support needed. It isn&#x27;t an LLM agent, which makes it much faster than agent-driven UI testing. (Source: https://x.com/UzaAft/status/2131110624755327248)</summary>
+  </entry>
+  <entry>
+    <title>Software factories › Architecture &amp; orchestration: Open Factory Spec (OFS)</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-url-warp-open-factory-spec"/>
+    <link rel="related" href="https://www.warp.dev/open-source/open-factory-spec"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-url-warp-open-factory-spec</id>
+    <published>2026-12-10T18:16:59.000Z</published>
+    <updated>2026-12-11T05:06:51-07:00</updated>
+    <author><name>@warpdotdev</name></author>
+    <category term="edition-2026-12-11"/>
+    <summary>Warp&#x27;s open, MIT-licensed spec for defining software factories as code, announced by @warpdotdev and explained by Zach Lloyd.
+• Define your factory as code with the Open Factory Spec: Describe your software factory declaratively and keep it in version control: the Open Factory Spec (MIT license) is a factory.yaml plus supporting files that define agents (responsibilities, instructions, skills, model configs), workflows (how work moves between agents, humans and systems), automations (events, schedules, integrations), governance (permissions, execution environments, approval gates) and evaluation (how performance is measured, benchmarked and improved).
+• Agree on what a &#x27;software factory&#x27; means: Debates about software factories often talk past each other because people define the term differently. A useful definition: a set of agent definitions, blueprints, runners, evals and benchmarks that lets an engineering team scale its coding agents like production systems. (Source: https://www.warp.dev/open-source/open-factory-spec)</summary>
+  </entry>
+  <entry>
+    <title>Workflows › Writing &amp; docs: Is it ever okay to have AI write for you? (clip)</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2131086549848912022"/>
+    <link rel="related" href="https://x.com/dexhorthy/status/2131086549848912022"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2131086549848912022</id>
+    <published>2026-12-10T18:00:01.000Z</published>
+    <updated>2026-12-11T05:06:51-07:00</updated>
+    <author><name>@dexhorthy</name></author>
+    <category term="edition-2026-12-11"/>
+    <summary>53-second clip of @vaibcode and @aaronvi on AI-written posts and reputation (from the AI That Works writing episode family).
+• 0:24 Own the quality and strip the AI tells: Whether or not AI wrote it, you own the quality. Edit out recognizable AI tells (in the clip, short three-word phrases strung together with commas), because readers can tell you skipped the thinking and it lowers their view of the author. (Source: https://x.com/dexhorthy/status/2131086549848912022)</summary>
+  </entry>
+  <entry>
+    <title>Software factories › Architecture &amp; orchestration: Factory Blueprints: modeling the flow of work</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2131071541106647496"/>
+    <link rel="related" href="https://x.com/zachlloydtweets/status/2131071541106647496"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2131071541106647496</id>
+    <published>2026-12-10T17:00:23.000Z</published>
+    <updated>2026-12-11T05:06:51-07:00</updated>
+    <author><name>@zachlloydtweets</name></author>
+    <category term="edition-2026-12-11"/>
+    <summary>• Model the flow of work as semantic blueprints: Neither a rigid if-this-then-that graph nor pure dynamic orchestration works well for moving work through a factory. Define in code the stages (triage, spec, design, review), the rules for moving between them and explicit human gates, and write the rules as semantic rules an agent interprets, e.g. &quot;for large projects, always include a design phase&quot; or &quot;changes touching the database schema need an infra spec review&quot;. (Source: https://x.com/zachlloydtweets/status/2131071541106647496)</summary>
+  </entry>
   <entry>
     <title>Grok Bot › Shopping &amp; travel: Prompt suggestions in the keyboard</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2130744465354883106"/>
@@ -618,122 +751,5 @@
     <author><name>@Baconbrix</name></author>
     <category term="edition-2026-12-06"/>
     <summary>• Fewer bots doing more tasks saves usage: As of now, fewer bots each doing more tasks is better for your usage than many bots that each do a little. (Source: https://x.com/Baconbrix/status/2129368600234623367)</summary>
-  </entry>
-  <entry>
-    <title>Code quality › Review &amp; judgment: The no-slop values (AIE talk clip)</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2129327452774187357"/>
-    <link rel="related" href="https://x.com/dexhorthy/status/2129327452774187357"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2129327452774187357</id>
-    <published>2026-12-05T21:30:00.000Z</published>
-    <updated>2026-12-06T05:09:22-07:00</updated>
-    <author><name>@dexhorthy</name></author>
-    <category term="edition-2026-12-06"/>
-    <summary>99-second clip from Dex Horthy&#x27;s AI Engineer Code Summit talk (full talk: youtube.com/watch?v=-NFMsM2y0Vk) walking through the No Slop Manifesto (slopmanifesto.com) values: outcomes over outputs, understanding over speed, our own thinking over the model&#x27;s first draft, better work over easier work, improving the system over patching the output.
-• 0:13 Improve the system over patching the output: One of the no-slop values: improve the system rather than patching the output. Slop proliferates when we keep working around problems instead of solving them correctly, and it comes from tools that lean heavily toward adding rather than subtracting.
-• 0:30 Own AI output before you pass it on: Slop is when we put less effort into producing something than we ask the consumer to spend understanding it. Using AI doesn&#x27;t by itself make something slop; passing AI output along without taking responsibility for its quality or the reader&#x27;s experience does.
-• 0:55 Slop is asymmetric: A thousand-line PR or a ten-page doc now costs almost nothing to produce, but reviewing it costs as much as ever, and a swarm of agents can produce more in a day than a person can review.
-• 1:22 Slop compounds: The more slop sits in your knowledge base, chat and code, the more of it the next agent reads and copies, and the more slop flies around a team, the more people lose the will to fight it. (Source: https://x.com/dexhorthy/status/2129327452774187357)</summary>
-  </entry>
-  <entry>
-    <title>Grok Bot › Releases &amp; features: Switch accounts in the mobile app</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2129310162439799270"/>
-    <link rel="related" href="https://x.com/Baconbrix/status/2129310162439799270"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2129310162439799270</id>
-    <published>2026-12-05T20:21:18.000Z</published>
-    <updated>2026-12-06T05:09:22-07:00</updated>
-    <author><name>@Baconbrix</name></author>
-    <category term="edition-2026-12-06"/>
-    <summary>• Switch accounts in the mobile app: Grok Bot&#x27;s iOS and Android apps support multiple accounts: long-press the profile button, or tap it and open the account page, to switch accounts or add one. (Source: https://x.com/Baconbrix/status/2129310162439799270)</summary>
-  </entry>
-  <entry>
-    <title>Grok Bot › Directory &amp; templates: samwise, a codebase gardener bot</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2129302748898484386"/>
-    <link rel="related" href="https://x.com/poteto/status/2129302748898484386"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2129302748898484386</id>
-    <published>2026-12-05T19:51:50.000Z</published>
-    <updated>2026-12-06T05:09:22-07:00</updated>
-    <author><name>@poteto</name></author>
-    <category term="edition-2026-12-06"/>
-    <summary>• samwise: a codebase-gardener bot: Install @poteto&#x27;s samwise bot template (https://x.ai/bot/XVhPCRTLUKviN4Lr4-AlP). It sets you up with a regular routine that makes your codebase more deterministic, verifiable and token-efficient for agents, using pstack under the hood. It spots weeds in incoming PRs, or in a codebase you point it at, and turns every weed it pulls into a rule so it can&#x27;t grow back. (Source: https://x.com/poteto/status/2129302748898484386)</summary>
-  </entry>
-  <entry>
-    <title>Grok Bot › Releases &amp; features: Pick the Grok Bot widget, not the Grok one</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2129240939852140762"/>
-    <link rel="related" href="https://x.com/Baconbrix/status/2129240939852140762"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2129240939852140762</id>
-    <published>2026-12-05T15:46:14.000Z</published>
-    <updated>2026-12-06T05:09:22-07:00</updated>
-    <author><name>@Baconbrix</name></author>
-    <category term="edition-2026-12-06"/>
-    <summary>• Pick the Grok Bot widget, not the Grok one: There are separate widgets for the Grok app and the Grok Bot app. If tapping your widget opens Grok, switch to the Grok Bot widget so it launches the new app. (Source: https://x.com/Baconbrix/status/2129240939852140762)</summary>
-  </entry>
-  <entry>
-    <title>Grok Bot › Shopping &amp; travel: Book a seat from a photo</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2129060104440107167"/>
-    <link rel="related" href="https://x.com/Baconbrix/status/2129060104440107167"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2129060104440107167</id>
-    <published>2026-12-05T03:47:00Z</published>
-    <updated>2026-12-05T05:09:05-07:00</updated>
-    <author><name>@Baconbrix</name></author>
-    <category term="edition-2026-12-05"/>
-    <summary>• Book a seat from a photo: Snap a photo of a friend&#x27;s flight confirmation and ask Grok Bot to get you a seat next to them. In one shot it booked the seat and added his Known Traveler Number. (Source: https://x.com/Baconbrix/status/2129060104440107167)</summary>
-  </entry>
-  <entry>
-    <title>Testing &amp; verification › Property-based, fuzzing &amp; formal: Chaos LLM loops + property tests at scale</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2129006576908513451"/>
-    <link rel="related" href="https://x.com/GeoffreyHuntley/status/2129006576908513451"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2129006576908513451</id>
-    <published>2026-12-05T00:14:00Z</published>
-    <updated>2026-12-05T05:09:05-07:00</updated>
-    <author><name>@GeoffreyHuntley</name></author>
-    <category term="edition-2026-12-05"/>
-    <summary>• Chaos LLM loops + property tests at scale: Huntley&#x27;s netem + property-based-testing loop at scale: about $2k of chaos LLM loops with PBT turned up 51 real bugs in walgit (data quality and service availability) and patched them automatically. He&#x27;s calling it the &quot;pain box&quot; technique. (Source: https://x.com/GeoffreyHuntley/status/2129006576908513451)</summary>
-  </entry>
-  <entry>
-    <title>Grok Bot › Connectors &amp; apps: Eight Sleep connector for Grok Bot</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2128994233893970169"/>
-    <link rel="related" href="https://x.com/Baconbrix/status/2128994233893970169"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2128994233893970169</id>
-    <published>2026-12-04T23:25:00Z</published>
-    <updated>2026-12-05T05:09:05-07:00</updated>
-    <author><name>@Baconbrix</name></author>
-    <category term="edition-2026-12-05"/>
-    <summary>Baconbrix quoting @eightsleep&#x27;s 37-second promo (music only): ask Grok Bot about your sleep, cool or warm your Pod, and set alarms.
-• 0:12 Eight Sleep connector: Link an Eight Sleep Pod with the official connector (https://grok.com/marketplace/plugins/cursor/eight-sleep) to track recovery alongside Apple Health. Ask &quot;How was last night&#x27;s sleep?&quot;, &quot;Cool my Pod to -2&quot;, &quot;Set my alarm for 6:00 AM&quot; or &quot;Warm my side up a little&quot;. Needs a Pod and an active Autopilot membership. (Source: https://x.com/Baconbrix/status/2128994233893970169)</summary>
-  </entry>
-  <entry>
-    <title>Grok Bot › Shopping &amp; travel: Add to cart while shopping</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2128990838843986081"/>
-    <link rel="related" href="https://x.com/Baconbrix/status/2128990838843986081"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2128990838843986081</id>
-    <published>2026-12-04T23:12:00Z</published>
-    <updated>2026-12-05T05:09:05-07:00</updated>
-    <author><name>@Baconbrix</name></author>
-    <category term="edition-2026-12-05"/>
-    <summary>• 0:01 Add to cart while shopping: Product cards in Grok Bot shopping now have Add to cart (with a quantity picker and a cart icon) next to Buy now, so you can collect items before checking out. (Source: https://x.com/Baconbrix/status/2128990838843986081)</summary>
-  </entry>
-  <entry>
-    <title>Software factories › Concepts &amp; adoption: What a factory is</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2128981992230256796"/>
-    <link rel="related" href="https://x.com/zachlloydtweets/status/2128981992230256796"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2128981992230256796</id>
-    <published>2026-12-04T22:37:00Z</published>
-    <updated>2026-12-05T05:09:05-07:00</updated>
-    <author><name>@zachlloydtweets</name></author>
-    <category term="edition-2026-12-05"/>
-    <summary>• What a factory is: Think of a software factory as infrastructure teams use to codify, measure and iterate on their agent capabilities. Defined that way, it doesn&#x27;t conflict with human creativity or precision. (Source: https://x.com/zachlloydtweets/status/2128981992230256796)</summary>
-  </entry>
-  <entry>
-    <title>Grok Bot › Connectors &amp; apps: Grok Bot + Apple Health</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2128956002213224739"/>
-    <link rel="related" href="https://x.com/Baconbrix/status/2128956002213224739"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2128956002213224739</id>
-    <published>2026-12-04T20:53:00Z</published>
-    <updated>2026-12-05T05:09:05-07:00</updated>
-    <author><name>@Baconbrix</name></author>
-    <category term="edition-2026-12-05"/>
-    <summary>The Grok Bot iOS app can now read Apple Health data you allow. Includes Baconbrix&#x27;s replies on how permissions work.
-• Connect Apple Health on iOS: In the latest Grok Bot iOS app you can let Grok Bot analyze and monitor your Apple Health data: rich charts, recurring checkups and health suggestions. It reads only the Health data you allow, when you ask, and never changes it.
-• Health access grows with your questions: Grok Bot doesn&#x27;t ask for every Health category up front. When a question needs data outside what you&#x27;ve granted (e.g. sleep metrics), it asks in chat for just that kind of data. Your settings list what it has asked for so far. (Source: https://x.com/Baconbrix/status/2128956002213224739)</summary>
   </entry>
 </feed>
