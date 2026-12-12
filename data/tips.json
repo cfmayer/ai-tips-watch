@@ -6,7 +6,7 @@
   "scope_short": "Grok Bot, Cursor, agent skills, prompting and AI coding workflows",
   "scope_about": "Grok Bot and other AI tools (coding agents, Cursor, Claude Code, Codex, agent skills, prompting and workflows)"
  },
- "last_run": "2026-12-11T05:06:51-07:00",
+ "last_run": "2026-12-12T05:08:15-07:00",
  "window": {
   "start": "2026-11-12",
   "end": "2026-11-19"
@@ -219,6 +219,14 @@
    "window": "2026-12-10T12:06:00Z/2026-12-11T12:05:00Z",
    "tips_added": 26,
    "sources_added": 10,
+   "source_summaries_updated": 0
+  },
+  {
+   "at": "2026-12-12T05:08:15-07:00",
+   "edition": "2026-12-12",
+   "window": "2026-12-11T12:06:00Z/2026-12-12T12:05:00Z",
+   "tips_added": 25,
+   "sources_added": 8,
    "source_summaries_updated": 0
   }
  ],
@@ -10502,6 +10510,498 @@
    "credit": "Quoted by @owickstrom",
    "added_at": "2026-12-11T05:06:51-07:00",
    "edition": "2026-12-11"
+  },
+  {
+   "source_type": "post",
+   "date": "2026-12-11",
+   "source_id": "x-2131472263115350121",
+   "source_url": "https://x.com/ericzakariasson/status/2131472263115350121",
+   "author": "ericzakariasson",
+   "posted_at": "2026-12-11T19:32:43.000Z",
+   "id": "x-2131472263115350121-point-chat",
+   "topic": "Grok Bot",
+   "subcategory": "Releases & features",
+   "tags": [
+    "Point and Chat",
+    "macOS",
+    "1.11"
+   ],
+   "title": "Point and Chat on macOS",
+   "tip": "Grok Bot 1.11 adds Point and Chat on macOS: open it from the menu bar or its keyboard shortcut, point a Bot at anything on your screen, and ask or start work in context. Change the shortcut in Settings under \"Point and chat\".",
+   "credit": "Details from grok.com/product/bot/changelog and @ericzakariasson's reply https://x.com/ericzakariasson/status/2131457048369942936",
+   "added_at": "2026-12-12T05:08:15-07:00",
+   "edition": "2026-12-12"
+  },
+  {
+   "source_type": "post",
+   "date": "2026-12-11",
+   "source_id": "x-2131472263115350121",
+   "source_url": "https://x.com/ericzakariasson/status/2131472263115350121",
+   "author": "ericzakariasson",
+   "posted_at": "2026-12-11T19:32:43.000Z",
+   "id": "x-2131472263115350121-maps",
+   "topic": "Grok Bot",
+   "subcategory": "Links & docs",
+   "tags": [
+    "Pages",
+    "maps"
+   ],
+   "title": "Interactive maps in Pages",
+   "tip": "Pages can now include interactive street maps for places, spots and routes, so ask for a map when a Page covers a trip or a list of locations.",
+   "added_at": "2026-12-12T05:08:15-07:00",
+   "edition": "2026-12-12"
+  },
+  {
+   "source_type": "post",
+   "date": "2026-12-11",
+   "source_id": "x-2131472263115350121",
+   "source_url": "https://x.com/ericzakariasson/status/2131472263115350121",
+   "author": "ericzakariasson",
+   "posted_at": "2026-12-11T19:32:43.000Z",
+   "id": "x-2131472263115350121-auto-approve",
+   "topic": "Grok Bot",
+   "subcategory": "Shopping & travel",
+   "tags": [
+    "purchases",
+    "auto-approve"
+   ],
+   "title": "Toggle purchase auto-approve from chat",
+   "tip": "Ask a Bot in chat to turn purchase auto-approve on or off, or say \"pay now, auto approve\" to approve a single- or multi-item order on the spot.",
+   "added_at": "2026-12-12T05:08:15-07:00",
+   "edition": "2026-12-12"
+  },
+  {
+   "source_type": "post",
+   "date": "2026-12-11",
+   "source_id": "x-2131472263115350121",
+   "source_url": "https://x.com/ericzakariasson/status/2131472263115350121",
+   "author": "ericzakariasson",
+   "posted_at": "2026-12-11T19:32:43.000Z",
+   "id": "x-2131472263115350121-slides",
+   "topic": "Grok Bot",
+   "subcategory": "Links & docs",
+   "tags": [
+    "Google Slides",
+    "decks"
+   ],
+   "title": "Edit Google Slides decks in place",
+   "tip": "A Bot can edit a named Google Slides deck in place, duplicate slides, skip the outline for one- or two-slide edits, and style a new deck from a PDF, image, HTML or Google Slides reference.",
+   "added_at": "2026-12-12T05:08:15-07:00",
+   "edition": "2026-12-12"
+  },
+  {
+   "source_type": "post",
+   "date": "2026-12-11",
+   "source_id": "x-2131472263115350121",
+   "source_url": "https://x.com/ericzakariasson/status/2131472263115350121",
+   "author": "ericzakariasson",
+   "posted_at": "2026-12-11T19:32:43.000Z",
+   "id": "x-2131472263115350121-routine-connectors",
+   "topic": "Grok Bot",
+   "subcategory": "Automation & routines",
+   "tags": [
+    "routines",
+    "connectors"
+   ],
+   "title": "Routines check their connectors before saving",
+   "tip": "Before saving a routine, a Bot now checks which connectors it needs and asks you to connect missing ones; runs that need a Mac or phone app pause and explain why. \"Create a routine\" starts a guided setup.",
+   "added_at": "2026-12-12T05:08:15-07:00",
+   "edition": "2026-12-12"
+  },
+  {
+   "source_type": "post",
+   "date": "2026-12-11",
+   "source_id": "x-2131472263115350121",
+   "source_url": "https://x.com/ericzakariasson/status/2131472263115350121",
+   "author": "ericzakariasson",
+   "posted_at": "2026-12-11T19:32:43.000Z",
+   "id": "x-2131472263115350121-audit",
+   "topic": "Grok Bot",
+   "subcategory": "Teams & delegation",
+   "tags": [
+    "audit log",
+    "guardrails",
+    "hooks"
+   ],
+   "title": "Audit log shows guardrail and hook blocks",
+   "tip": "The team audit log now records when a guardrail or hook blocks or pauses an agent's action, so you can see where your guardrails fired.",
+   "added_at": "2026-12-12T05:08:15-07:00",
+   "edition": "2026-12-12"
+  },
+  {
+   "source_type": "video",
+   "date": "2026-12-11",
+   "source_id": "x-2131436802481467495",
+   "source_url": "https://x.com/bot/status/2131436802481467495",
+   "author": "bot",
+   "posted_at": "2026-12-11T17:31:00.000Z",
+   "id": "x-2131436802481467495-1",
+   "video_timestamp": "0:01",
+   "topic": "Grok Bot",
+   "subcategory": "Releases & features",
+   "tags": [
+    "Point and Chat",
+    "context"
+   ],
+   "title": "Point at the thing, then ask about it",
+   "tip": "Point the Bot cursor at a calendar event, a Slack message or a spreadsheet cell and ask a short question (\"what changed since last time?\", \"where are we on this fix?\", \"is this real?\"); the Bot answers from what you pointed at plus your connected sources, without you switching apps.",
+   "credit": "Also shared by @poteto and @Baconbrix",
+   "added_at": "2026-12-12T05:08:15-07:00",
+   "edition": "2026-12-12"
+  },
+  {
+   "source_type": "video",
+   "date": "2026-12-11",
+   "source_id": "x-2131436802481467495",
+   "source_url": "https://x.com/bot/status/2131436802481467495",
+   "author": "bot",
+   "posted_at": "2026-12-11T17:31:00.000Z",
+   "id": "x-2131436802481467495-21",
+   "video_timestamp": "0:21",
+   "topic": "Grok Bot",
+   "subcategory": "Releases & features",
+   "tags": [
+    "Point and Chat",
+    "actions"
+   ],
+   "title": "Point to act, or highlight to summarize",
+   "tip": "Point and Chat can take action too: point at a message asking for a dinner spot and say \"find a place and book it\". To work on a specific passage, highlight it first and point at the highlight (\"summarize this\").",
+   "added_at": "2026-12-12T05:08:15-07:00",
+   "edition": "2026-12-12"
+  },
+  {
+   "source_type": "video",
+   "date": "2026-12-11",
+   "source_id": "x-2131468743222182136",
+   "source_url": "https://x.com/Baconbrix/status/2131468743222182136",
+   "author": "Baconbrix",
+   "posted_at": "2026-12-11T19:18:43.000Z",
+   "id": "x-2131468743222182136-0",
+   "video_timestamp": "0:00",
+   "topic": "Mobile & app building",
+   "subcategory": "Cloud simulators",
+   "tags": [
+    "serve-sim",
+    "iOS simulator",
+    "Grok Build"
+   ],
+   "title": "Stream an iOS simulator into Grok Build",
+   "tip": "Run `npx serve-sim` to serve an iOS simulator (iPhone, iPad, Apple Watch) as a local web page and open it in Grok Build's (formerly Cursor) browser preview, so you can watch the agent's change land and try it, including multitouch gestures like pinch-to-zoom, next to the code.",
+   "added_at": "2026-12-12T05:08:15-07:00",
+   "edition": "2026-12-12"
+  },
+  {
+   "source_type": "video",
+   "date": "2026-12-11",
+   "source_id": "x-2131468743222182136",
+   "source_url": "https://x.com/Baconbrix/status/2131468743222182136",
+   "author": "Baconbrix",
+   "posted_at": "2026-12-11T19:18:43.000Z",
+   "id": "x-2131468743222182136-22",
+   "video_timestamp": "0:22",
+   "topic": "Workflows",
+   "subcategory": "Delegation & agent teams",
+   "tags": [
+    "queue",
+    "Grok Build"
+   ],
+   "title": "Queue follow-up prompts while the agent works",
+   "tip": "Don't wait for the agent to finish: type your next requests while it's working and they stack up in a Queued list it takes on in order.",
+   "added_at": "2026-12-12T05:08:15-07:00",
+   "edition": "2026-12-12"
+  },
+  {
+   "source_type": "video",
+   "date": "2026-12-11",
+   "source_id": "x-2131408666138144947",
+   "source_url": "https://x.com/Baconbrix/status/2131408666138144947",
+   "author": "Baconbrix",
+   "posted_at": "2026-12-11T15:20:00.000Z",
+   "id": "x-2131408666138144947-0",
+   "video_timestamp": "0:01",
+   "topic": "Grok Bot",
+   "subcategory": "Releases & features",
+   "tags": [
+    "iOS widget"
+   ],
+   "title": "Pin a home-screen widget to one bot",
+   "tip": "Pin a Grok Bot widget to a single bot: long-press the widget, tap Edit Widget, tap Bot and pick the bot. The widget then shows that bot's latest update and launches straight into it.",
+   "added_at": "2026-12-12T05:08:15-07:00",
+   "edition": "2026-12-12"
+  },
+  {
+   "source_type": "video",
+   "date": "2026-12-11",
+   "source_id": "x-2131448933326987379",
+   "source_url": "https://x.com/dexhorthy/status/2131448933326987379",
+   "author": "dexhorthy",
+   "posted_at": "2026-12-11T18:00:00.000Z",
+   "id": "x-2131448933326987379-0",
+   "video_timestamp": "0:00",
+   "topic": "Code quality",
+   "subcategory": "Anti-patterns & fixes",
+   "tags": [
+    "test coverage",
+    "tests"
+   ],
+   "title": "Don't chase 100% code coverage",
+   "tip": "100% coverage in a real production codebase is a smell. Coverage is a directional signal that you're thinking about testing, not proof of full testing; 60% or even 40% can be right depending on the codebase.",
+   "credit": "@vaibcode on AI That Works",
+   "added_at": "2026-12-12T05:08:15-07:00",
+   "edition": "2026-12-12"
+  },
+  {
+   "source_type": "post",
+   "date": "2026-12-11",
+   "source_id": "x-2131448933326987379",
+   "source_url": "https://x.com/dexhorthy/status/2131448933326987379",
+   "author": "dexhorthy",
+   "posted_at": "2026-12-11T18:00:00.000Z",
+   "id": "x-2131448933326987379-gardening",
+   "topic": "Workflows",
+   "subcategory": "Automation loops",
+   "tags": [
+    "gardening agent",
+    "tests",
+    "cleanup"
+   ],
+   "title": "Keep a gardening agent running",
+   "tip": "Keep a \"gardening\" agent running constantly that deletes unneeded tests and cleans up complex functions, instead of letting agent-written tests and code pile up.",
+   "added_at": "2026-12-12T05:08:15-07:00",
+   "edition": "2026-12-12"
+  },
+  {
+   "source_type": "video",
+   "date": "2026-12-11",
+   "source_id": "yt-u5QP7pgu1QY",
+   "author": "dexhorthy",
+   "posted_at": "2026-12-11T22:15:48.000Z",
+   "id": "yt-u5QP7pgu1QY-455",
+   "source_url": "https://www.youtube.com/watch?v=u5QP7pgu1QY&t=455",
+   "video_timestamp": "7:35",
+   "topic": "Testing & verification",
+   "subcategory": "Property-based, fuzzing & formal",
+   "tags": [
+    "property testing",
+    "Bombadil"
+   ],
+   "title": "Property tests find bugs you didn't think of",
+   "tip": "Example-based tests only catch the bugs you anticipated. For UIs, state what should always be true and let a property tester like Bombadil click around with deterministic algorithms (no LLM), then shrink any failure to the smallest repro.",
+   "added_at": "2026-12-12T05:08:15-07:00",
+   "edition": "2026-12-12"
+  },
+  {
+   "source_type": "video",
+   "date": "2026-12-11",
+   "source_id": "yt-u5QP7pgu1QY",
+   "author": "dexhorthy",
+   "posted_at": "2026-12-11T22:15:48.000Z",
+   "id": "yt-u5QP7pgu1QY-920",
+   "source_url": "https://www.youtube.com/watch?v=u5QP7pgu1QY&t=920",
+   "video_timestamp": "15:20",
+   "topic": "Testing & verification",
+   "subcategory": "Property-based, fuzzing & formal",
+   "tags": [
+    "agentic browser testing",
+    "random walks"
+   ],
+   "title": "Weighted random walks beat LLM clicking",
+   "tip": "LLM-driven browser testing is slow and unpredictable. Random walks beat LLMs at picking the next UI action, and targeted walks beat random ones: weight the available actions (links, form fields, submit) so exploration reaches deeper states.",
+   "added_at": "2026-12-12T05:08:15-07:00",
+   "edition": "2026-12-12"
+  },
+  {
+   "source_type": "video",
+   "date": "2026-12-11",
+   "source_id": "yt-u5QP7pgu1QY",
+   "author": "dexhorthy",
+   "posted_at": "2026-12-11T22:15:48.000Z",
+   "id": "yt-u5QP7pgu1QY-2390",
+   "source_url": "https://www.youtube.com/watch?v=u5QP7pgu1QY&t=2390",
+   "video_timestamp": "39:50",
+   "topic": "Testing & verification",
+   "subcategory": "Property-based, fuzzing & formal",
+   "tags": [
+    "temporal properties",
+    "invariants"
+   ],
+   "title": "Write UI properties as invariants and timed rules",
+   "tip": "Good UI properties are simple invariants (e.g. the page never has broken images) and temporal rules (after a button click, a loading state eventually appears within about a second). Write custom extractors for app-specific state like a loading class.",
+   "added_at": "2026-12-12T05:08:15-07:00",
+   "edition": "2026-12-12"
+  },
+  {
+   "source_type": "video",
+   "date": "2026-12-11",
+   "source_id": "yt-u5QP7pgu1QY",
+   "author": "dexhorthy",
+   "posted_at": "2026-12-11T22:15:48.000Z",
+   "id": "yt-u5QP7pgu1QY-3135",
+   "source_url": "https://www.youtube.com/watch?v=u5QP7pgu1QY&t=3135",
+   "video_timestamp": "52:15",
+   "topic": "Testing & verification",
+   "subcategory": "Property-based, fuzzing & formal",
+   "tags": [
+    "traces",
+    "debugging"
+   ],
+   "title": "Debug failures by stepping through the trace",
+   "tip": "When a property fails, open the recorded trace in Bombadil's inspector and step through each action with the page state before and after, instead of trying to reproduce the bug by hand.",
+   "added_at": "2026-12-12T05:08:15-07:00",
+   "edition": "2026-12-12"
+  },
+  {
+   "source_type": "article",
+   "date": "2026-12-11",
+   "source_id": "x-2131448019023520018",
+   "source_url": "https://x.com/__ruiters/status/2131448019023520018",
+   "author": "__ruiters",
+   "posted_at": "2026-12-11T17:40:00.000Z",
+   "id": "x-2131448019023520018-just-ask",
+   "topic": "Workflows",
+   "subcategory": "Delegation & agent teams",
+   "tags": [
+    "delegation",
+    "calibration"
+   ],
+   "title": "Ask the agent first, even for small things",
+   "tip": "Default to asking the agent, even for chores like starting the dev server or grepping logs. You don't have to use the answer, but every ask is a data point on what the model can do, and your mental model of its limits goes stale every month or two.",
+   "credit": "Shared by @dexhorthy",
+   "added_at": "2026-12-12T05:08:15-07:00",
+   "edition": "2026-12-12"
+  },
+  {
+   "source_type": "article",
+   "date": "2026-12-11",
+   "source_id": "x-2131448019023520018",
+   "source_url": "https://x.com/__ruiters/status/2131448019023520018",
+   "author": "__ruiters",
+   "posted_at": "2026-12-11T17:40:00.000Z",
+   "id": "x-2131448019023520018-harder",
+   "topic": "Workflows",
+   "subcategory": "Planning & process",
+   "tags": [
+    "calibration",
+    "stretch projects"
+   ],
+   "title": "Give agents a goal harder than you think they can do",
+   "tip": "To find a model's limits, hand it a project more complex than you think it can manage; you don't know where the boundaries are until you hit them, and it calibrates how much upfront work your real tasks need.",
+   "added_at": "2026-12-12T05:08:15-07:00",
+   "edition": "2026-12-12"
+  },
+  {
+   "source_type": "article",
+   "date": "2026-12-11",
+   "source_id": "x-2131448019023520018",
+   "source_url": "https://x.com/__ruiters/status/2131448019023520018",
+   "author": "__ruiters",
+   "posted_at": "2026-12-11T17:40:00.000Z",
+   "id": "x-2131448019023520018-interview",
+   "topic": "Prompting",
+   "subcategory": "Steering & context",
+   "tags": [
+    "alignment",
+    "interview"
+   ],
+   "title": "Have the agent interview you about the problem",
+   "tip": "Before spending tokens on a build, ask the agent to interview you about the problem you're solving (not the solution). The more you align up front, the better the result.",
+   "added_at": "2026-12-12T05:08:15-07:00",
+   "edition": "2026-12-12"
+  },
+  {
+   "source_type": "article",
+   "date": "2026-12-11",
+   "source_id": "x-2131448019023520018",
+   "source_url": "https://x.com/__ruiters/status/2131448019023520018",
+   "author": "__ruiters",
+   "posted_at": "2026-12-11T17:40:00.000Z",
+   "id": "x-2131448019023520018-feedback-loops",
+   "topic": "Workflows",
+   "subcategory": "Automation loops",
+   "tags": [
+    "feedback loops",
+    "lintmaxxing"
+   ],
+   "title": "Ask what feedback loop would have caught it",
+   "tip": "At every layer, ask what feedback loop could have caught a problem before it happened: turn PR comments into linters, run a cron job that analyzes agent traces, or a daily job that reads error logs and puts up fixes.",
+   "added_at": "2026-12-12T05:08:15-07:00",
+   "edition": "2026-12-12"
+  },
+  {
+   "source_type": "article",
+   "date": "2026-12-11",
+   "source_id": "x-2131448019023520018",
+   "source_url": "https://x.com/__ruiters/status/2131448019023520018",
+   "author": "__ruiters",
+   "posted_at": "2026-12-11T17:40:00.000Z",
+   "id": "x-2131448019023520018-submit-feedback",
+   "topic": "Workflows",
+   "subcategory": "Automation loops",
+   "tags": [
+    "MCP",
+    "user feedback"
+   ],
+   "title": "Ship a submit_feedback tool in your product",
+   "tip": "Make feedback effortless for users and their agents by adding a `submit_feedback` MCP/agent tool to your product, then fold that feedback in every day.",
+   "added_at": "2026-12-12T05:08:15-07:00",
+   "edition": "2026-12-12"
+  },
+  {
+   "source_type": "article",
+   "date": "2026-12-11",
+   "source_id": "x-2131448019023520018",
+   "source_url": "https://x.com/__ruiters/status/2131448019023520018",
+   "author": "__ruiters",
+   "posted_at": "2026-12-11T17:40:00.000Z",
+   "id": "x-2131448019023520018-security",
+   "topic": "Code quality",
+   "subcategory": "Safety & robustness",
+   "tags": [
+    "security review"
+   ],
+   "title": "Always ask the agent for a security review",
+   "tip": "If a project is exposed to the internet, always ask the agent for a security review; one quick security prompt can have a big impact.",
+   "added_at": "2026-12-12T05:08:15-07:00",
+   "edition": "2026-12-12"
+  },
+  {
+   "source_type": "post",
+   "date": "2026-12-11",
+   "source_id": "x-2131383021169426683",
+   "source_url": "https://x.com/ccheever/status/2131384637985525833",
+   "author": "ccheever",
+   "posted_at": "2026-12-11T13:44:31.000Z",
+   "id": "x-2131383021169426683-capsec",
+   "topic": "Code quality",
+   "subcategory": "Safety & robustness",
+   "tags": [
+    "capability security",
+    "supply chain",
+    "Socket"
+   ],
+   "title": "Let agents author per-package capability grants",
+   "tip": "Per-package capability security used to be too tedious to author; now your agent can write the grants, so a compromised dependency can't read env vars or open network connections it was never granted. Also scan dependencies for malware with Socket.",
+   "added_at": "2026-12-12T05:08:15-07:00",
+   "edition": "2026-12-12"
+  },
+  {
+   "source_type": "post",
+   "date": "2026-12-11",
+   "source_id": "x-2131383021169426683",
+   "source_url": "https://x.com/ccheever/status/2131384889966751998",
+   "author": "ccheever",
+   "posted_at": "2026-12-11T13:45:00.000Z",
+   "id": "x-2131383021169426683-agent-runtime",
+   "topic": "Agent skills & setup",
+   "subcategory": "Harnesses & tools",
+   "tags": [
+    "Ibex",
+    "deterministic replay"
+   ],
+   "title": "Give agents debugging output they can use",
+   "tip": "Runtimes built for agents swap human tools like DevTools for JSON output, TS stack traces, deterministic replay (pinned clock and RNG), heap checkpoints with rollback, and deterministic \"fuel\" instead of timeouts, as in @ccheever's Ibex TypeScript VM.",
+   "added_at": "2026-12-12T05:08:15-07:00",
+   "edition": "2026-12-12"
   }
  ],
  "sources": [
@@ -13523,6 +14023,108 @@
    "summary": "10-second demo of Bombadil rapidly fuzzing the same terminal app on macOS and iOS through external drivers (2x speed).",
    "added_at": "2026-12-11T05:06:51-07:00",
    "edition": "2026-12-11"
+  },
+  {
+   "id": "x-2131472263115350121",
+   "type": "post",
+   "title": "Grok Bot 1.11: Point and Chat, Pages maps and more",
+   "author": "ericzakariasson",
+   "url": "https://x.com/ericzakariasson/status/2131472263115350121",
+   "date": "2026-12-11",
+   "summary": "@ericzakariasson's ship list (point and chat, interactive maps in Pages, camera card scanning, $0 card-hold bookings, roomier settings, check-in preferences, cross-team bot sharing); details from the 1.11.1 changelog.",
+   "added_at": "2026-12-12T05:08:15-07:00",
+   "edition": "2026-12-12"
+  },
+  {
+   "id": "x-2131436802481467495",
+   "type": "video",
+   "title": "Point Grok Bot at anything on your screen",
+   "author": "bot",
+   "url": "https://x.com/bot/status/2131436802481467495",
+   "date": "2026-12-11",
+   "duration_s": 45,
+   "summary_status": "done",
+   "has_local_copy": true,
+   "summary": "45-second Point and Chat promo (quoted by @poteto and @Baconbrix): pointing the Bot cursor at a Calendar event, a Slack message, a Sheets cell, an iMessage and a highlighted Notion paragraph, then asking about it in place.",
+   "added_at": "2026-12-12T05:08:15-07:00",
+   "edition": "2026-12-12"
+  },
+  {
+   "id": "x-2131468743222182136",
+   "type": "video",
+   "title": "iOS simulators in Grok Build with npx serve-sim",
+   "author": "Baconbrix",
+   "url": "https://x.com/Baconbrix/status/2131468743222182136",
+   "date": "2026-12-11",
+   "duration_s": 30,
+   "summary_status": "done",
+   "has_local_copy": true,
+   "summary": "30-second screen recording: an iOS simulator served by serve-sim runs in Grok Build's browser preview while the agent adds pinch-to-zoom to an Expo app and queued prompts wait their turn.",
+   "added_at": "2026-12-12T05:08:15-07:00",
+   "edition": "2026-12-12"
+  },
+  {
+   "id": "x-2131408666138144947",
+   "type": "video",
+   "title": "Pin Grok Bot widgets to one bot",
+   "author": "Baconbrix",
+   "url": "https://x.com/Baconbrix/status/2131408666138144947",
+   "date": "2026-12-11",
+   "duration_s": 8,
+   "summary_status": "done",
+   "has_local_copy": true,
+   "added_at": "2026-12-12T05:08:15-07:00",
+   "edition": "2026-12-12"
+  },
+  {
+   "id": "x-2131448933326987379",
+   "type": "video",
+   "title": "Is 100% code coverage even necessary?",
+   "author": "dexhorthy",
+   "url": "https://x.com/dexhorthy/status/2131448933326987379",
+   "date": "2026-12-11",
+   "duration_s": 22,
+   "summary_status": "done",
+   "has_local_copy": true,
+   "summary": "22-second AI That Works clip with @vaibcode on code coverage, plus Dex's note on running a gardening agent. Full episode: yt-pg9lbGDUZUs.",
+   "added_at": "2026-12-12T05:08:15-07:00",
+   "edition": "2026-12-12"
+  },
+  {
+   "id": "yt-u5QP7pgu1QY",
+   "type": "video",
+   "title": "Property testing for UIs with Bombadil (AI That Works)",
+   "author": "dexhorthy",
+   "url": "https://www.youtube.com/watch?v=u5QP7pgu1QY",
+   "posted_in": "https://x.com/dexhorthy/status/2131513305072341432",
+   "date": "2026-12-11",
+   "duration_s": 3895,
+   "summary_status": "done",
+   "has_local_copy": true,
+   "summary": "65-minute livestream: @dexhorthy and @vaibcode with @owickstrom (Antithesis) on why example-based and LLM-driven UI tests fall short, how property testing explores a UI with weighted random walks, writing invariant and temporal properties, and inspecting failure traces in Bombadil.",
+   "added_at": "2026-12-12T05:08:15-07:00",
+   "edition": "2026-12-12"
+  },
+  {
+   "id": "x-2131448019023520018",
+   "type": "article",
+   "title": "Learning by pushing frontier models to their limits",
+   "author": "__ruiters",
+   "url": "https://x.com/__ruiters/status/2131448019023520018",
+   "date": "2026-12-11",
+   "summary": "X article by @__ruiters, shared by @dexhorthy as a \"high taste, hand written, low slop guide for folks building w/ AI\": just send it, pick harder goals, align up front, build feedback loops, ask for security reviews.",
+   "added_at": "2026-12-12T05:08:15-07:00",
+   "edition": "2026-12-12"
+  },
+  {
+   "id": "x-2131383021169426683",
+   "type": "thread",
+   "title": "Ibex: a JIT-less TypeScript VM that pairs with Rust",
+   "author": "ccheever",
+   "url": "https://x.com/ccheever/status/2131383021169426683",
+   "date": "2026-12-11",
+   "added_at": "2026-12-12T05:08:15-07:00",
+   "edition": "2026-12-12"
   }
  ],
  "schema_version": 2

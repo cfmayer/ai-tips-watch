@@ -5,8 +5,119 @@
   <link rel="self" type="application/atom+xml" href="https://cfmayer.github.io/ai-tips-watch/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/"/>
   <id>https://cfmayer.github.io/ai-tips-watch/</id>
-  <updated>2026-12-11T05:06:51-07:00</updated>
+  <updated>2026-12-12T05:08:15-07:00</updated>
   <author><name>Grok Bot Tips Watch</name></author>
+  <entry>
+    <title>Testing &amp; verification › Property-based, fuzzing &amp; formal: Property testing for UIs with Bombadil (AI That Works)</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-yt-u5QP7pgu1QY"/>
+    <link rel="related" href="https://www.youtube.com/watch?v=u5QP7pgu1QY"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-yt-u5QP7pgu1QY</id>
+    <published>2026-12-11T22:15:48.000Z</published>
+    <updated>2026-12-12T05:08:15-07:00</updated>
+    <author><name>@dexhorthy</name></author>
+    <category term="edition-2026-12-12"/>
+    <summary>65-minute livestream: @dexhorthy and @vaibcode with @owickstrom (Antithesis) on why example-based and LLM-driven UI tests fall short, how property testing explores a UI with weighted random walks, writing invariant and temporal properties, and inspecting failure traces in Bombadil.
+• 7:35 Property tests find bugs you didn&#x27;t think of: Example-based tests only catch the bugs you anticipated. For UIs, state what should always be true and let a property tester like Bombadil click around with deterministic algorithms (no LLM), then shrink any failure to the smallest repro.
+• 15:20 Weighted random walks beat LLM clicking: LLM-driven browser testing is slow and unpredictable. Random walks beat LLMs at picking the next UI action, and targeted walks beat random ones: weight the available actions (links, form fields, submit) so exploration reaches deeper states.
+• 39:50 Write UI properties as invariants and timed rules: Good UI properties are simple invariants (e.g. the page never has broken images) and temporal rules (after a button click, a loading state eventually appears within about a second). Write custom extractors for app-specific state like a loading class.
+• 52:15 Debug failures by stepping through the trace: When a property fails, open the recorded trace in Bombadil&#x27;s inspector and step through each action with the page state before and after, instead of trying to reproduce the bug by hand. (Source: https://www.youtube.com/watch?v=u5QP7pgu1QY)</summary>
+  </entry>
+  <entry>
+    <title>Grok Bot › Links &amp; docs: Grok Bot 1.11: Point and Chat, Pages maps and more</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2131472263115350121"/>
+    <link rel="related" href="https://x.com/ericzakariasson/status/2131472263115350121"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2131472263115350121</id>
+    <published>2026-12-11T19:32:43.000Z</published>
+    <updated>2026-12-12T05:08:15-07:00</updated>
+    <author><name>@ericzakariasson</name></author>
+    <category term="edition-2026-12-12"/>
+    <summary>@ericzakariasson&#x27;s ship list (point and chat, interactive maps in Pages, camera card scanning, $0 card-hold bookings, roomier settings, check-in preferences, cross-team bot sharing); details from the 1.11.1 changelog.
+• Point and Chat on macOS: Grok Bot 1.11 adds Point and Chat on macOS: open it from the menu bar or its keyboard shortcut, point a Bot at anything on your screen, and ask or start work in context. Change the shortcut in Settings under &quot;Point and chat&quot;.
+• Interactive maps in Pages: Pages can now include interactive street maps for places, spots and routes, so ask for a map when a Page covers a trip or a list of locations.
+• Toggle purchase auto-approve from chat: Ask a Bot in chat to turn purchase auto-approve on or off, or say &quot;pay now, auto approve&quot; to approve a single- or multi-item order on the spot.
+• Edit Google Slides decks in place: A Bot can edit a named Google Slides deck in place, duplicate slides, skip the outline for one- or two-slide edits, and style a new deck from a PDF, image, HTML or Google Slides reference.
+• Routines check their connectors before saving: Before saving a routine, a Bot now checks which connectors it needs and asks you to connect missing ones; runs that need a Mac or phone app pause and explain why. &quot;Create a routine&quot; starts a guided setup.
+• Audit log shows guardrail and hook blocks: The team audit log now records when a guardrail or hook blocks or pauses an agent&#x27;s action, so you can see where your guardrails fired. (Source: https://x.com/ericzakariasson/status/2131472263115350121)</summary>
+  </entry>
+  <entry>
+    <title>Mobile &amp; app building › Cloud simulators: iOS simulators in Grok Build with npx serve-sim</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2131468743222182136"/>
+    <link rel="related" href="https://x.com/Baconbrix/status/2131468743222182136"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2131468743222182136</id>
+    <published>2026-12-11T19:18:43.000Z</published>
+    <updated>2026-12-12T05:08:15-07:00</updated>
+    <author><name>@Baconbrix</name></author>
+    <category term="edition-2026-12-12"/>
+    <summary>30-second screen recording: an iOS simulator served by serve-sim runs in Grok Build&#x27;s browser preview while the agent adds pinch-to-zoom to an Expo app and queued prompts wait their turn.
+• 0:00 Stream an iOS simulator into Grok Build: Run `npx serve-sim` to serve an iOS simulator (iPhone, iPad, Apple Watch) as a local web page and open it in Grok Build&#x27;s (formerly Cursor) browser preview, so you can watch the agent&#x27;s change land and try it, including multitouch gestures like pinch-to-zoom, next to the code.
+• 0:22 Queue follow-up prompts while the agent works: Don&#x27;t wait for the agent to finish: type your next requests while it&#x27;s working and they stack up in a Queued list it takes on in order. (Source: https://x.com/Baconbrix/status/2131468743222182136)</summary>
+  </entry>
+  <entry>
+    <title>Workflows › Automation loops: Is 100% code coverage even necessary?</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2131448933326987379"/>
+    <link rel="related" href="https://x.com/dexhorthy/status/2131448933326987379"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2131448933326987379</id>
+    <published>2026-12-11T18:00:00.000Z</published>
+    <updated>2026-12-12T05:08:15-07:00</updated>
+    <author><name>@dexhorthy</name></author>
+    <category term="edition-2026-12-12"/>
+    <summary>22-second AI That Works clip with @vaibcode on code coverage, plus Dex&#x27;s note on running a gardening agent. Full episode: yt-pg9lbGDUZUs.
+• Keep a gardening agent running: Keep a &quot;gardening&quot; agent running constantly that deletes unneeded tests and cleans up complex functions, instead of letting agent-written tests and code pile up.
+• 0:00 Don&#x27;t chase 100% code coverage: 100% coverage in a real production codebase is a smell. Coverage is a directional signal that you&#x27;re thinking about testing, not proof of full testing; 60% or even 40% can be right depending on the codebase. (Source: https://x.com/dexhorthy/status/2131448933326987379)</summary>
+  </entry>
+  <entry>
+    <title>Workflows › Automation loops: Learning by pushing frontier models to their limits</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2131448019023520018"/>
+    <link rel="related" href="https://x.com/__ruiters/status/2131448019023520018"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2131448019023520018</id>
+    <published>2026-12-11T17:40:00.000Z</published>
+    <updated>2026-12-12T05:08:15-07:00</updated>
+    <author><name>@__ruiters</name></author>
+    <category term="edition-2026-12-12"/>
+    <summary>X article by @__ruiters, shared by @dexhorthy as a &quot;high taste, hand written, low slop guide for folks building w/ AI&quot;: just send it, pick harder goals, align up front, build feedback loops, ask for security reviews.
+• Ask the agent first, even for small things: Default to asking the agent, even for chores like starting the dev server or grepping logs. You don&#x27;t have to use the answer, but every ask is a data point on what the model can do, and your mental model of its limits goes stale every month or two.
+• Give agents a goal harder than you think they can do: To find a model&#x27;s limits, hand it a project more complex than you think it can manage; you don&#x27;t know where the boundaries are until you hit them, and it calibrates how much upfront work your real tasks need.
+• Have the agent interview you about the problem: Before spending tokens on a build, ask the agent to interview you about the problem you&#x27;re solving (not the solution). The more you align up front, the better the result.
+• Ask what feedback loop would have caught it: At every layer, ask what feedback loop could have caught a problem before it happened: turn PR comments into linters, run a cron job that analyzes agent traces, or a daily job that reads error logs and puts up fixes.
+• Ship a submit_feedback tool in your product: Make feedback effortless for users and their agents by adding a `submit_feedback` MCP/agent tool to your product, then fold that feedback in every day.
+• Always ask the agent for a security review: If a project is exposed to the internet, always ask the agent for a security review; one quick security prompt can have a big impact. (Source: https://x.com/__ruiters/status/2131448019023520018)</summary>
+  </entry>
+  <entry>
+    <title>Grok Bot › Releases &amp; features: Point Grok Bot at anything on your screen</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2131436802481467495"/>
+    <link rel="related" href="https://x.com/bot/status/2131436802481467495"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2131436802481467495</id>
+    <published>2026-12-11T17:31:00.000Z</published>
+    <updated>2026-12-12T05:08:15-07:00</updated>
+    <author><name>@bot</name></author>
+    <category term="edition-2026-12-12"/>
+    <summary>45-second Point and Chat promo (quoted by @poteto and @Baconbrix): pointing the Bot cursor at a Calendar event, a Slack message, a Sheets cell, an iMessage and a highlighted Notion paragraph, then asking about it in place.
+• 0:01 Point at the thing, then ask about it: Point the Bot cursor at a calendar event, a Slack message or a spreadsheet cell and ask a short question (&quot;what changed since last time?&quot;, &quot;where are we on this fix?&quot;, &quot;is this real?&quot;); the Bot answers from what you pointed at plus your connected sources, without you switching apps.
+• 0:21 Point to act, or highlight to summarize: Point and Chat can take action too: point at a message asking for a dinner spot and say &quot;find a place and book it&quot;. To work on a specific passage, highlight it first and point at the highlight (&quot;summarize this&quot;). (Source: https://x.com/bot/status/2131436802481467495)</summary>
+  </entry>
+  <entry>
+    <title>Grok Bot › Releases &amp; features: Pin Grok Bot widgets to one bot</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2131408666138144947"/>
+    <link rel="related" href="https://x.com/Baconbrix/status/2131408666138144947"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2131408666138144947</id>
+    <published>2026-12-11T15:20:00.000Z</published>
+    <updated>2026-12-12T05:08:15-07:00</updated>
+    <author><name>@Baconbrix</name></author>
+    <category term="edition-2026-12-12"/>
+    <summary>• 0:01 Pin a home-screen widget to one bot: Pin a Grok Bot widget to a single bot: long-press the widget, tap Edit Widget, tap Bot and pick the bot. The widget then shows that bot&#x27;s latest update and launches straight into it. (Source: https://x.com/Baconbrix/status/2131408666138144947)</summary>
+  </entry>
+  <entry>
+    <title>Code quality › Safety &amp; robustness: Ibex: a JIT-less TypeScript VM that pairs with Rust</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2131383021169426683"/>
+    <link rel="related" href="https://x.com/ccheever/status/2131383021169426683"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2131383021169426683</id>
+    <published>2026-12-11T13:44:31.000Z</published>
+    <updated>2026-12-12T05:08:15-07:00</updated>
+    <author><name>@ccheever</name></author>
+    <category term="edition-2026-12-12"/>
+    <summary>• Let agents author per-package capability grants: Per-package capability security used to be too tedious to author; now your agent can write the grants, so a compromised dependency can&#x27;t read env vars or open network connections it was never granted. Also scan dependencies for malware with Socket.
+• Give agents debugging output they can use: Runtimes built for agents swap human tools like DevTools for JSON output, TS stack traces, deterministic replay (pinned clock and RNG), heap checkpoints with rollback, and deterministic &quot;fuel&quot; instead of timeouts, as in @ccheever&#x27;s Ibex TypeScript VM. (Source: https://x.com/ccheever/status/2131383021169426683)</summary>
+  </entry>
   <entry>
     <title>Workflows › Planning &amp; process: TigerStyle! (Or How To Design Safer Systems in Less Time) — Joran Dirk Greef</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-yt-w3WYdYyjek4"/>
@@ -655,101 +766,5 @@
     <author><name>@poteto</name></author>
     <category term="edition-2026-12-07"/>
     <summary>• Eval whether ADRs help or hurt your agents: Don&#x27;t assume ADRs help: run evals to check whether they help or hurt your agents. @poteto argues most unstructured text in a codebase is a liability that can hurt model performance, and it&#x27;s better to make decisions obvious in code. (Source: https://x.com/poteto/status/2129636897622516071)</summary>
-  </entry>
-  <entry>
-    <title>Software factories › Concepts &amp; adoption: Let the codebase govern itself instead of a central workflow</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2129624509712138361"/>
-    <link rel="related" href="https://x.com/poteto/status/2129624509712138361"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2129624509712138361</id>
-    <published>2026-12-06T17:10:24.000Z</published>
-    <updated>2026-12-07T05:07:49-07:00</updated>
-    <author><name>@poteto</name></author>
-    <category term="edition-2026-12-07"/>
-    <summary>• Let the codebase govern itself instead of a central workflow: Invest in your codebase, static analysis and verification so your code and workflows govern themselves. @poteto would rather have a small team of strong engineers than a large one forced into a centralized workflow defined by management: engineers don&#x27;t want a centralized factory, CTOs do. (Source: https://x.com/poteto/status/2129624509712138361)</summary>
-  </entry>
-  <entry>
-    <title>Agent skills &amp; setup › Skill packs &amp; updates: pstack is meant to disappear</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2129623012693725272"/>
-    <link rel="related" href="https://x.com/poteto/status/2129623012693725272"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2129623012693725272</id>
-    <published>2026-12-06T17:04:27.000Z</published>
-    <updated>2026-12-07T05:07:49-07:00</updated>
-    <author><name>@poteto</name></author>
-    <category term="edition-2026-12-07"/>
-    <summary>• pstack is meant to disappear: @poteto calls pstack a disappearing plugin: think of it as a temporary patch that will shrink until nothing is left, as models start doing these things on their own. (Source: https://x.com/poteto/status/2129623012693725272)</summary>
-  </entry>
-  <entry>
-    <title>Prompting › Prompt templates: Ask your assistant what it could teach you</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2129547403154084008"/>
-    <link rel="related" href="https://x.com/jkup/status/2129547403154084008"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2129547403154084008</id>
-    <published>2026-12-06T12:04:00.000Z</published>
-    <updated>2026-12-06T05:09:22-07:00</updated>
-    <author><name>@jkup</name></author>
-    <category term="edition-2026-12-06"/>
-    <summary>• Ask your assistant what it could teach you: A fun prompt for a walk: &quot;Let&#x27;s switch gears. Based on everything we&#x27;ve talked about in the past, what&#x27;s something you think I&#x27;d find interesting that you could teach me about today?&quot; (Source: https://x.com/jkup/status/2129547403154084008)</summary>
-  </entry>
-  <entry>
-    <title>Agent skills &amp; setup › Skill packs &amp; updates: extract-taste skill demo</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2129499522242146793"/>
-    <link rel="related" href="https://x.com/poteto/status/2129499522242146793"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2129499522242146793</id>
-    <published>2026-12-06T08:53:44.000Z</published>
-    <updated>2026-12-06T05:09:22-07:00</updated>
-    <author><name>@poteto</name></author>
-    <category term="edition-2026-12-06"/>
-    <summary>@poteto quoting @Ibelick&#x27;s new extract-taste skill. The 18-second silent demo pans an infinite canvas of generated design cards for three references (a foldable phone product page, a dark developer-tool site, an album cover): palettes, fonts, type scales, a working finish picker, buttons with hover states, and an API-key dialog in the same style.
-• extract-taste: recreate a design language from any visual: The extract-taste skill takes a visual reference (a website, an album cover, anything visual) and recreates its design language on a canvas: typography, components, layouts and motion. In the demo it produces cards for the palette, fonts and type scale, buttons in every state, and a mock app dialog in the same style. (Source: https://x.com/poteto/status/2129499522242146793)</summary>
-  </entry>
-  <entry>
-    <title>Code quality › Lint rules &amp; bans: Deterministic guardrails cost fewer tokens than rules and skills</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2129498256610832769"/>
-    <link rel="related" href="https://x.com/poteto/status/2129498256610832769"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2129498256610832769</id>
-    <published>2026-12-06T08:48:43.000Z</published>
-    <updated>2026-12-06T05:09:22-07:00</updated>
-    <author><name>@poteto</name></author>
-    <category term="edition-2026-12-06"/>
-    <summary>• Deterministic guardrails cost fewer tokens than rules and skills: Making constraints and guardrails deterministic is a great way to save tokens: it&#x27;s far cheaper than piling on rules and skills for the agent to read. (Source: https://x.com/poteto/status/2129498256610832769)</summary>
-  </entry>
-  <entry>
-    <title>Models &amp; evaluation › Model picks: sol-6.2 vs opus-5.5 on reading the high-level goal</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2129455725663629410"/>
-    <link rel="related" href="https://x.com/dexhorthy/status/2129455725663629410"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2129455725663629410</id>
-    <published>2026-12-06T05:59:43.000Z</published>
-    <updated>2026-12-06T05:09:22-07:00</updated>
-    <author><name>@dexhorthy</name></author>
-    <category term="edition-2026-12-06"/>
-    <summary>• Switch models when one reads you too literally: If a model takes everything too literally and misses the high-level goal, try another. Dex found sol-6.2 did this after he&#x27;d got used to opus-5.5, and in a follow-up confirmed neon does read between the lines. (Source: https://x.com/dexhorthy/status/2129455725663629410)</summary>
-  </entry>
-  <entry>
-    <title>Grok Bot › Automation &amp; routines: Automate Anything with Grok Bot</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2123159537016533493"/>
-    <link rel="related" href="https://x.com/poteto/status/2123159537016533493"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2123159537016533493</id>
-    <published>2026-11-18T21:00:54.678000Z</published>
-    <updated>2026-12-06T05:09:22-07:00</updated>
-    <author><name>@poteto</name></author>
-    <category term="edition-2026-11-19"/>
-    <summary>How Lauren approaches automation: define the goal, describe the process, teach your judgment, give the bot feedback loops, and run it on routines. A reply adds the Dr Eggbot v2 template.
-• Automating anything: start with the goal, not the process: Automation is a goal plus a process. Don&#x27;t confuse steps (filling a form, sending an email) with the goal; ask what the work is for (revenue, cost) and tell a new bot the goal it&#x27;s responsible for. If you can&#x27;t phrase the goal, ask the bot to interview you until you have one you&#x27;re happy with.
-• Brain-dump the process, then make the bot restate it before acting: Voice-dictate everything about how you do the job: the usual steps, what you watch out for, the apps and tools used, how you check the work, where the inputs come from, and where feedback comes from. Then ask the bot to restate your goal and process in plain English and not start executing yet. Iterate a few times, then let it connect the tools it needs; optionally ask it to review the process against the goal for a better way.
-• Teach the bot your judgment with real examples, one question at a time: You make many decisions without noticing (which source to trust when two disagree, when a task is truly &#x27;done&#x27;). Feed the bot a few real examples, including ones that went wrong, and ask it to interview you about how you decide, where information lives, how you check work, and when to ask for help, one question at a time, before automating.
-• Let bots improve themselves by giving them access to feedback: Give the bot the apps and data it needs to find feedback itself (email, social, Google/Yelp reviews) so it can propose process improvements. The more of your business is logged digitally, the better; the bot can even build you a simple app to log events. Consistent unique IDs (customer email, order number, part number) across tools let it cross-reference data.
-• Use routines so the bot works without you asking: Without a routine, a bot only works when asked. Decide what should trigger the work (an incoming email, a Slack/Teams message, or a schedule) and ask the bot to set up the routine so you stop being the bottleneck.
-• Install the Dr Eggbot v2 template to design bots for you: Dr Eggbot is a bot designer that creates bots for you. A new v2 template ships with new skills for automating work and life; it differs from the old one, so install v2 fresh and ask the old Eggbot to transfer anything you want to keep.
-• Same format every time: turn the workflow into deterministic code: When every letter, report or deck has to come out in the same structure, use the @bot template in the Automate Anything post to turn that workflow into deterministic code, which gives you the same results every time. (Source: https://x.com/poteto/status/2123159537016533493)</summary>
-  </entry>
-  <entry>
-    <title>Grok Bot › Teams &amp; delegation: Fewer bots doing more tasks saves usage</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2129368600234623367"/>
-    <link rel="related" href="https://x.com/Baconbrix/status/2129368600234623367"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2129368600234623367</id>
-    <published>2026-12-06T00:13:30.000Z</published>
-    <updated>2026-12-06T05:09:22-07:00</updated>
-    <author><name>@Baconbrix</name></author>
-    <category term="edition-2026-12-06"/>
-    <summary>• Fewer bots doing more tasks saves usage: As of now, fewer bots each doing more tasks is better for your usage than many bots that each do a little. (Source: https://x.com/Baconbrix/status/2129368600234623367)</summary>
   </entry>
 </feed>
