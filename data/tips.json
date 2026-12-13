@@ -6,7 +6,7 @@
   "scope_short": "Grok Bot, Cursor, agent skills, prompting and AI coding workflows",
   "scope_about": "Grok Bot and other AI tools (coding agents, Cursor, Claude Code, Codex, agent skills, prompting and workflows)"
  },
- "last_run": "2026-12-12T05:08:15-07:00",
+ "last_run": "2026-12-13T05:05:55-07:00",
  "window": {
   "start": "2026-11-12",
   "end": "2026-11-19"
@@ -227,6 +227,14 @@
    "window": "2026-12-11T12:06:00Z/2026-12-12T12:05:00Z",
    "tips_added": 25,
    "sources_added": 8,
+   "source_summaries_updated": 0
+  },
+  {
+   "at": "2026-12-13T05:05:55-07:00",
+   "edition": "2026-12-13",
+   "window": "2026-12-12T12:05:00Z/2026-12-13T12:05:00Z",
+   "tips_added": 17,
+   "sources_added": 6,
    "source_summaries_updated": 0
   }
  ],
@@ -11002,6 +11010,351 @@
    "tip": "Runtimes built for agents swap human tools like DevTools for JSON output, TS stack traces, deterministic replay (pinned clock and RNG), heap checkpoints with rollback, and deterministic \"fuel\" instead of timeouts, as in @ccheever's Ibex TypeScript VM.",
    "added_at": "2026-12-12T05:08:15-07:00",
    "edition": "2026-12-12"
+  },
+  {
+   "source_type": "post",
+   "date": "2026-12-12",
+   "source_id": "x-2131783153215766591",
+   "source_url": "https://x.com/poteto/status/2131783153215766591",
+   "author": "poteto",
+   "posted_at": "2026-12-12T16:08:00.000Z",
+   "id": "x-2131783153215766591-parallel",
+   "topic": "Workflows",
+   "subcategory": "Delegation & agent teams",
+   "title": "Build five versions, keep the best",
+   "tip": "Have agents build several versions of the same thing in parallel (poteto's example: 5 versions of a game), keep the best one and delete the rest.",
+   "tags": [
+    "parallel agents",
+    "best-of-n"
+   ],
+   "added_at": "2026-12-13T05:05:55-07:00",
+   "edition": "2026-12-13"
+  },
+  {
+   "source_type": "post",
+   "date": "2026-12-12",
+   "source_id": "x-2131783153215766591",
+   "source_url": "https://x.com/poteto/status/2131783153215766591",
+   "author": "poteto",
+   "posted_at": "2026-12-12T16:08:00.000Z",
+   "id": "x-2131783153215766591-grief-swarm",
+   "topic": "Testing & verification",
+   "subcategory": "Property-based, fuzzing & formal",
+   "title": "Swarm headless bots to break the game",
+   "tip": "Send a swarm of headless bots (poteto says 10,000) to grief the map until they clip through walls, dupe loot or crash the server. Save every crash as a replay seed and keep going until every run passes.",
+   "tags": [
+    "swarm",
+    "fuzzing",
+    "replay seeds",
+    "games"
+   ],
+   "added_at": "2026-12-13T05:05:55-07:00",
+   "edition": "2026-12-13"
+  },
+  {
+   "source_type": "post",
+   "date": "2026-12-12",
+   "source_id": "x-2131783153215766591",
+   "source_url": "https://x.com/poteto/status/2131783153215766591",
+   "author": "poteto",
+   "posted_at": "2026-12-12T16:08:00.000Z",
+   "id": "x-2131783153215766591-degenerate",
+   "topic": "Testing & verification",
+   "subcategory": "Runtime & end-to-end checks",
+   "title": "Let bots find degenerate strategies",
+   "tip": "Have bots play many matches (poteto says 1,000) as nastily as possible to surface every degenerate strategy, then patch out the boring ones.",
+   "tags": [
+    "swarm",
+    "games",
+    "balance"
+   ],
+   "added_at": "2026-12-13T05:05:55-07:00",
+   "edition": "2026-12-13"
+  },
+  {
+   "source_type": "post",
+   "date": "2026-12-12",
+   "source_id": "x-2131783153215766591",
+   "source_url": "https://x.com/poteto/status/2131783153215766591",
+   "author": "poteto",
+   "posted_at": "2026-12-12T16:08:00.000Z",
+   "id": "x-2131783153215766591-invariants",
+   "topic": "Testing & verification",
+   "subcategory": "Property-based, fuzzing & formal",
+   "title": "Prove the invariants or show a counterexample",
+   "tip": "At max effort, ask the agent to find every implicit invariant in a core loop (e.g. no dupes, no softlocks, no clipping out of bounds) and to either prove each one or hand you a counterexample.",
+   "tags": [
+    "invariants",
+    "formal",
+    "effort"
+   ],
+   "added_at": "2026-12-13T05:05:55-07:00",
+   "edition": "2026-12-13"
+  },
+  {
+   "source_type": "post",
+   "date": "2026-12-12",
+   "source_id": "x-2131783153215766591",
+   "source_url": "https://x.com/poteto/status/2131783153215766591",
+   "author": "poteto",
+   "posted_at": "2026-12-12T16:08:00.000Z",
+   "id": "x-2131783153215766591-regressions",
+   "topic": "Testing & verification",
+   "subcategory": "Property-based, fuzzing & formal",
+   "title": "Every bug becomes a property test",
+   "tip": "Turn every bug the swarm finds into a permanent property test, so the next swarm can never reintroduce it.",
+   "tags": [
+    "property tests",
+    "regressions"
+   ],
+   "added_at": "2026-12-13T05:05:55-07:00",
+   "edition": "2026-12-13"
+  },
+  {
+   "source_type": "post",
+   "date": "2026-12-12",
+   "source_id": "x-2131783153215766591",
+   "source_url": "https://x.com/poteto/status/2131783153215766591",
+   "author": "poteto",
+   "posted_at": "2026-12-12T16:08:00.000Z",
+   "id": "x-2131783153215766591-perf",
+   "topic": "Prompting",
+   "subcategory": "Prompt templates",
+   "title": "Concrete stress target, then delete code",
+   "tip": "Give performance work a concrete stress scenario and target (\"spawn 200 exploding cars downtown, profile until it holds 120fps\"), then tell the agent to delete half the codebase without breaking anything.",
+   "tags": [
+    "performance",
+    "profiling",
+    "deletion"
+   ],
+   "added_at": "2026-12-13T05:05:55-07:00",
+   "edition": "2026-12-13"
+  },
+  {
+   "source_type": "post",
+   "date": "2026-12-12",
+   "source_id": "x-2131783153215766591",
+   "source_url": "https://x.com/poteto/status/2131783153215766591",
+   "author": "poteto",
+   "posted_at": "2026-12-12T16:08:00.000Z",
+   "id": "x-2131783153215766591-empirical",
+   "topic": "Testing & verification",
+   "subcategory": "Runtime & end-to-end checks",
+   "title": "Don't accept \"it works\"",
+   "tip": "Don't accept \"it works\" from the agent: tell it to boot the game, verify the fix empirically and find out what the actual problem is.",
+   "tags": [
+    "verification",
+    "empirical"
+   ],
+   "added_at": "2026-12-13T05:05:55-07:00",
+   "edition": "2026-12-13"
+  },
+  {
+   "source_type": "post",
+   "date": "2026-12-12",
+   "source_id": "x-2131783153215766591",
+   "source_url": "https://x.com/poteto/status/2131783153215766591",
+   "author": "poteto",
+   "posted_at": "2026-12-12T16:08:00.000Z",
+   "id": "x-2131783153215766591-vocab",
+   "topic": "Prompting",
+   "subcategory": "Steering & context",
+   "title": "Steer with game-design vocabulary",
+   "tip": "Steer game-building agents with precise game-design terms, e.g. coyote time, input buffering, bullet magnetism, hit confirmation, sound occlusion, silhouette readability, rubber banding, pity timer, economy sink, diegetic UI, AI director and invisible tutorial.",
+   "tags": [
+    "vocabulary",
+    "games",
+    "magic words"
+   ],
+   "added_at": "2026-12-13T05:05:55-07:00",
+   "edition": "2026-12-13"
+  },
+  {
+   "source_type": "post",
+   "date": "2026-12-13",
+   "source_id": "x-2132059635146441077",
+   "source_url": "https://x.com/GeoffreyHuntley/status/2132059635146441077",
+   "author": "GeoffreyHuntley",
+   "posted_at": "2026-12-13T10:26:00.000Z",
+   "id": "x-2132059635146441077-verification",
+   "topic": "Testing & verification",
+   "subcategory": "Property-based, fuzzing & formal",
+   "title": "Engineer the verification layer, not AGENTS.md",
+   "tip": "Put your effort into the verification layer and run agent output through deterministic checks (Huntley spent the week fuzzing everything from databases to Rust). Stop min-maxing skill packs (unless they're workflows) and AGENTS.md: engineer the machine.",
+   "tags": [
+    "verification",
+    "fuzzing",
+    "deterministic checks",
+    "AGENTS.md"
+   ],
+   "credit": "Echoing @zack_overflow https://x.com/zack_overflow/status/2132045027962405027",
+   "added_at": "2026-12-13T05:05:55-07:00",
+   "edition": "2026-12-13"
+  },
+  {
+   "source_type": "post",
+   "date": "2026-12-13",
+   "source_id": "x-2132059635146441077",
+   "source_url": "https://x.com/GeoffreyHuntley/status/2132061161403420938",
+   "author": "GeoffreyHuntley",
+   "posted_at": "2026-12-13T10:32:00.000Z",
+   "id": "x-2132061161403420938-traces",
+   "topic": "Agent skills & setup",
+   "subcategory": "Harnesses & tools",
+   "title": "Harness builders: read the traces",
+   "tip": "Even if you stop reading the code agents write, read the agent traces if you do research or build harnesses.",
+   "tags": [
+    "traces",
+    "harness"
+   ],
+   "added_at": "2026-12-13T05:05:55-07:00",
+   "edition": "2026-12-13"
+  },
+  {
+   "source_type": "post",
+   "date": "2026-12-13",
+   "source_id": "x-2131953025732444669",
+   "source_url": "https://x.com/dexhorthy/status/2131953025732444669",
+   "author": "dexhorthy",
+   "posted_at": "2026-12-13T03:23:00.000Z",
+   "id": "x-2131953025732444669-primitives",
+   "topic": "Code quality",
+   "subcategory": "Codebase structure",
+   "title": "Guard rails through system primitives",
+   "tip": "Frontier models' designs look fine on paper but turn into a growing ball of spaghetti for anything beyond a CRUD app, because they patch locally with limited context. The guard rail that works: put a lot of thought into the system primitives and force the model to use them.",
+   "tags": [
+    "architecture",
+    "primitives",
+    "spaghetti"
+   ],
+   "credit": "Quoting @badlogicgames https://x.com/badlogicgames/status/2131829794702516336",
+   "added_at": "2026-12-13T05:05:55-07:00",
+   "edition": "2026-12-13"
+  },
+  {
+   "source_type": "video",
+   "date": "2026-12-12",
+   "source_id": "x-2131768537689792561",
+   "source_url": "https://x.com/Baconbrix/status/2131768537689792561",
+   "author": "Baconbrix",
+   "posted_at": "2026-12-12T15:10:00.000Z",
+   "id": "x-2131768537689792561-0",
+   "topic": "Grok Bot",
+   "subcategory": "Connectors & apps",
+   "title": "iPhone simulators in Grok Bot with serve-sim",
+   "tip": "Prompt \"Run npx serve-sim --tunnel on my mac and open in your computer\": the Bot starts serve-sim with a tunnel on your connected Mac, opens the simulator in its own computer's browser and can use the device itself. You can use the simulator from the Grok Bot app, the website, or by voice in a Tesla.",
+   "tags": [
+    "serve-sim",
+    "iOS simulator",
+    "Mac",
+    "tunnel"
+   ],
+   "video_timestamp": "0:00",
+   "added_at": "2026-12-13T05:05:55-07:00",
+   "edition": "2026-12-13"
+  },
+  {
+   "source_type": "video",
+   "date": "2026-12-12",
+   "source_id": "x-2131768537689792561",
+   "source_url": "https://x.com/Baconbrix/status/2131768537689792561",
+   "author": "Baconbrix",
+   "posted_at": "2026-12-12T15:10:00.000Z",
+   "id": "x-2131768537689792561-1",
+   "topic": "Grok Bot",
+   "subcategory": "Connectors & apps",
+   "title": "Watch, then take control",
+   "tip": "Click the @Computer link in the Bot's reply to open its browser in the right pane. You start in Watching mode; press Take control to tap and swipe the simulator with your mouse (drag up from the home indicator to go home), then Stop to hand it back.",
+   "tags": [
+    "serve-sim",
+    "Computer pane",
+    "take control"
+   ],
+   "video_timestamp": "0:01",
+   "added_at": "2026-12-13T05:05:55-07:00",
+   "edition": "2026-12-13"
+  },
+  {
+   "source_type": "video",
+   "date": "2026-12-12",
+   "source_id": "x-2131768537689792561",
+   "source_url": "https://x.com/Baconbrix/status/2131768537689792561",
+   "author": "Baconbrix",
+   "posted_at": "2026-12-12T15:10:00.000Z",
+   "id": "x-2131768537689792561-link",
+   "topic": "Grok Bot",
+   "subcategory": "Connectors & apps",
+   "title": "Shut the tunnel down when done",
+   "tip": "The serve-sim tunnel stays up until you tell the Bot to shut it down, and anyone with its link can control the simulator, so ask the Bot to close it when you're finished.",
+   "tags": [
+    "serve-sim",
+    "tunnel",
+    "security"
+   ],
+   "video_timestamp": "0:00",
+   "added_at": "2026-12-13T05:05:55-07:00",
+   "edition": "2026-12-13"
+  },
+  {
+   "source_type": "video",
+   "date": "2026-12-12",
+   "source_id": "x-2131768537689792561",
+   "source_url": "https://x.com/Baconbrix/status/2131768537689792561",
+   "author": "Baconbrix",
+   "posted_at": "2026-12-12T15:10:00.000Z",
+   "id": "x-2131797910807568734-caffeinate",
+   "topic": "Grok Bot",
+   "subcategory": "Connectors & apps",
+   "title": "Keep the Mac awake while a server runs",
+   "tip": "Asked whether the tunnel survives the Mac sleeping, Evan said his Bot is usually smart enough to caffeinate the Mac while a server is running on it.",
+   "tags": [
+    "Mac",
+    "caffeinate",
+    "servers"
+   ],
+   "credit": "Reply https://x.com/Baconbrix/status/2131797910807568734",
+   "added_at": "2026-12-13T05:05:55-07:00",
+   "edition": "2026-12-13"
+  },
+  {
+   "source_type": "post",
+   "date": "2026-12-12",
+   "source_id": "x-2131856739435946431",
+   "source_url": "https://x.com/Baconbrix/status/2131856739435946431",
+   "author": "Baconbrix",
+   "posted_at": "2026-12-12T21:00:00.000Z",
+   "id": "x-2131856739435946431",
+   "topic": "Grok Bot",
+   "subcategory": "Automation & routines",
+   "title": "Your Bot as a hardware project manager",
+   "tip": "For a hardware project, let the Bot manage logistics: Evan's Bot schedules part deliveries and 3D prints and plans when he'll be free to assemble the parts while he builds robots.",
+   "tags": [
+    "project management",
+    "3D printing",
+    "scheduling"
+   ],
+   "added_at": "2026-12-13T05:05:55-07:00",
+   "edition": "2026-12-13"
+  },
+  {
+   "source_type": "post",
+   "date": "2026-12-13",
+   "source_id": "x-2132006516668633225",
+   "source_url": "https://x.com/owickstrom/status/2132006516668633225",
+   "author": "owickstrom",
+   "posted_at": "2026-12-13T06:55:00.000Z",
+   "id": "x-2132006516668633225",
+   "topic": "Testing & verification",
+   "subcategory": "Property-based, fuzzing & formal",
+   "title": "Steer Bombadil's randomness",
+   "tip": "To steer Bombadil's random exploration toward the parts you care about, weight the randomness and use gated generators.",
+   "tags": [
+    "Bombadil",
+    "generators",
+    "fuzzing"
+   ],
+   "added_at": "2026-12-13T05:05:55-07:00",
+   "edition": "2026-12-13"
   }
  ],
  "sources": [
@@ -14125,6 +14478,73 @@
    "date": "2026-12-11",
    "added_at": "2026-12-12T05:08:15-07:00",
    "edition": "2026-12-12"
+  },
+  {
+   "id": "x-2131783153215766591",
+   "type": "post",
+   "title": "Rageprompt like a super overlord",
+   "author": "poteto",
+   "url": "https://x.com/poteto/status/2131783153215766591",
+   "date": "2026-12-12",
+   "summary": "poteto's tongue-in-cheek list of game-building prompts (shared with @xQc during his Roblox stream): parallel versions, bot swarms, invariants, property tests, profiling targets, empirical verification, plus a list of game-design terms to steer the swarm.",
+   "added_at": "2026-12-13T05:05:55-07:00",
+   "edition": "2026-12-13"
+  },
+  {
+   "id": "x-2132059635146441077",
+   "type": "post",
+   "title": "Focus on the verification layer",
+   "author": "GeoffreyHuntley",
+   "url": "https://x.com/GeoffreyHuntley/status/2132059635146441077",
+   "date": "2026-12-13",
+   "summary": "Huntley echoing @zack_overflow: deterministic checks over skill-pack and AGENTS.md tuning, plus a reply on reading traces.",
+   "added_at": "2026-12-13T05:05:55-07:00",
+   "edition": "2026-12-13"
+  },
+  {
+   "id": "x-2131953025732444669",
+   "type": "post",
+   "title": "Artisan spaghetti: guard rails via primitives",
+   "author": "dexhorthy",
+   "url": "https://x.com/dexhorthy/status/2131953025732444669",
+   "date": "2026-12-13",
+   "summary": "Dex quoting @badlogicgames (\"this guy gets it\") on how agents spaghettify codebases and what reins it in.",
+   "added_at": "2026-12-13T05:05:55-07:00",
+   "edition": "2026-12-13"
+  },
+  {
+   "id": "x-2131768537689792561",
+   "type": "video",
+   "title": "iPhone simulators in Grok Bot with npx serve-sim --tunnel",
+   "author": "Baconbrix",
+   "url": "https://x.com/Baconbrix/status/2131768537689792561",
+   "date": "2026-12-12",
+   "duration_s": 18,
+   "summary_status": "done",
+   "has_local_copy": true,
+   "summary": "18-second demo: the Bot runs serve-sim with a tunnel on a Mac mini, opens the simulator in its browser, and the user takes control from the Computer pane to tap through Maps and swipe home.",
+   "added_at": "2026-12-13T05:05:55-07:00",
+   "edition": "2026-12-13"
+  },
+  {
+   "id": "x-2131856739435946431",
+   "type": "post",
+   "title": null,
+   "author": "Baconbrix",
+   "url": "https://x.com/Baconbrix/status/2131856739435946431",
+   "date": "2026-12-12",
+   "added_at": "2026-12-13T05:05:55-07:00",
+   "edition": "2026-12-13"
+  },
+  {
+   "id": "x-2132006516668633225",
+   "type": "post",
+   "title": null,
+   "author": "owickstrom",
+   "url": "https://x.com/owickstrom/status/2132006516668633225",
+   "date": "2026-12-13",
+   "added_at": "2026-12-13T05:05:55-07:00",
+   "edition": "2026-12-13"
   }
  ],
  "schema_version": 2

@@ -5,8 +5,89 @@
   <link rel="self" type="application/atom+xml" href="https://cfmayer.github.io/ai-tips-watch/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/"/>
   <id>https://cfmayer.github.io/ai-tips-watch/</id>
-  <updated>2026-12-12T05:08:15-07:00</updated>
+  <updated>2026-12-13T05:05:55-07:00</updated>
   <author><name>Grok Bot Tips Watch</name></author>
+  <entry>
+    <title>Testing &amp; verification › Property-based, fuzzing &amp; formal: Focus on the verification layer</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2132059635146441077"/>
+    <link rel="related" href="https://x.com/GeoffreyHuntley/status/2132059635146441077"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2132059635146441077</id>
+    <published>2026-12-13T10:26:00.000Z</published>
+    <updated>2026-12-13T05:05:55-07:00</updated>
+    <author><name>@GeoffreyHuntley</name></author>
+    <category term="edition-2026-12-13"/>
+    <summary>Huntley echoing @zack_overflow: deterministic checks over skill-pack and AGENTS.md tuning, plus a reply on reading traces.
+• Engineer the verification layer, not AGENTS.md: Put your effort into the verification layer and run agent output through deterministic checks (Huntley spent the week fuzzing everything from databases to Rust). Stop min-maxing skill packs (unless they&#x27;re workflows) and AGENTS.md: engineer the machine.
+• Harness builders: read the traces: Even if you stop reading the code agents write, read the agent traces if you do research or build harnesses. (Source: https://x.com/GeoffreyHuntley/status/2132059635146441077)</summary>
+  </entry>
+  <entry>
+    <title>Testing &amp; verification › Property-based, fuzzing &amp; formal: Steer Bombadil&#x27;s randomness</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2132006516668633225"/>
+    <link rel="related" href="https://x.com/owickstrom/status/2132006516668633225"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2132006516668633225</id>
+    <published>2026-12-13T06:55:00.000Z</published>
+    <updated>2026-12-13T05:05:55-07:00</updated>
+    <author><name>@owickstrom</name></author>
+    <category term="edition-2026-12-13"/>
+    <summary>• Steer Bombadil&#x27;s randomness: To steer Bombadil&#x27;s random exploration toward the parts you care about, weight the randomness and use gated generators. (Source: https://x.com/owickstrom/status/2132006516668633225)</summary>
+  </entry>
+  <entry>
+    <title>Code quality › Codebase structure: Artisan spaghetti: guard rails via primitives</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2131953025732444669"/>
+    <link rel="related" href="https://x.com/dexhorthy/status/2131953025732444669"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2131953025732444669</id>
+    <published>2026-12-13T03:23:00.000Z</published>
+    <updated>2026-12-13T05:05:55-07:00</updated>
+    <author><name>@dexhorthy</name></author>
+    <category term="edition-2026-12-13"/>
+    <summary>Dex quoting @badlogicgames (&quot;this guy gets it&quot;) on how agents spaghettify codebases and what reins it in.
+• Guard rails through system primitives: Frontier models&#x27; designs look fine on paper but turn into a growing ball of spaghetti for anything beyond a CRUD app, because they patch locally with limited context. The guard rail that works: put a lot of thought into the system primitives and force the model to use them. (Source: https://x.com/dexhorthy/status/2131953025732444669)</summary>
+  </entry>
+  <entry>
+    <title>Grok Bot › Automation &amp; routines: Your Bot as a hardware project manager</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2131856739435946431"/>
+    <link rel="related" href="https://x.com/Baconbrix/status/2131856739435946431"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2131856739435946431</id>
+    <published>2026-12-12T21:00:00.000Z</published>
+    <updated>2026-12-13T05:05:55-07:00</updated>
+    <author><name>@Baconbrix</name></author>
+    <category term="edition-2026-12-13"/>
+    <summary>• Your Bot as a hardware project manager: For a hardware project, let the Bot manage logistics: Evan&#x27;s Bot schedules part deliveries and 3D prints and plans when he&#x27;ll be free to assemble the parts while he builds robots. (Source: https://x.com/Baconbrix/status/2131856739435946431)</summary>
+  </entry>
+  <entry>
+    <title>Testing &amp; verification › Property-based, fuzzing &amp; formal: Rageprompt like a super overlord</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2131783153215766591"/>
+    <link rel="related" href="https://x.com/poteto/status/2131783153215766591"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2131783153215766591</id>
+    <published>2026-12-12T16:08:00.000Z</published>
+    <updated>2026-12-13T05:05:55-07:00</updated>
+    <author><name>@poteto</name></author>
+    <category term="edition-2026-12-13"/>
+    <summary>poteto&#x27;s tongue-in-cheek list of game-building prompts (shared with @xQc during his Roblox stream): parallel versions, bot swarms, invariants, property tests, profiling targets, empirical verification, plus a list of game-design terms to steer the swarm.
+• Build five versions, keep the best: Have agents build several versions of the same thing in parallel (poteto&#x27;s example: 5 versions of a game), keep the best one and delete the rest.
+• Swarm headless bots to break the game: Send a swarm of headless bots (poteto says 10,000) to grief the map until they clip through walls, dupe loot or crash the server. Save every crash as a replay seed and keep going until every run passes.
+• Let bots find degenerate strategies: Have bots play many matches (poteto says 1,000) as nastily as possible to surface every degenerate strategy, then patch out the boring ones.
+• Prove the invariants or show a counterexample: At max effort, ask the agent to find every implicit invariant in a core loop (e.g. no dupes, no softlocks, no clipping out of bounds) and to either prove each one or hand you a counterexample.
+• Every bug becomes a property test: Turn every bug the swarm finds into a permanent property test, so the next swarm can never reintroduce it.
+• Concrete stress target, then delete code: Give performance work a concrete stress scenario and target (&quot;spawn 200 exploding cars downtown, profile until it holds 120fps&quot;), then tell the agent to delete half the codebase without breaking anything.
+• Don&#x27;t accept &quot;it works&quot;: Don&#x27;t accept &quot;it works&quot; from the agent: tell it to boot the game, verify the fix empirically and find out what the actual problem is.
+• Steer with game-design vocabulary: Steer game-building agents with precise game-design terms, e.g. coyote time, input buffering, bullet magnetism, hit confirmation, sound occlusion, silhouette readability, rubber banding, pity timer, economy sink, diegetic UI, AI director and invisible tutorial. (Source: https://x.com/poteto/status/2131783153215766591)</summary>
+  </entry>
+  <entry>
+    <title>Grok Bot › Connectors &amp; apps: iPhone simulators in Grok Bot with npx serve-sim --tunnel</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2131768537689792561"/>
+    <link rel="related" href="https://x.com/Baconbrix/status/2131768537689792561"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2131768537689792561</id>
+    <published>2026-12-12T15:10:00.000Z</published>
+    <updated>2026-12-13T05:05:55-07:00</updated>
+    <author><name>@Baconbrix</name></author>
+    <category term="edition-2026-12-13"/>
+    <summary>18-second demo: the Bot runs serve-sim with a tunnel on a Mac mini, opens the simulator in its browser, and the user takes control from the Computer pane to tap through Maps and swipe home.
+• Keep the Mac awake while a server runs: Asked whether the tunnel survives the Mac sleeping, Evan said his Bot is usually smart enough to caffeinate the Mac while a server is running on it.
+• 0:00 iPhone simulators in Grok Bot with serve-sim: Prompt &quot;Run npx serve-sim --tunnel on my mac and open in your computer&quot;: the Bot starts serve-sim with a tunnel on your connected Mac, opens the simulator in its own computer&#x27;s browser and can use the device itself. You can use the simulator from the Grok Bot app, the website, or by voice in a Tesla.
+• 0:00 Shut the tunnel down when done: The serve-sim tunnel stays up until you tell the Bot to shut it down, and anyone with its link can control the simulator, so ask the Bot to close it when you&#x27;re finished.
+• 0:01 Watch, then take control: Click the @Computer link in the Bot&#x27;s reply to open its browser in the right pane. You start in Watching mode; press Take control to tap and swipe the simulator with your mouse (drag up from the home indicator to go home), then Stop to hand it back. (Source: https://x.com/Baconbrix/status/2131768537689792561)</summary>
+  </entry>
   <entry>
     <title>Testing &amp; verification › Property-based, fuzzing &amp; formal: Property testing for UIs with Bombadil (AI That Works)</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-yt-u5QP7pgu1QY"/>
@@ -691,80 +772,5 @@
     <summary>• Diagnose with the four bounds: When AI can&#x27;t do a task, find which bound you&#x27;re hitting: intelligence (the model isn&#x27;t smart enough at any budget), efficiency (too expensive in time or money), context (the agent isn&#x27;t given what it needs: RAG, context layer, memory), or throughput (not enough compute, rate limits, sandbox CPU or memory). Then reach for that bound&#x27;s standard fixes.
 • Apply the Theory of Constraints to AI work: Use Goldratt&#x27;s loop: identify the constraint, decide how to exploit it, subordinate everything else to that, elevate it, repeat. If throughput is capped at a bottleneck and AI floods work in progress (PRs, prototypes, branches), cycle time explodes instead of shrinking, and most constraints are policy (handoffs, batching, rituals), not physics.
 • Give agents their own performance logs: Higher-leverage than tweaking reasoning effort, skills or harnesses: fix missing information flows and feedback loops. Giving agents (or humans) access to their own performance, production, build or token-efficiency logs is often enough for them to improve themselves. (Source: https://latent.space/p/aisys/)</summary>
-  </entry>
-  <entry>
-    <title>Workflows › Planning &amp; process: Software factory rules 2-4 (AIE talk clip)</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2129689840921006381"/>
-    <link rel="related" href="https://x.com/dexhorthy/status/2129689840921006381"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2129689840921006381</id>
-    <published>2026-12-06T21:30:00.000Z</published>
-    <updated>2026-12-07T05:07:49-07:00</updated>
-    <author><name>@dexhorthy</name></author>
-    <category term="edition-2026-12-07"/>
-    <summary>92-second clip from Dex&#x27;s &#x27;12 Rules for a Software Factory That Doesn&#x27;t Ship Slop&#x27; talk covering know your enemy, plan before you build and don&#x27;t over-plan (expected pain = chance you&#x27;ll change it x how painful the change is). Rules 3-4 are covered in the full talk&#x27;s card; full talk: https://www.youtube.com/watch?v=-NFMsM2y0Vk
-• 0:00 Know your enemy: keep your own system understanding: Left unattended, models don&#x27;t do a great job of maintaining or improving codebase quality over time, so for a codebase that has to last, the team keeps its own understanding of the system and the code. (Source: https://x.com/dexhorthy/status/2129689840921006381)</summary>
-  </entry>
-  <entry>
-    <title>Code quality › Lint rules &amp; bans: the answer to ai is engineering</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-url-ghuntley-answer"/>
-    <link rel="related" href="https://ghuntley.com/answer/"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-url-ghuntley-answer</id>
-    <published>2026-12-06T20:33:52.000Z</published>
-    <updated>2026-12-07T05:07:49-07:00</updated>
-    <author><name>@GeoffreyHuntley</name></author>
-    <category term="edition-2026-12-07"/>
-    <summary>• Engineering guardrails over skill packs: As models get smarter, add more guardrails of the engineering variety and rely less on skill packs and AGENTS.md. Huntley&#x27;s write-up of the idea is linked on this card.
-• One environment definition for laptops, CI, sandboxes and prod: Define packages and services once (Huntley uses devenv, a gentle intro to Nix) and generate developer laptops, CI/CD, agent sandboxes and production Docker images from that one file. Separate agent-sandbox setups are just another source of drift; his ghuntley/nix-demo repo on GitHub shows the pattern.
-• Turn architecture review into a static check: Rules like &quot;the SQL domain must never reference the API domain&quot; used to be architecture-review items, and agents will break them anyway. Encode them as static or semantic analysis (using your language service) and block pushes with hooks, so much of the need for code review is engineered away.
-• Generate or vendor higher-level dependencies: For small, well-specified pieces like a command-line argument parser, have the agent build it first-party in a loop, or vendor the open-source code into your repo so the agent can modify and extend it. Keep a trusted core (kernel, DNS servers, crypto) and cut down the supply-chain and Dependabot time spent on the rest. (Source: https://ghuntley.com/answer/)</summary>
-  </entry>
-  <entry>
-    <title>Software factories › Concepts &amp; adoption: Don&#x27;t impose token budgets on engineers</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2129662071524725004"/>
-    <link rel="related" href="https://x.com/poteto/status/2129662071524725004"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2129662071524725004</id>
-    <published>2026-12-06T19:39:39.000Z</published>
-    <updated>2026-12-07T05:07:49-07:00</updated>
-    <author><name>@poteto</name></author>
-    <category term="edition-2026-12-07"/>
-    <summary>• Don&#x27;t impose token budgets on engineers: Let your engineers experiment with AI and upgrade their craft rather than imposing token budgets on them. @poteto points to @GeoffreyHuntley&#x27;s post: if your team is too busy with their normal job to experiment with AI, you&#x27;re preparing them to be replaced. (Source: https://x.com/poteto/status/2129662071524725004)</summary>
-  </entry>
-  <entry>
-    <title>Workflows › Automation loops: Hand chores to KTLO agents</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2129659946304442814"/>
-    <link rel="related" href="https://x.com/poteto/status/2129659946304442814"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2129659946304442814</id>
-    <published>2026-12-06T19:31:13.000Z</published>
-    <updated>2026-12-07T05:07:49-07:00</updated>
-    <author><name>@poteto</name></author>
-    <category term="edition-2026-12-07"/>
-    <summary>• Hand chores to KTLO agents: For keep-the-lights-on work (bug fixes, docs pages, maintenance, chores), set up KTLO agents: it&#x27;s trivial now, and most harnesses let you do it. (Source: https://x.com/poteto/status/2129659946304442814)</summary>
-  </entry>
-  <entry>
-    <title>Code quality › Lint rules &amp; bans: AI Agents Can Rewrite Entire Codebases… But Can They Write GOOD Code?</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-yt-pg9lbGDUZUs"/>
-    <link rel="related" href="https://www.youtube.com/watch?v=pg9lbGDUZUs"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-yt-pg9lbGDUZUs</id>
-    <published>2026-12-06T19:00:00.000Z</published>
-    <updated>2026-12-07T05:07:49-07:00</updated>
-    <author><name>@dexhorthy</name></author>
-    <category term="edition-2026-12-07"/>
-    <summary>51-minute episode with @vaibcode and @codeshaunted on turning code-quality vibes into deterministic metrics (cognitive complexity, cyclomatic, NPath, nesting, exits) that agents check while writing, using BAML&#x27;s codequality command, with eval charts and a review of before/after code. Dex&#x27;s 24-second teaser clip (https://x.com/dexhorthy/status/2129652093384589631) frames the metrics as back pressure for the agent.
-• 13:28 Judge agent code with complexity metrics, not vibes: Replace &quot;vibes&quot; with measurable code-quality metrics the agent can see: cognitive complexity (each if, loop and match adds one, plus one per nesting level), cyclomatic complexity (independent paths), NPath (possible execution paths; branches in a row multiply), nesting depth, and exits (each return and throw). Measurable feedback gives the agent its own loop instead of a human telling it to try again.
-• 18:45 Prompt rule: prefer a functional style: A rule that pushes those metrics down: &quot;prefer a functional style, especially on containers. transform arrays with filter, map, and friends instead of looping and mutating an accumulator.&quot;
-• 22:28 Check code quality as you go, without hill-climbing: Have the agent run the quality tool while it writes, not just at the end. The prompt shown: &quot;check code quality as you go, not just at the end. run baml codequality --functions each time you finish a function or a piece of a feature, and look for anything that stands out... simplify those while the code is fresh, keeping the tests passing.&quot; It adds: &quot;don&#x27;t hill-climb the numbers: the metrics point at code worth a second look, and they aren&#x27;t a score to lower.&quot; (baml codequality is BAML&#x27;s CLI command for these metrics.)
-• 31:30 Evals: the quality skill cut worst-case complexity: Across their test tasks (regex, Conduit, chess, GTFS), runs where the agent had the code-quality skill showed much lower worst-case complexity scores on every metric, and the reviewed code came out flatter and less nested.
-• 45:51 Keep complexity metrics advisory, not hard CI gates: Don&#x27;t turn these numbers into hard gates that fail the build: strict limits make the agent over-optimize with odd workarounds. Use them as advisory signals that show the agent where to spend its effort refactoring. (Source: https://www.youtube.com/watch?v=pg9lbGDUZUs)</summary>
-  </entry>
-  <entry>
-    <title>Code quality › Comments &amp; docs: Eval whether ADRs help or hurt your agents</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2129636897622516071"/>
-    <link rel="related" href="https://x.com/poteto/status/2129636897622516071"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2129636897622516071</id>
-    <published>2026-12-06T17:59:37.000Z</published>
-    <updated>2026-12-07T05:07:49-07:00</updated>
-    <author><name>@poteto</name></author>
-    <category term="edition-2026-12-07"/>
-    <summary>• Eval whether ADRs help or hurt your agents: Don&#x27;t assume ADRs help: run evals to check whether they help or hurt your agents. @poteto argues most unstructured text in a codebase is a liability that can hurt model performance, and it&#x27;s better to make decisions obvious in code. (Source: https://x.com/poteto/status/2129636897622516071)</summary>
   </entry>
 </feed>
