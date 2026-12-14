@@ -5,8 +5,102 @@
   <link rel="self" type="application/atom+xml" href="https://cfmayer.github.io/ai-tips-watch/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/"/>
   <id>https://cfmayer.github.io/ai-tips-watch/</id>
-  <updated>2026-12-13T05:05:55-07:00</updated>
+  <updated>2026-12-14T05:09:04-07:00</updated>
   <author><name>Grok Bot Tips Watch</name></author>
+  <entry>
+    <title>Prompting › Steering &amp; context: Beware the curse of knowledge</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2132373899623178489"/>
+    <link rel="related" href="https://x.com/poteto/status/2132373899623178489"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2132373899623178489</id>
+    <published>2026-12-14T07:15:29.000Z</published>
+    <updated>2026-12-14T05:09:04-07:00</updated>
+    <author><name>@poteto</name></author>
+    <category term="edition-2026-12-14"/>
+    <summary>• Beware the curse of knowledge: Experienced engineers can prompt too specifically and box the model in. Leave room for the agent to find its own approach instead of dictating every step. (Source: https://x.com/poteto/status/2132373899623178489)</summary>
+  </entry>
+  <entry>
+    <title>Prompting › Steering &amp; context: Learn more words</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2132279637657235527"/>
+    <link rel="related" href="https://x.com/poteto/status/2132279637657235527"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2132279637657235527</id>
+    <published>2026-12-14T07:07:24.000Z</published>
+    <updated>2026-12-14T05:09:04-07:00</updated>
+    <author><name>@poteto</name></author>
+    <category term="edition-2026-12-14"/>
+    <summary>15-second livestream clip: asked what made prompting easier once learned, the answer is &quot;learn more words&quot; (&quot;read a dictionary?&quot;). poteto&#x27;s follow-up replies explain the point.
+• 0:11 Name the concept, not the symptom: Learn the vocabulary for what you want so you can describe your vision precisely. poteto&#x27;s example: saying &quot;diegetic UI&quot; is clearer than &quot;I don&#x27;t like this UI, there&#x27;s too much stuff on the screen&quot;. (Source: https://x.com/poteto/status/2132279637657235527)</summary>
+  </entry>
+  <entry>
+    <title>Workflows › Planning &amp; process: Have agents teach you the missing prerequisites</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2132284194713960710"/>
+    <link rel="related" href="https://x.com/poteto/status/2132284194713960710"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2132284194713960710</id>
+    <published>2026-12-14T01:19:02.000Z</published>
+    <updated>2026-12-14T05:09:04-07:00</updated>
+    <author><name>@poteto</name></author>
+    <category term="edition-2026-12-14"/>
+    <summary>• Have agents teach you the missing prerequisites: Use agents to teach you any subject in whatever way your brain learns best, starting from the prerequisites you don&#x27;t have yet. poteto links lelouch.dev&#x27;s &quot;You are NOT dumb, you just lack the prerequisites&quot;. (Source: https://x.com/poteto/status/2132284194713960710)</summary>
+  </entry>
+  <entry>
+    <title>Testing &amp; verification › Property-based, fuzzing &amp; formal: Automatically verifying software via loops of agony</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-url-ghuntley-agony"/>
+    <link rel="related" href="https://ghuntley.com/agony/"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-url-ghuntley-agony</id>
+    <published>2026-12-14T01:12:36.000Z</published>
+    <updated>2026-12-14T05:09:04-07:00</updated>
+    <author><name>@GeoffreyHuntley</name></author>
+    <category term="edition-2026-12-14"/>
+    <summary>Huntley&#x27;s case for property-based testing plus agent-driven fault injection over formal methods: Hegel and Bombadil skill packs, an agent-built property catalog, and a chaos prompt that reports faults instead of fixing them.
+• Use the Hegel and Bombadil skill packs: Write property-based tests with Antithesis&#x27;s open-source engines, Hegel (Rust core with FFI bindings; backend and desktop apps) and Bombadil (websites plus mobile, desktop and terminal apps), and load their agent skill packs (hegeldev/hegel-skill, antithesishq/bombadil .agents/skills) to steer the LLM while it writes them.
+• Build a property catalog first: Have agents generate a property catalog of your codebase with the antithesis-skills pack (antithesis-research skill), then turn it into Hegel or Bombadil tests. Huntley&#x27;s prompt: generate the catalog with as many agents as needed, then write the property tests, and don&#x27;t fix the problems they surface; write one markdown report per issue in faults/.
+• Domain experts pick the properties: Models are still weak at writing properties because they must infer what matters in your domain. Have someone who knows the domain direct the high-value ones (e.g. a customer is only ever charged once or refunded once) and let the machine explore the state space for counterexamples.
+• Turn agents into a chaos &quot;agony box&quot;: Once you have property tests, prompt a swarm of agents to break the software with fault injection: skew clocks, tear disk writes and drop IO, drop network connections with netem, squeeze CPU and memory, until a property fails. Have them write each fault to its own markdown report instead of fixing it, and keep the work on the machine (restrict outbound network). Huntley warns a few loops can burn $10k+ in tokens; for serious distributed systems he recommends the Antithesis platform itself. (Source: https://ghuntley.com/agony/)</summary>
+  </entry>
+  <entry>
+    <title>Agent skills &amp; setup › Skill packs &amp; updates: /reframe and /sharpen to improve your prompts</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2132280461514924209"/>
+    <link rel="related" href="https://x.com/poteto/status/2132280461514924209"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2132280461514924209</id>
+    <published>2026-12-14T01:04:12.000Z</published>
+    <updated>2026-12-14T05:09:04-07:00</updated>
+    <author><name>@poteto</name></author>
+    <category term="edition-2026-12-14"/>
+    <summary>• /reframe and /sharpen to improve your prompts: Run /reframe (teaches the expert terms for what you&#x27;re building and rewrites your description with them) and /sharpen (asks what a top professional would do, which raw material, methods and checks they&#x27;d use, then rewrites the task to be deeper, not bigger) from the pstack plugin&#x27;s skills (github.com/cursor/plugins/tree/main/pstack/skills). (Source: https://x.com/poteto/status/2132280461514924209)</summary>
+  </entry>
+  <entry>
+    <title>Workflows › Planning &amp; process: Get to something tangible before writing a spec</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2132243920314872156"/>
+    <link rel="related" href="https://x.com/poteto/status/2132243920314872156"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2132243920314872156</id>
+    <published>2026-12-13T22:39:00.000Z</published>
+    <updated>2026-12-14T05:09:04-07:00</updated>
+    <author><name>@poteto</name></author>
+    <category term="edition-2026-12-14"/>
+    <summary>• Get to something tangible before writing a spec: Instead of a detailed up-front spec, keep the plan fluid and iterate: you learn what you want while it&#x27;s being built, so aim first for the earliest moment you can give critical feedback on something real. (Source: https://x.com/poteto/status/2132243920314872156)</summary>
+  </entry>
+  <entry>
+    <title>Testing &amp; verification › Code review agents: Socratic tutor skill for PR review</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2132192773730361789"/>
+    <link rel="related" href="https://x.com/owickstrom/status/2132192773730361789"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2132192773730361789</id>
+    <published>2026-12-13T19:15:46.000Z</published>
+    <updated>2026-12-14T05:09:04-07:00</updated>
+    <author><name>@owickstrom</name></author>
+    <category term="edition-2026-12-14"/>
+    <summary>• Socratic tutor skill for PR review: Try Jane Street&#x27;s Socratic tutor skill when reviewing PRs. owickstrom found it takes as long or longer, but gives another dimension for understanding a change. (Source: https://x.com/owickstrom/status/2132192773730361789)</summary>
+  </entry>
+  <entry>
+    <title>Software factories › Measurement &amp; improvement: Big problems for coding agents in 2027</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2132158625691078896"/>
+    <link rel="related" href="https://x.com/zachlloydtweets/status/2132158625691078896"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2132158625691078896</id>
+    <published>2026-12-13T17:00:04.000Z</published>
+    <updated>2026-12-14T05:09:04-07:00</updated>
+    <author><name>@zachlloydtweets</name></author>
+    <category term="edition-2026-12-14"/>
+    <summary>Zach&#x27;s 8-item list (review and verification, long-horizon tasks, value metrics, self-improvement, sandboxed security, team-centric systems, determinism vs. orchestration, product decisions).
+• Measure business value, not PRs shipped: Judge a software factory by the business impact of the software it ships rather than by how many PRs it merges, and tune the factory to maximize that. (Source: https://x.com/zachlloydtweets/status/2132158625691078896)</summary>
+  </entry>
   <entry>
     <title>Testing &amp; verification › Property-based, fuzzing &amp; formal: Focus on the verification layer</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2132059635146441077"/>
@@ -678,99 +772,5 @@
     <category term="edition-2026-12-08"/>
     <summary>13-second silent screen recording of the release notes page switching between Desktop, iPhone and Android tabs.
 • 0:00 Check mobile release notes too: The Grok Bot changelog (https://grok.com/product/bot/changelog) now covers the iPhone and Android apps: switch between the Desktop, iPhone and Android tabs to see each platform&#x27;s releases. (Source: https://x.com/ericzakariasson/status/2130036541796102233)</summary>
-  </entry>
-  <entry>
-    <title>Grok Bot › Teams &amp; delegation: Grok Build agents are now multiplayer by default (via @build)</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2130018821020987417"/>
-    <link rel="related" href="https://x.com/build/status/2130018821020987417"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2130018821020987417</id>
-    <published>2026-12-07T20:18:31.000Z</published>
-    <updated>2026-12-08T05:03:37-07:00</updated>
-    <author><name>@poteto</name></author>
-    <category term="edition-2026-12-08"/>
-    <summary>@poteto quoting @build&#x27;s 31-second silent promo: a teammate tags @Build in Slack to implement a Figma design, others add requests in the thread, the agent asks one teammate to allow their personal Datadog connection, then replies with the PR, a dashboard and a video demo. Works from Slack, Microsoft Teams, Linear, Jira and GitHub.
-• Replace standups with one multiplayer project: Collaborate where the work gets done: in one multiplayer project it&#x27;s immediately obvious what&#x27;s done and what&#x27;s next, which cuts mythical-man-month communication overhead and replaces standups and planning meetings. @poteto says the team rewrote all of Cursor, 3-10x faster on multiple metrics, in a single multiplayer project with 28 people in one chat over 69 days.
-• Borrow teammates&#x27; expert bots: Use team bots to share expertise: @poteto regularly uses bots others have built, from data bots to GTM bots set up by domain experts, so his own bots get high-quality context.
-• 0:14 Tag @Build where your team already works: Grok Build agents are multiplayer by default: tag @Build in Slack, Microsoft Teams, Linear, Jira or GitHub and teammates can steer the same agent while it works. It replies right away, posts live progress, and asks the right person in the thread for permission, such as using their own Datadog connection. (Source: https://x.com/build/status/2130018821020987417)</summary>
-  </entry>
-  <entry>
-    <title>Grok Bot › Personal admin &amp; money: Have a finance bot update an overview page daily</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2130001578413469878"/>
-    <link rel="related" href="https://x.com/Baconbrix/status/2130001578413469878"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2130001578413469878</id>
-    <published>2026-12-07T18:08:44.000Z</published>
-    <updated>2026-12-08T05:03:37-07:00</updated>
-    <author><name>@Baconbrix</name></author>
-    <category term="edition-2026-12-08"/>
-    <summary>• Have a finance bot update an overview page daily: Baconbrix has his finance bot update an overview page every morning. (Source: https://x.com/Baconbrix/status/2130001578413469878)</summary>
-  </entry>
-  <entry>
-    <title>Code quality › Codebase structure: Every 6 months, delete your codebase</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2129999390169292821"/>
-    <link rel="related" href="https://x.com/dexhorthy/status/2129999390169292821"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2129999390169292821</id>
-    <published>2026-12-07T18:00:02.000Z</published>
-    <updated>2026-12-08T05:03:37-07:00</updated>
-    <author><name>@dexhorthy</name></author>
-    <category term="edition-2026-12-08"/>
-    <summary>25-second clip from the AI That Works code-quality episode (full episode https://youtu.be/pg9lbGDUZUs, already on this site), riffing on @NotTuxedoSam&#x27;s post: if you liked &#x27;every 6 months delete your CLAUDE.md&#x27;, you&#x27;ll love &#x27;every 6 months delete your codebase&#x27;.
-• 0:00 Verification makes rewrites cheap: Treat it as a test of your verification and back pressure: if you can check that the system does what you want, you can rewrite the whole codebase whenever you want, even every quarter or every week. (Source: https://x.com/dexhorthy/status/2129999390169292821)</summary>
-  </entry>
-  <entry>
-    <title>Workflows › Planning &amp; process: Order agent plans from product down to program design</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2129983192631517350"/>
-    <link rel="related" href="https://x.com/dexhorthy/status/2129983192631517350"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2129983192631517350</id>
-    <published>2026-12-07T16:55:40.000Z</published>
-    <updated>2026-12-08T05:03:37-07:00</updated>
-    <author><name>@dexhorthy</name></author>
-    <category term="edition-2026-12-08"/>
-    <summary>• Order agent plans from product down to program design: Structure what the agent writes for you top-down: product, behavior and error handling first, then system architecture, then program design. You can read top to bottom, change the big stuff early, and spend less attention as it gets into details. (Source: https://x.com/dexhorthy/status/2129983192631517350)</summary>
-  </entry>
-  <entry>
-    <title>Testing &amp; verification › Runtime &amp; end-to-end checks: Agent-friendly means fast, deterministic scenario runs</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2129795265284702473"/>
-    <link rel="related" href="https://x.com/ccheever/status/2129795265284702473"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2129795265284702473</id>
-    <published>2026-12-07T04:28:55.000Z</published>
-    <updated>2026-12-07T05:07:49-07:00</updated>
-    <author><name>@ccheever</name></author>
-    <category term="edition-2026-12-07"/>
-    <summary>• Agent-friendly means fast, deterministic scenario runs: What makes a framework agent-friendly: give agents very fast, deterministic ways to run through scenarios and verify things about them. @ccheever said this about the Exact game engine. (Source: https://x.com/ccheever/status/2129795265284702473)</summary>
-  </entry>
-  <entry>
-    <title>Prompting › Steering &amp; context: One context window per task, and trust compaction</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2129794822898864402"/>
-    <link rel="related" href="https://x.com/GeoffreyHuntley/status/2129794822898864402"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2129794822898864402</id>
-    <published>2026-12-07T04:27:10.000Z</published>
-    <updated>2026-12-07T05:07:49-07:00</updated>
-    <author><name>@GeoffreyHuntley</name></author>
-    <category term="edition-2026-12-07"/>
-    <summary>• One context window per task, and trust compaction: Use one context window per task, don&#x27;t be reckless with what you load into it, and lean on compaction. Huntley isn&#x27;t sure &quot;the dumb zone&quot; still applies: compaction is pretty great now, unlike 1.5 years ago when the term was coined. (Source: https://x.com/GeoffreyHuntley/status/2129794822898864402)</summary>
-  </entry>
-  <entry>
-    <title>Workflows › Delegation &amp; agent teams: Factory Workstreams for many agent threads</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2129727600247353720"/>
-    <link rel="related" href="https://x.com/EnoReyes/status/2129727600247353720"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2129727600247353720</id>
-    <published>2026-12-07T00:00:02.000Z</published>
-    <updated>2026-12-07T05:07:49-07:00</updated>
-    <author><name>@EnoReyes</name></author>
-    <category term="edition-2026-12-07"/>
-    <summary>• Factory Workstreams for many agent threads: Tired of keeping track of dozens of separate agent conversations in Factory? @EnoReyes suggests trying Workstreams, which should make that experience more streamlined. (Source: https://x.com/EnoReyes/status/2129727600247353720)</summary>
-  </entry>
-  <entry>
-    <title>Software factories › Measurement &amp; improvement: The Case for AI Systems Engineering</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-url-latent-space-aisys"/>
-    <link rel="related" href="https://latent.space/p/aisys/"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-url-latent-space-aisys</id>
-    <published>2026-12-06T23:27:08.000Z</published>
-    <updated>2026-12-07T05:07:49-07:00</updated>
-    <author><name>@swyx</name></author>
-    <category term="edition-2026-12-07"/>
-    <summary>• Diagnose with the four bounds: When AI can&#x27;t do a task, find which bound you&#x27;re hitting: intelligence (the model isn&#x27;t smart enough at any budget), efficiency (too expensive in time or money), context (the agent isn&#x27;t given what it needs: RAG, context layer, memory), or throughput (not enough compute, rate limits, sandbox CPU or memory). Then reach for that bound&#x27;s standard fixes.
-• Apply the Theory of Constraints to AI work: Use Goldratt&#x27;s loop: identify the constraint, decide how to exploit it, subordinate everything else to that, elevate it, repeat. If throughput is capped at a bottleneck and AI floods work in progress (PRs, prototypes, branches), cycle time explodes instead of shrinking, and most constraints are policy (handoffs, batching, rituals), not physics.
-• Give agents their own performance logs: Higher-leverage than tweaking reasoning effort, skills or harnesses: fix missing information flows and feedback loops. Giving agents (or humans) access to their own performance, production, build or token-efficiency logs is often enough for them to improve themselves. (Source: https://latent.space/p/aisys/)</summary>
   </entry>
 </feed>
