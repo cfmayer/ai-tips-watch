@@ -6,7 +6,7 @@
   "scope_short": "Grok Bot, Cursor, agent skills, prompting and AI coding workflows",
   "scope_about": "Grok Bot and other AI tools (coding agents, Cursor, Claude Code, Codex, agent skills, prompting and workflows)"
  },
- "last_run": "2026-12-14T05:09:04-07:00",
+ "last_run": "2026-12-15T05:08:27-07:00",
  "window": {
   "start": "2026-11-12",
   "end": "2026-11-19"
@@ -243,6 +243,14 @@
    "window": "2026-12-13T12:05:00Z/2026-12-14T12:06:00Z",
    "tips_added": 11,
    "sources_added": 8,
+   "source_summaries_updated": 0
+  },
+  {
+   "at": "2026-12-15T05:08:27-07:00",
+   "edition": "2026-12-15",
+   "window": "2026-12-14T12:06:00Z/2026-12-15T12:06:00Z",
+   "tips_added": 28,
+   "sources_added": 10,
    "source_summaries_updated": 0
   }
  ],
@@ -11583,6 +11591,555 @@
    "added_at": "2026-12-14T05:09:04-07:00",
    "edition": "2026-12-14",
    "source_id": "x-2132158625691078896"
+  },
+  {
+   "source_type": "video",
+   "date": "2026-12-15",
+   "source_url": "https://x.com/bot/status/2132582066567123369",
+   "author": "bot",
+   "posted_at": "2026-12-14T21:02:40.000Z",
+   "id": "x-2132582066567123369-0",
+   "topic": "Grok Bot",
+   "subcategory": "Releases & features",
+   "title": "Ask for an app in plain words",
+   "tip": "Type a request like \"Build a synthesizer app\" and the bot builds it, then replies with an app preview card and a Publish button when it's ready.",
+   "tags": [
+    "apps",
+    "publish"
+   ],
+   "source_id": "x-2132582066567123369",
+   "video_timestamp": "0:00",
+   "added_at": "2026-12-15T05:08:27-07:00",
+   "edition": "2026-12-15"
+  },
+  {
+   "source_type": "video",
+   "date": "2026-12-15",
+   "source_url": "https://x.com/bot/status/2132582066567123369",
+   "author": "bot",
+   "posted_at": "2026-12-14T21:02:40.000Z",
+   "id": "x-2132582066567123369-12",
+   "topic": "Grok Bot",
+   "subcategory": "Releases & features",
+   "title": "Share a built app with teammates or the world",
+   "tip": "A published app opens full-screen with a Share button; share it with teammates or publicly. Other example asks shown: \"Make an app for ARR tracking\" and \"Help me furnish my living room\".",
+   "tags": [
+    "apps",
+    "sharing"
+   ],
+   "source_id": "x-2132582066567123369",
+   "video_timestamp": "0:12",
+   "added_at": "2026-12-15T05:08:27-07:00",
+   "edition": "2026-12-15"
+  },
+  {
+   "source_type": "post",
+   "date": "2026-12-15",
+   "source_url": "https://x.com/Baconbrix/status/2132585206523822562",
+   "author": "Baconbrix",
+   "posted_at": "2026-12-14T21:15:09.000Z",
+   "id": "x-2132585206523822562",
+   "topic": "Grok Bot",
+   "subcategory": "Connectors & apps",
+   "title": "Ask for custom MCP servers to replace single-purpose apps",
+   "tip": "Grok Bot can now deploy things itself, so you can ask it for custom MCP servers that add your own tools to the chat. Baconbrix replaced his smart-home and apartment-delivery apps this way; they now show up right in the chat.",
+   "tags": [
+    "mcp",
+    "apps",
+    "deploy"
+   ],
+   "added_at": "2026-12-15T05:08:27-07:00",
+   "edition": "2026-12-15",
+   "source_id": "x-2132585206523822562"
+  },
+  {
+   "source_type": "post",
+   "date": "2026-12-15",
+   "source_url": "https://x.com/ericzakariasson/status/2132692911766856104",
+   "author": "ericzakariasson",
+   "posted_at": "2026-12-15T04:23:08.000Z",
+   "id": "x-2132692911766856104-apps",
+   "topic": "Grok Bot",
+   "subcategory": "Releases & features",
+   "title": "1.11.3: build and publish web apps from chat",
+   "tip": "Bots can build and publish web apps from your chat: a Publish card, an App secrets card, and an Apps section in the Library. The bot checks who can open a published app, and a protected public app gets a generated password on the Secrets card. A routine's cloud agents can update and republish existing apps.",
+   "tags": [
+    "1.11.3",
+    "apps",
+    "publish"
+   ],
+   "added_at": "2026-12-15T05:08:27-07:00",
+   "edition": "2026-12-15",
+   "source_id": "x-2132692911766856104"
+  },
+  {
+   "source_type": "post",
+   "date": "2026-12-15",
+   "source_url": "https://x.com/ericzakariasson/status/2132692911766856104",
+   "author": "ericzakariasson",
+   "posted_at": "2026-12-15T04:23:08.000Z",
+   "id": "x-2132692911766856104-outlook",
+   "topic": "Grok Bot",
+   "subcategory": "Automation & routines",
+   "title": "1.11.3: start a routine on new Outlook mail",
+   "tip": "Routines can now trigger when new mail reaches a connected Outlook account, and they run as soon as the message arrives.",
+   "tags": [
+    "1.11.3",
+    "routines",
+    "outlook"
+   ],
+   "added_at": "2026-12-15T05:08:27-07:00",
+   "edition": "2026-12-15",
+   "source_id": "x-2132692911766856104"
+  },
+  {
+   "source_type": "post",
+   "date": "2026-12-15",
+   "source_url": "https://x.com/ericzakariasson/status/2132692911766856104",
+   "author": "ericzakariasson",
+   "posted_at": "2026-12-15T04:23:08.000Z",
+   "id": "x-2132692911766856104-onenote",
+   "topic": "Grok Bot",
+   "subcategory": "Connectors & apps",
+   "title": "1.11.3: connect OneNote",
+   "tip": "Connect OneNote so a bot can read and write your notebooks, sections and pages. When the bot's computer hits a sign-in page for a site with a saved login, it now fills it in and keeps going, and uses a connected connector instead of handing you the computer.",
+   "tags": [
+    "1.11.3",
+    "onenote",
+    "logins"
+   ],
+   "added_at": "2026-12-15T05:08:27-07:00",
+   "edition": "2026-12-15",
+   "source_id": "x-2132692911766856104"
+  },
+  {
+   "source_type": "post",
+   "date": "2026-12-15",
+   "source_url": "https://x.com/ericzakariasson/status/2132692911766856104",
+   "author": "ericzakariasson",
+   "posted_at": "2026-12-15T04:23:08.000Z",
+   "id": "x-2132692911766856104-meet",
+   "topic": "Grok Bot",
+   "subcategory": "Meetings",
+   "title": "1.11.3: meeting chat commands",
+   "tip": "Bots in the same meeting share one tile, and the meeting chat answers /bot list, /bot help and /bot kick.",
+   "tags": [
+    "1.11.3",
+    "meetings"
+   ],
+   "added_at": "2026-12-15T05:08:27-07:00",
+   "edition": "2026-12-15",
+   "source_id": "x-2132692911766856104"
+  },
+  {
+   "source_type": "post",
+   "date": "2026-12-15",
+   "source_url": "https://x.com/ericzakariasson/status/2132692911766856104",
+   "author": "ericzakariasson",
+   "posted_at": "2026-12-15T04:23:08.000Z",
+   "id": "x-2132692911766856104-skills",
+   "topic": "Grok Bot",
+   "subcategory": "Releases & features",
+   "title": "1.11.3: personal bots keep their own skills",
+   "tip": "A personal bot can learn and keep its own skills without a team; they show in the Library. Its main chat can also use recent messages from its chats in connected apps such as Notion.",
+   "tags": [
+    "1.11.3",
+    "skills",
+    "library"
+   ],
+   "added_at": "2026-12-15T05:08:27-07:00",
+   "edition": "2026-12-15",
+   "source_id": "x-2132692911766856104"
+  },
+  {
+   "source_type": "post",
+   "date": "2026-12-15",
+   "source_url": "https://x.com/ericzakariasson/status/2132569761397735582",
+   "author": "ericzakariasson",
+   "posted_at": "2026-12-14T20:13:47.000Z",
+   "id": "x-2132569761397735582-yes",
+   "topic": "Grok Bot",
+   "subcategory": "Releases & features",
+   "title": "1.11.2: reply \"yes\" to approve a card",
+   "tip": "Saying yes in chat approves a single open approval card, the same as tapping Yes or Pay.",
+   "tags": [
+    "1.11.2",
+    "approvals"
+   ],
+   "added_at": "2026-12-15T05:08:27-07:00",
+   "edition": "2026-12-15",
+   "source_id": "x-2132569761397735582"
+  },
+  {
+   "source_type": "post",
+   "date": "2026-12-15",
+   "source_url": "https://x.com/ericzakariasson/status/2132569761397735582",
+   "author": "ericzakariasson",
+   "posted_at": "2026-12-14T20:13:47.000Z",
+   "id": "x-2132569761397735582-attach",
+   "topic": "Grok Bot",
+   "subcategory": "Connectors & apps",
+   "title": "1.11.2: Outlook and Greenhouse attachments",
+   "tip": "The bot can download attachments from your Outlook email and from Greenhouse.",
+   "tags": [
+    "1.11.2",
+    "outlook",
+    "greenhouse"
+   ],
+   "added_at": "2026-12-15T05:08:27-07:00",
+   "edition": "2026-12-15",
+   "source_id": "x-2132569761397735582"
+  },
+  {
+   "source_type": "post",
+   "date": "2026-12-15",
+   "source_url": "https://x.com/ericzakariasson/status/2132569761397735582",
+   "author": "ericzakariasson",
+   "posted_at": "2026-12-14T20:13:47.000Z",
+   "id": "x-2132569761397735582-repo",
+   "topic": "Grok Bot",
+   "subcategory": "Releases & features",
+   "title": "1.11.2: connect a repo mid-task",
+   "tip": "When a task needs a code repository, the bot asks you to connect it and picks the task back up once you do.",
+   "tags": [
+    "1.11.2",
+    "repos"
+   ],
+   "added_at": "2026-12-15T05:08:27-07:00",
+   "edition": "2026-12-15",
+   "source_id": "x-2132569761397735582"
+  },
+  {
+   "source_type": "post",
+   "date": "2026-12-15",
+   "source_url": "https://x.com/ericzakariasson/status/2132569761397735582",
+   "author": "ericzakariasson",
+   "posted_at": "2026-12-14T20:13:47.000Z",
+   "id": "x-2132569761397735582-voice",
+   "topic": "Grok Bot",
+   "subcategory": "Releases & features",
+   "title": "1.11.2: voice chat can see your screen",
+   "tip": "During a voice chat, the voice can see a screen you pick and talk about it.",
+   "tags": [
+    "1.11.2",
+    "voice",
+    "screen"
+   ],
+   "added_at": "2026-12-15T05:08:27-07:00",
+   "edition": "2026-12-15",
+   "source_id": "x-2132569761397735582"
+  },
+  {
+   "source_type": "post",
+   "date": "2026-12-15",
+   "source_url": "https://x.com/ericzakariasson/status/2132569761397735582",
+   "author": "ericzakariasson",
+   "posted_at": "2026-12-14T20:13:47.000Z",
+   "id": "x-2132569761397735582-teams",
+   "topic": "Grok Bot",
+   "subcategory": "Teams & delegation",
+   "title": "1.11.2: team reactions, cross-team bots, invite links",
+   "tip": "Teammates can react to messages in their chat with a Team Bot and in its task threads, and the bot wakes for the reaction. A bot can find and message bots on other teams you're allowed to use. Team admins can turn off invite links so only email invites work.",
+   "tags": [
+    "1.11.2",
+    "teams"
+   ],
+   "added_at": "2026-12-15T05:08:27-07:00",
+   "edition": "2026-12-15",
+   "source_id": "x-2132569761397735582"
+  },
+  {
+   "source_type": "post",
+   "date": "2026-12-15",
+   "source_url": "https://x.com/ericzakariasson/status/2132605256504955043",
+   "author": "ericzakariasson",
+   "posted_at": "2026-12-14T22:34:49.000Z",
+   "id": "x-2132605256504955043-pyramid",
+   "topic": "Prompting",
+   "subcategory": "Prompt templates",
+   "title": "SDLC-reinvention prompt: the inverted pyramid of constraints",
+   "tip": "Paste the prompt to have an agent audit your repo for agent-driven development. Its core rule: push recurring guidance as high as possible — 1) architecture and APIs, 2) types, linters and CI gates, 3) agent rules and skills (advisory, rots quickly), 4) human review comments (never leave a recurring correction there). Optional inputs: recent agent mistakes, high-churn areas, and a mode (audit-only, audit + plan, or audit + quick wins).",
+   "tags": [
+    "sdlc",
+    "prompt",
+    "constraints"
+   ],
+   "credit": "Quoting @build's guide \"Reinventing the SDLC around superintelligence\"",
+   "added_at": "2026-12-15T05:08:27-07:00",
+   "edition": "2026-12-15",
+   "source_id": "x-2132605256504955043"
+  },
+  {
+   "source_type": "post",
+   "date": "2026-12-15",
+   "source_url": "https://x.com/ericzakariasson/status/2132605256504955043",
+   "author": "ericzakariasson",
+   "posted_at": "2026-12-14T22:34:49.000Z",
+   "id": "x-2132605256504955043-viral",
+   "topic": "Code quality",
+   "subcategory": "Lint rules & bans",
+   "title": "Hunt viral suppressions before agents copy them",
+   "tip": "Search for eslint-disable, @ts-ignore, @ts-expect-error, #[allow(...)], # noqa and type-ignore comments: agents copy them and spread the pattern. When you add a lint, clean up every existing violation and enforce it in CI instead of leaving suppressions behind.",
+   "tags": [
+    "lint",
+    "suppressions",
+    "ci"
+   ],
+   "added_at": "2026-12-15T05:08:27-07:00",
+   "edition": "2026-12-15",
+   "source_id": "x-2132605256504955043"
+  },
+  {
+   "source_type": "post",
+   "date": "2026-12-15",
+   "source_url": "https://x.com/ericzakariasson/status/2132605256504955043",
+   "author": "ericzakariasson",
+   "posted_at": "2026-12-14T22:34:49.000Z",
+   "id": "x-2132605256504955043-trace",
+   "topic": "Code quality",
+   "subcategory": "Anti-patterns & fixes",
+   "title": "Fix the example the agent copied",
+   "tip": "For a recent agent mistake (or revert/fixup commit), read the neighboring files the agent would have read and find the existing pattern or API that led it astray. Fix that root example before adding any new instruction.",
+   "tags": [
+    "root cause",
+    "codebase as memory"
+   ],
+   "added_at": "2026-12-15T05:08:27-07:00",
+   "edition": "2026-12-15",
+   "source_id": "x-2132605256504955043"
+  },
+  {
+   "source_type": "post",
+   "date": "2026-12-15",
+   "source_url": "https://x.com/ericzakariasson/status/2132605256504955043",
+   "author": "ericzakariasson",
+   "posted_at": "2026-12-14T22:34:49.000Z",
+   "id": "x-2132605256504955043-eyes",
+   "topic": "Testing & verification",
+   "subcategory": "Runtime & end-to-end checks",
+   "title": "Give agents hands and eyes",
+   "tip": "Find where agents are a \"brain in a vat\" (can edit and guess but can't run the software and observe the result). Pick one high-churn feature and give agents a small driving CLI plus a feature/entry-point map to run the app, reach the feature and capture evidence suited to the domain (video/screenshots and perf traces for UI, golden fixtures for pipelines, telemetry queries for services).",
+   "tags": [
+    "verification",
+    "cli",
+    "evidence"
+   ],
+   "added_at": "2026-12-15T05:08:27-07:00",
+   "edition": "2026-12-15",
+   "source_id": "x-2132605256504955043"
+  },
+  {
+   "source_type": "post",
+   "date": "2026-12-15",
+   "source_url": "https://x.com/ericzakariasson/status/2132605256504955043",
+   "author": "ericzakariasson",
+   "posted_at": "2026-12-14T22:34:49.000Z",
+   "id": "x-2132605256504955043-ablate",
+   "topic": "Agent skills & setup",
+   "subcategory": "Harnesses & tools",
+   "title": "Ablate your agent rules",
+   "tip": "Audit AGENTS.md, CLAUDE.md, .cursor/rules and skills for stale, contradictory or already-enforced rules. For 1–3 costly or doubtful rules, run representative tasks with and without each rule and delete the ones that don't measurably help.",
+   "tags": [
+    "agents.md",
+    "rules",
+    "ablation"
+   ],
+   "added_at": "2026-12-15T05:08:27-07:00",
+   "edition": "2026-12-15",
+   "source_id": "x-2132605256504955043"
+  },
+  {
+   "source_type": "post",
+   "date": "2026-12-15",
+   "source_url": "https://x.com/ericzakariasson/status/2132605256504955043",
+   "author": "ericzakariasson",
+   "posted_at": "2026-12-14T22:34:49.000Z",
+   "id": "x-2132605256504955043-evidence",
+   "topic": "Workflows",
+   "subcategory": "Planning & process",
+   "title": "State the evidence before the fix",
+   "tip": "Before modifying code, have the agent state the exact artifact that will prove the change worked, then produce it. Cold-start test any new CLI, script or feature map to confirm it hits the changed behavior, and ship in small reviewable slices.",
+   "tags": [
+    "evidence",
+    "verification"
+   ],
+   "added_at": "2026-12-15T05:08:27-07:00",
+   "edition": "2026-12-15",
+   "source_id": "x-2132605256504955043"
+  },
+  {
+   "source_type": "post",
+   "date": "2026-12-15",
+   "source_url": "https://x.com/ericzakariasson/status/2102853511637774551",
+   "author": "ericzakariasson",
+   "posted_at": "2026-09-23T20:12:00.000Z",
+   "id": "x-2102853511637774551-pertask",
+   "topic": "Agent skills & setup",
+   "subcategory": "Harnesses & tools",
+   "title": "Harness token-efficiency prompt: measure cost per task",
+   "tip": "Eric's prompt for improving an agent harness targets price-weighted token cost per completed task with no drop in quality. Measure per task, not per request (a change that shrinks requests but adds turns can cost more), and weight output, uncached input and cached input by their prices.",
+   "tags": [
+    "tokens",
+    "cost",
+    "harness"
+   ],
+   "added_at": "2026-12-15T05:08:27-07:00",
+   "edition": "2026-12-15",
+   "source_id": "x-2102853511637774551"
+  },
+  {
+   "source_type": "post",
+   "date": "2026-12-15",
+   "source_url": "https://x.com/ericzakariasson/status/2102853511637774551",
+   "author": "ericzakariasson",
+   "posted_at": "2026-09-23T20:12:00.000Z",
+   "id": "x-2102853511637774551-conserve",
+   "topic": "Prompting",
+   "subcategory": "Steering & context",
+   "title": "Don't tell the model to save tokens",
+   "tip": "Change what the harness sends, not how hard the model tries: a harness that told its model to avoid wasting tokens found it grew reluctant to take on ambitious tasks and sometimes quit.",
+   "tags": [
+    "tokens",
+    "system prompt"
+   ],
+   "added_at": "2026-12-15T05:08:27-07:00",
+   "edition": "2026-12-15",
+   "source_id": "x-2102853511637774551"
+  },
+  {
+   "source_type": "post",
+   "date": "2026-12-15",
+   "source_url": "https://x.com/ericzakariasson/status/2102853511637774551",
+   "author": "ericzakariasson",
+   "posted_at": "2026-09-23T20:12:00.000Z",
+   "id": "x-2102853511637774551-defs",
+   "topic": "Prompting",
+   "subcategory": "Prompt templates",
+   "title": "Definitions, not commands, in system prompts",
+   "tip": "Replace \"DO NOT\" / \"You must\" lists with plain descriptions of what each tool does; one team cut about two-thirds of its system prompt this way. Turn reminders into constraints (\"No TODOs, no partial implementations\") and vague quantities into ranges (\"generate 20–100 tasks\").",
+   "tags": [
+    "system prompt",
+    "rewriting"
+   ],
+   "added_at": "2026-12-15T05:08:27-07:00",
+   "edition": "2026-12-15",
+   "source_id": "x-2102853511637774551"
+  },
+  {
+   "source_type": "post",
+   "date": "2026-12-15",
+   "source_url": "https://x.com/ericzakariasson/status/2102853511637774551",
+   "author": "ericzakariasson",
+   "posted_at": "2026-09-23T20:12:00.000Z",
+   "id": "x-2102853511637774551-tools",
+   "topic": "Agent skills & setup",
+   "subcategory": "Harnesses & tools",
+   "title": "Offload rarely used tool schemas",
+   "tip": "Keep high-frequency tools (read, search, edit, shell) in static context and leave only a name or pointer for the rest, discoverable on demand. Doing this for MCP tools — names in context, full schemas in one folder per server searchable with grep or jq — cut total tokens 46.9% in sessions that used them.",
+   "tags": [
+    "mcp",
+    "tools",
+    "tokens"
+   ],
+   "added_at": "2026-12-15T05:08:27-07:00",
+   "edition": "2026-12-15",
+   "source_id": "x-2102853511637774551"
+  },
+  {
+   "source_type": "post",
+   "date": "2026-12-15",
+   "source_url": "https://x.com/ericzakariasson/status/2102853511637774551",
+   "author": "ericzakariasson",
+   "posted_at": "2026-09-23T20:12:00.000Z",
+   "id": "x-2102853511637774551-cache",
+   "topic": "Agent skills & setup",
+   "subcategory": "Harnesses & tools",
+   "title": "Order requests for the longest cacheable prefix",
+   "tip": "Lay out requests as tool definitions → system instructions → [breakpoint] → setup message (skills, subagents, rules, environment) → [breakpoint] → conversation, and keep the prefix byte-identical across turns; move per-user or per-request values after the cache boundary.",
+   "tags": [
+    "caching",
+    "tokens"
+   ],
+   "added_at": "2026-12-15T05:08:27-07:00",
+   "edition": "2026-12-15",
+   "source_id": "x-2102853511637774551"
+  },
+  {
+   "source_type": "post",
+   "date": "2026-12-15",
+   "source_url": "https://x.com/Baconbrix/status/2132536126040858784",
+   "author": "Baconbrix",
+   "posted_at": "2026-12-14T18:00:07.000Z",
+   "id": "x-2132536126040858784",
+   "topic": "Code quality",
+   "subcategory": "Anti-patterns & fixes",
+   "title": "Ban tautological unit tests",
+   "tip": "Add the agent guidance \"Ban all tautological unit tests\": agents love small tests where everything is mocked and the outcome can never change. Prefer a system that's fast to fix over a slow one that rarely breaks because it's too slow to change.",
+   "tags": [
+    "unit tests",
+    "mocks",
+    "agent guidance"
+   ],
+   "added_at": "2026-12-15T05:08:27-07:00",
+   "edition": "2026-12-15",
+   "source_id": "x-2132536126040858784"
+  },
+  {
+   "source_type": "post",
+   "date": "2026-12-15",
+   "source_url": "https://x.com/Baconbrix/status/2132536914884616245",
+   "author": "Baconbrix",
+   "posted_at": "2026-12-14T18:03:15.000Z",
+   "id": "x-2132536914884616245",
+   "topic": "Grok Bot",
+   "subcategory": "Connectors & apps",
+   "title": "Connectors are shared with Grok chat",
+   "tip": "Connectors are shared across the bot and Grok chat, and most are added and configured by asking in the chat transcript for now.",
+   "tags": [
+    "connectors",
+    "grok chat"
+   ],
+   "added_at": "2026-12-15T05:08:27-07:00",
+   "edition": "2026-12-15",
+   "source_id": "x-2132536914884616245"
+  },
+  {
+   "source_type": "post",
+   "date": "2026-12-15",
+   "source_url": "https://x.com/Baconbrix/status/2132536699226030553",
+   "author": "Baconbrix",
+   "posted_at": "2026-12-14T18:02:24.000Z",
+   "id": "x-2132536699226030553",
+   "topic": "Grok Bot",
+   "subcategory": "Releases & features",
+   "title": "Turn off bot launching in Grok chat",
+   "tip": "The Grok chat app has a setting to disable launching the bot. The bot harness can also handle a new question on every other message without getting distracted.",
+   "tags": [
+    "grok chat",
+    "settings"
+   ],
+   "added_at": "2026-12-15T05:08:27-07:00",
+   "edition": "2026-12-15",
+   "source_id": "x-2132536699226030553"
+  },
+  {
+   "source_type": "post",
+   "date": "2026-12-15",
+   "source_url": "https://x.com/Baconbrix/status/2132535186164511112",
+   "author": "Baconbrix",
+   "posted_at": "2026-12-14T17:56:23.000Z",
+   "id": "x-2132535186164511112",
+   "topic": "Grok Bot",
+   "subcategory": "Teams & delegation",
+   "title": "Invite a bot to Slack for complex work",
+   "tip": "Try inviting a @bot to Slack — Baconbrix says that's primarily how they use bots for complex work at SpaceX.",
+   "tags": [
+    "slack",
+    "teams"
+   ],
+   "added_at": "2026-12-15T05:08:27-07:00",
+   "edition": "2026-12-15",
+   "source_id": "x-2132535186164511112"
   }
  ],
  "sources": [
@@ -14860,6 +15417,115 @@
    "date": "2026-12-13",
    "added_at": "2026-12-14T05:09:04-07:00",
    "edition": "2026-12-14"
+  },
+  {
+   "id": "x-2132582066567123369",
+   "type": "video",
+   "title": "Grok Bot can now build and deploy apps",
+   "author": "bot",
+   "url": "https://x.com/bot/status/2132582066567123369",
+   "posted_in": "https://x.com/poteto/status/2132685573051843012",
+   "date": "2026-12-14",
+   "duration_s": 23,
+   "summary_status": "done",
+   "has_local_copy": true,
+   "summary": "23-second @bot promo, shared by poteto (\"build apps with bot!\") and Baconbrix: apps with hosting, a database and user sign-in built in. A chat request becomes an app preview card with a Publish button, then a shareable app.",
+   "added_at": "2026-12-15T05:08:27-07:00",
+   "edition": "2026-12-15"
+  },
+  {
+   "id": "x-2132692911766856104",
+   "type": "post",
+   "title": "Grok Bot 1.11.3: apps, Outlook mail routines, OneNote",
+   "author": "ericzakariasson",
+   "url": "https://x.com/ericzakariasson/status/2132692911766856104",
+   "date": "2026-12-15",
+   "summary": "Release post plus grok.com/product/bot/changelog details.",
+   "added_at": "2026-12-15T05:08:27-07:00",
+   "edition": "2026-12-15"
+  },
+  {
+   "id": "x-2132569761397735582",
+   "type": "post",
+   "title": "Grok Bot 1.11.2: say yes to approve, email attachments, repos",
+   "author": "ericzakariasson",
+   "url": "https://x.com/ericzakariasson/status/2132569761397735582",
+   "date": "2026-12-14",
+   "summary": "Release post plus grok.com/product/bot/changelog details.",
+   "added_at": "2026-12-15T05:08:27-07:00",
+   "edition": "2026-12-15"
+  },
+  {
+   "id": "x-2132605256504955043",
+   "type": "post",
+   "title": "Prompt: reinvent your repo's SDLC for coding agents",
+   "author": "ericzakariasson",
+   "url": "https://x.com/ericzakariasson/status/2132605256504955043",
+   "date": "2026-12-14",
+   "summary": "A long paste-in prompt that has an agent audit a repo (codebase as memory, self-verification, formal-verification targets, rule ablation, one feedback loop) and then follow execution rules. It accompanies @build's guide \"Reinventing the SDLC around superintelligence\" (grok.com/news/reinvent-the-sdlc-around-superintelligence).",
+   "added_at": "2026-12-15T05:08:27-07:00",
+   "edition": "2026-12-15"
+  },
+  {
+   "id": "x-2102853511637774551",
+   "type": "post",
+   "title": "Prompt: improve your agent harness's token efficiency",
+   "author": "ericzakariasson",
+   "url": "https://x.com/ericzakariasson/status/2102853511637774551",
+   "date": "2026-09-23",
+   "summary": "Eric's September prompt built on Cursor's harness lessons, reshared on Dec 15 as \"also a banger\" (x.com/ericzakariasson/status/2132630307631460475). Figures in it come from one team's production agent; one round of changes cut overall token cost about 7%.",
+   "added_at": "2026-12-15T05:08:27-07:00",
+   "edition": "2026-12-15"
+  },
+  {
+   "id": "x-2132585206523822562",
+   "type": "post",
+   "title": null,
+   "author": "Baconbrix",
+   "url": "https://x.com/Baconbrix/status/2132585206523822562",
+   "date": "2026-12-15",
+   "added_at": "2026-12-15T05:08:27-07:00",
+   "edition": "2026-12-15"
+  },
+  {
+   "id": "x-2132536126040858784",
+   "type": "post",
+   "title": null,
+   "author": "Baconbrix",
+   "url": "https://x.com/Baconbrix/status/2132536126040858784",
+   "date": "2026-12-15",
+   "added_at": "2026-12-15T05:08:27-07:00",
+   "edition": "2026-12-15"
+  },
+  {
+   "id": "x-2132536914884616245",
+   "type": "post",
+   "title": null,
+   "author": "Baconbrix",
+   "url": "https://x.com/Baconbrix/status/2132536914884616245",
+   "date": "2026-12-15",
+   "added_at": "2026-12-15T05:08:27-07:00",
+   "edition": "2026-12-15"
+  },
+  {
+   "id": "x-2132536699226030553",
+   "type": "post",
+   "title": null,
+   "author": "Baconbrix",
+   "url": "https://x.com/Baconbrix/status/2132536699226030553",
+   "date": "2026-12-15",
+   "added_at": "2026-12-15T05:08:27-07:00",
+   "edition": "2026-12-15"
+  },
+  {
+   "id": "x-2132535186164511112",
+   "type": "post",
+   "title": null,
+   "author": "Baconbrix",
+   "url": "https://x.com/Baconbrix/status/2132535186164511112",
+   "date": "2026-12-15",
+   "added_at": "2026-12-15T05:08:27-07:00",
+   "edition": "2026-12-15"
   }
  ],
  "schema_version": 2
