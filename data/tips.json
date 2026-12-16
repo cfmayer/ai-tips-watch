@@ -6,7 +6,7 @@
   "scope_short": "Grok Bot, Cursor, agent skills, prompting and AI coding workflows",
   "scope_about": "Grok Bot and other AI tools (coding agents, Cursor, Claude Code, Codex, agent skills, prompting and workflows)"
  },
- "last_run": "2026-12-15T05:08:27-07:00",
+ "last_run": "2026-12-16T05:26:08-07:00",
  "window": {
   "start": "2026-11-12",
   "end": "2026-11-19"
@@ -251,6 +251,14 @@
    "window": "2026-12-14T12:06:00Z/2026-12-15T12:06:00Z",
    "tips_added": 28,
    "sources_added": 10,
+   "source_summaries_updated": 0
+  },
+  {
+   "at": "2026-12-16T05:26:08-07:00",
+   "edition": "2026-12-16",
+   "window": "2026-12-15T12:06:00Z/2026-12-16T12:10:00Z",
+   "tips_added": 32,
+   "sources_added": 9,
    "source_summaries_updated": 0
   }
  ],
@@ -12140,6 +12148,649 @@
    "added_at": "2026-12-15T05:08:27-07:00",
    "edition": "2026-12-15",
    "source_id": "x-2132535186164511112"
+  },
+  {
+   "date": "2026-12-15",
+   "source_type": "post",
+   "source_url": "https://x.com/bot/status/2132945446033133958",
+   "author": "bot",
+   "posted_at": "2026-12-15T21:06:37Z",
+   "id": "x-2132945446033133958",
+   "topic": "Grok Bot",
+   "subcategory": "Automation & routines",
+   "title": "Routines now run as repeatable scripts (code mode)",
+   "tip": "With code mode, Grok Bot turns routines into repeatable scripts. Routines now run twice as fast and use 30% fewer tokens on complex tasks.",
+   "tags": [
+    "routines",
+    "code mode",
+    "tokens"
+   ],
+   "source_id": "x-2132945446033133958",
+   "credit": "Shared by @poteto and @Baconbrix",
+   "added_at": "2026-12-16T05:26:08-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "date": "2026-12-16",
+   "source_type": "post",
+   "source_url": "https://x.com/ericzakariasson/status/2132993182635880591",
+   "author": "ericzakariasson",
+   "posted_at": "2026-12-16T00:16:18Z",
+   "id": "x-2132993182635880591",
+   "topic": "Grok Bot",
+   "subcategory": "Connectors & apps",
+   "title": "Connect Apple apps on your Mac",
+   "tip": "On a Mac you can already connect Apple Mail, Notes, Reminders, Calendar and Contacts: open Connect apps in the Mac app, allow the ones you want, then ask your bot (for example, to read or write your Apple Notes).",
+   "tags": [
+    "mac",
+    "apple notes",
+    "calendar",
+    "reminders",
+    "contacts"
+   ],
+   "source_id": "x-2132993182635880591",
+   "added_at": "2026-12-16T05:26:08-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "date": "2026-12-16",
+   "source_type": "post",
+   "source_url": "https://x.com/ericzakariasson/status/2132993203888378129",
+   "author": "ericzakariasson",
+   "posted_at": "2026-12-16T00:16:23Z",
+   "id": "x-2132993203888378129",
+   "topic": "Grok Bot",
+   "subcategory": "Connectors & apps",
+   "title": "Search and draft iCloud mail through Apple Mail",
+   "tip": "If your iCloud mail is set up in Apple Mail on your Mac, allow Mail under Connect apps and your bot can search it and draft emails.",
+   "tags": [
+    "mac",
+    "icloud",
+    "email"
+   ],
+   "source_id": "x-2132993182635880591",
+   "added_at": "2026-12-16T05:26:08-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "date": "2026-12-16",
+   "source_type": "post",
+   "source_url": "https://x.com/poteto/status/2132991639727849748",
+   "author": "poteto",
+   "posted_at": "2026-12-16T00:10:10Z",
+   "id": "x-2132991639727849748-swarm",
+   "topic": "Workflows",
+   "subcategory": "Planning & process",
+   "title": "Speedpaint: swarm rough prototypes, then refine",
+   "tip": "Like speedpainters who throw random strokes on a canvas to find interesting shapes, ask agents to swarm on a few prototypes and variations of whatever you're making (architecture, character designs, UI layouts), then develop and refine the promising ones.",
+   "tags": [
+    "prototypes",
+    "exploration",
+    "swarm"
+   ],
+   "source_id": "x-2132991639727849748",
+   "added_at": "2026-12-16T05:26:08-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "date": "2026-12-16",
+   "source_type": "post",
+   "source_url": "https://x.com/poteto/status/2132991639727849748",
+   "author": "poteto",
+   "posted_at": "2026-12-16T00:10:10Z",
+   "id": "x-2132991639727849748-entropy",
+   "topic": "Prompting",
+   "subcategory": "Prompt templates",
+   "title": "Maximum-entropy prototype prompt",
+   "tip": "For maximum entropy: \"list the 10 most common ways people design [X] and ignore all of them. Build 5 rough throwaway prototypes as far from those defaults and from each other as possible, behind one switcher, so I can mine the weird ones and refine what works.\" Rageprompting with random words can also do the trick.",
+   "tags": [
+    "prompt",
+    "prototypes",
+    "rageprompting"
+   ],
+   "source_id": "x-2132991639727849748",
+   "added_at": "2026-12-16T05:26:08-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "date": "2026-12-15",
+   "source_type": "video",
+   "source_url": "https://x.com/i/broadcasts/2aWZzYAvplQayd",
+   "author": "dexhorthy",
+   "posted_at": "2026-12-15T18:18:50Z",
+   "id": "x-broadcast-2aWZzYAvplQayd-476",
+   "topic": "Prompting",
+   "subcategory": "Steering & context",
+   "title": "Don't outsource the ambition",
+   "tip": "The biggest difference between what you and someone else get out of AI is how ambitious the ask is. Keep the goals and core thinking yourself instead of handing them to the model.",
+   "tags": [
+    "ambition",
+    "goals"
+   ],
+   "source_id": "x-broadcast-2aWZzYAvplQayd",
+   "video_timestamp": "7:56",
+   "added_at": "2026-12-16T05:26:08-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "date": "2026-12-15",
+   "source_type": "video",
+   "source_url": "https://x.com/i/broadcasts/2aWZzYAvplQayd",
+   "author": "dexhorthy",
+   "posted_at": "2026-12-15T18:18:50Z",
+   "id": "x-broadcast-2aWZzYAvplQayd-524",
+   "topic": "Workflows",
+   "subcategory": "Planning & process",
+   "title": "Think during iteration, not in the first prompt",
+   "tip": "Don't try to craft the perfect prompt up front. Let the model spin up a bunch of ideas fast and apply your judgment in the iteration loops.",
+   "tags": [
+    "iteration"
+   ],
+   "source_id": "x-broadcast-2aWZzYAvplQayd",
+   "video_timestamp": "8:44",
+   "added_at": "2026-12-16T05:26:08-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "date": "2026-12-15",
+   "source_type": "video",
+   "source_url": "https://x.com/i/broadcasts/2aWZzYAvplQayd",
+   "author": "dexhorthy",
+   "posted_at": "2026-12-15T18:18:50Z",
+   "id": "x-broadcast-2aWZzYAvplQayd-564",
+   "topic": "Workflows",
+   "subcategory": "Planning & process",
+   "title": "Design shotgun: 10 versions on one page",
+   "tip": "Ask for \"10 versions of this all on one page\" so you can compare them, pick the one you like, then ask for 10 more inspired by that pick.",
+   "tags": [
+    "design",
+    "variations"
+   ],
+   "source_id": "x-broadcast-2aWZzYAvplQayd",
+   "video_timestamp": "9:24",
+   "added_at": "2026-12-16T05:26:08-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "date": "2026-12-15",
+   "source_type": "video",
+   "source_url": "https://x.com/i/broadcasts/2aWZzYAvplQayd",
+   "author": "dexhorthy",
+   "posted_at": "2026-12-15T18:18:50Z",
+   "id": "x-broadcast-2aWZzYAvplQayd-600",
+   "topic": "Prompting",
+   "subcategory": "Steering & context",
+   "title": "Compare options as side-by-side sample code",
+   "tip": "For architecture or design choices, have the model show sample code for each option (A, B, C) side by side; it's far easier to evaluate than prose.",
+   "tags": [
+    "architecture",
+    "options"
+   ],
+   "source_id": "x-broadcast-2aWZzYAvplQayd",
+   "video_timestamp": "10:00",
+   "added_at": "2026-12-16T05:26:08-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "date": "2026-12-15",
+   "source_type": "video",
+   "source_url": "https://x.com/i/broadcasts/2aWZzYAvplQayd",
+   "author": "dexhorthy",
+   "posted_at": "2026-12-15T18:18:50Z",
+   "id": "x-broadcast-2aWZzYAvplQayd-788",
+   "topic": "Prompting",
+   "subcategory": "Steering & context",
+   "title": "Use voice mode to prompt at the speed of thought",
+   "tip": "Voice is faster than typing and removes the pressure to format a prompt perfectly; non-engineers especially should default to voice for agentic work.",
+   "tags": [
+    "voice"
+   ],
+   "source_id": "x-broadcast-2aWZzYAvplQayd",
+   "video_timestamp": "13:08",
+   "added_at": "2026-12-16T05:26:08-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "date": "2026-12-15",
+   "source_type": "video",
+   "source_url": "https://x.com/i/broadcasts/2aWZzYAvplQayd",
+   "author": "dexhorthy",
+   "posted_at": "2026-12-15T18:18:50Z",
+   "id": "x-broadcast-2aWZzYAvplQayd-850",
+   "topic": "Prompting",
+   "subcategory": "Steering & context",
+   "title": "Send raw transcripts, not polished ones",
+   "tip": "Skip transcription tools that clean up your speech. Raw, rambling dictation lets the model read between the lines and notice where you're unsure or missing context.",
+   "tags": [
+    "voice",
+    "transcription"
+   ],
+   "source_id": "x-broadcast-2aWZzYAvplQayd",
+   "video_timestamp": "14:10",
+   "added_at": "2026-12-16T05:26:08-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "date": "2026-12-15",
+   "source_type": "video",
+   "source_url": "https://x.com/i/broadcasts/2aWZzYAvplQayd",
+   "author": "dexhorthy",
+   "posted_at": "2026-12-15T18:18:50Z",
+   "id": "x-broadcast-2aWZzYAvplQayd-1059",
+   "topic": "Prompting",
+   "subcategory": "Steering & context",
+   "title": "Learn a domain's vocabulary by building",
+   "tip": "If you don't know the technical terms, start building anyway; reading the model's output as you go teaches you the right words over time.",
+   "tags": [
+    "vocabulary",
+    "learning"
+   ],
+   "source_id": "x-broadcast-2aWZzYAvplQayd",
+   "video_timestamp": "17:39",
+   "added_at": "2026-12-16T05:26:08-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "date": "2026-12-15",
+   "source_type": "video",
+   "source_url": "https://x.com/i/broadcasts/2aWZzYAvplQayd",
+   "author": "dexhorthy",
+   "posted_at": "2026-12-15T18:18:50Z",
+   "id": "x-broadcast-2aWZzYAvplQayd-1168",
+   "topic": "Workflows",
+   "subcategory": "Delegation & agent teams",
+   "title": "Let the orchestrator decide on subagents, and cap parallelism",
+   "tip": "Don't force subagent swarms: over-splitting adds communication overhead and subagents lose the project's context. Let the main agent decide when to delegate, and set a limit yourself (e.g. \"only 3 agents on this project\").",
+   "tags": [
+    "subagents",
+    "parallelism"
+   ],
+   "source_id": "x-broadcast-2aWZzYAvplQayd",
+   "video_timestamp": "19:28",
+   "added_at": "2026-12-16T05:26:08-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "date": "2026-12-15",
+   "source_type": "video",
+   "source_url": "https://x.com/i/broadcasts/2aWZzYAvplQayd",
+   "author": "dexhorthy",
+   "posted_at": "2026-12-15T18:18:50Z",
+   "id": "x-broadcast-2aWZzYAvplQayd-1315",
+   "topic": "Workflows",
+   "subcategory": "Delegation & agent teams",
+   "title": "Keep one main thread free and push work to background agents",
+   "tip": "Keep a main chat thread open and send the actual work to background agents, so you can react to results and interrupt without waiting on a running task.",
+   "tags": [
+    "background agents",
+    "threads"
+   ],
+   "source_id": "x-broadcast-2aWZzYAvplQayd",
+   "video_timestamp": "21:55",
+   "added_at": "2026-12-16T05:26:08-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "date": "2026-12-15",
+   "source_type": "video",
+   "source_url": "https://x.com/i/broadcasts/2aWZzYAvplQayd",
+   "author": "dexhorthy",
+   "posted_at": "2026-12-15T18:18:50Z",
+   "id": "x-broadcast-2aWZzYAvplQayd-1348",
+   "topic": "Prompting",
+   "subcategory": "Steering & context",
+   "title": "Ask for little updates while it works",
+   "tip": "Tell the agent \"give me little updates as you're working\" to stay in the loop without it stopping to ask permission at every step.",
+   "tags": [
+    "updates",
+    "autonomy"
+   ],
+   "source_id": "x-broadcast-2aWZzYAvplQayd",
+   "video_timestamp": "22:28",
+   "added_at": "2026-12-16T05:26:08-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "date": "2026-12-15",
+   "source_type": "video",
+   "source_url": "https://x.com/i/broadcasts/2aWZzYAvplQayd",
+   "author": "dexhorthy",
+   "posted_at": "2026-12-15T18:18:50Z",
+   "id": "x-broadcast-2aWZzYAvplQayd-1902",
+   "topic": "Prompting",
+   "subcategory": "Steering & context",
+   "title": "Use screenshots when you lack the words",
+   "tip": "When you don't know the magic words for what you want, combine voice with screenshots or images to get your intent across.",
+   "tags": [
+    "images",
+    "voice"
+   ],
+   "source_id": "x-broadcast-2aWZzYAvplQayd",
+   "video_timestamp": "31:42",
+   "added_at": "2026-12-16T05:26:08-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "date": "2026-12-15",
+   "source_type": "video",
+   "source_url": "https://x.com/i/broadcasts/2aWZzYAvplQayd",
+   "author": "dexhorthy",
+   "posted_at": "2026-12-15T18:18:50Z",
+   "id": "x-broadcast-2aWZzYAvplQayd-2191",
+   "topic": "Prompting",
+   "subcategory": "Steering & context",
+   "title": "\"Talk back to me like I talk to you\"",
+   "tip": "Telling the model to match your tone cuts its verbosity and makes replies easier to digest.",
+   "tags": [
+    "tone",
+    "verbosity"
+   ],
+   "source_id": "x-broadcast-2aWZzYAvplQayd",
+   "video_timestamp": "36:31",
+   "added_at": "2026-12-16T05:26:08-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "date": "2026-12-15",
+   "source_type": "video",
+   "source_url": "https://x.com/i/broadcasts/2aWZzYAvplQayd",
+   "author": "dexhorthy",
+   "posted_at": "2026-12-15T18:18:50Z",
+   "id": "x-broadcast-2aWZzYAvplQayd-2232",
+   "topic": "Workflows",
+   "subcategory": "Writing & docs",
+   "title": "Have the agent keep a running glossary",
+   "tip": "Ask the agent to maintain a small glossary of the new technical terms it introduces, so you can look up what each means in your project.",
+   "tags": [
+    "glossary",
+    "vocabulary"
+   ],
+   "source_id": "x-broadcast-2aWZzYAvplQayd",
+   "video_timestamp": "37:12",
+   "added_at": "2026-12-16T05:26:08-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "date": "2026-12-15",
+   "source_type": "video",
+   "source_url": "https://x.com/factory/status/2132899014794490058",
+   "author": "factory",
+   "posted_at": "2026-12-15T18:02:07Z",
+   "id": "x-2132899014794490058-35",
+   "topic": "Software factories",
+   "subcategory": "Architecture & orchestration",
+   "title": "Give agents an outcome, not a task",
+   "tip": "Workstreams are multiplayer cloud agents for a whole team that run continuously toward an outcome for days, weeks or months. Example outcomes shown: \"Keep CI time below 5 minutes\" and \"Run the migration with zero downtime\".",
+   "tags": [
+    "workstreams",
+    "outcomes",
+    "factory"
+   ],
+   "source_id": "x-2132899014794490058",
+   "video_timestamp": "0:35",
+   "added_at": "2026-12-16T05:26:08-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "date": "2026-12-15",
+   "source_type": "video",
+   "source_url": "https://x.com/factory/status/2132899014794490058",
+   "author": "factory",
+   "posted_at": "2026-12-15T18:02:07Z",
+   "id": "x-2132899014794490058-44",
+   "topic": "Software factories",
+   "subcategory": "Architecture & orchestration",
+   "title": "The agent asks the team when it needs a decision",
+   "tip": "An orchestrator fans the work out to parallel agents and tracks tasks (to do, in progress, waiting on you). When it needs a call, such as how much traffic to send to a new cluster first, it asks in a shared thread and teammates answer there.",
+   "tags": [
+    "workstreams",
+    "human in the loop"
+   ],
+   "source_id": "x-2132899014794490058",
+   "video_timestamp": "0:44",
+   "added_at": "2026-12-16T05:26:08-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "date": "2026-12-15",
+   "source_type": "post",
+   "source_url": "https://x.com/EnoReyes/status/2132908175028535678",
+   "author": "EnoReyes",
+   "posted_at": "2026-12-15T18:38:31Z",
+   "id": "x-2132908175028535678",
+   "topic": "Software factories",
+   "subcategory": "Architecture & orchestration",
+   "title": "Run permanent workstreams for continuous outcomes",
+   "tip": "Workstreams are outcome oriented, so a continuous outcome (e.g. \"maintain zero bugs on the Desktop app\") can run permanently. Factory has run some for over two months straight, optimizing continuous metrics such as CI time.",
+   "tags": [
+    "workstreams",
+    "continuous"
+   ],
+   "source_id": "x-2132899014794490058",
+   "added_at": "2026-12-16T05:26:08-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "date": "2026-12-15",
+   "source_type": "post",
+   "source_url": "https://x.com/ausyao/status/2132902874225283202",
+   "author": "ausyao",
+   "posted_at": "2026-12-15T18:17:27Z",
+   "id": "x-2132902874225283202",
+   "topic": "Software factories",
+   "subcategory": "Architecture & orchestration",
+   "title": "A workstream as an agentic PM",
+   "tip": "One pod uses a workstream as its PM: it classifies incoming tickets, remembers what each engineer is working on, and reassigns tickets to the right person or team, so meetings go to product direction and architecture instead of backlog grooming.",
+   "tags": [
+    "workstreams",
+    "triage",
+    "pm"
+   ],
+   "source_id": "x-2132899014794490058",
+   "credit": "Shared by @EnoReyes",
+   "added_at": "2026-12-16T05:26:08-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "date": "2026-12-15",
+   "source_type": "post",
+   "source_url": "https://x.com/dexhorthy/status/2132957295114121542",
+   "author": "dexhorthy",
+   "posted_at": "2026-12-15T21:53:42Z",
+   "id": "x-2132957295114121542",
+   "topic": "Software factories",
+   "subcategory": "Architecture & orchestration",
+   "title": "What a workstream orchestrator does",
+   "tip": "A workstream orchestrator is an agent session that assembles building blocks (code review triggers, issue ingest, scheduled wakes) and orchestrates that work across agents in their own VMs or environments, which parallelizes well. Organize agents around outcomes rather than human-inspired roles.",
+   "tags": [
+    "orchestrator",
+    "workstreams"
+   ],
+   "source_id": "x-2132899014794490058",
+   "added_at": "2026-12-16T05:26:08-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "date": "2026-12-15",
+   "source_type": "post",
+   "source_url": "https://x.com/zachlloydtweets/status/2132857929774551472",
+   "author": "zachlloydtweets",
+   "posted_at": "2026-12-15T15:18:51Z",
+   "id": "x-2132857929774551472-measure",
+   "topic": "Software factories",
+   "subcategory": "Measurement & improvement",
+   "title": "Bake off coding agents on your own workflows",
+   "tip": "Coding agents (Claude Code, Codex, Warp, pi, opencode...) differ in context management, tool calling and system prompts, so they trade off cost, performance and latency differently. Measure them on your own work: score past runs, set up dedicated bake-off benchmarks, or A/B test by splitting new work. Decide on measurement, not vibes, and use multi-agent (not just multi-model) infrastructure to avoid lock-in.",
+   "tags": [
+    "benchmark",
+    "harness",
+    "multi-agent"
+   ],
+   "source_id": "x-2132857929774551472",
+   "added_at": "2026-12-16T05:26:08-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "date": "2026-12-15",
+   "source_type": "video",
+   "source_url": "https://x.com/zachlloydtweets/status/2132857929774551472",
+   "author": "zachlloydtweets",
+   "posted_at": "2026-12-15T15:18:51Z",
+   "id": "x-2132857929774551472-50",
+   "topic": "Software factories",
+   "subcategory": "Measurement & improvement",
+   "title": "Same model, different harness, different results",
+   "tip": "The demo benchmarks one model in three harnesses against a set of internal tasks scored for correctness; the harnesses land at clearly different points on cost versus correctness.",
+   "tags": [
+    "benchmark",
+    "harness"
+   ],
+   "source_id": "x-2132857929774551472",
+   "video_timestamp": "0:50",
+   "added_at": "2026-12-16T05:26:08-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "date": "2026-12-15",
+   "source_type": "video",
+   "source_url": "https://x.com/zachlloydtweets/status/2132857929774551472",
+   "author": "zachlloydtweets",
+   "posted_at": "2026-12-15T15:18:51Z",
+   "id": "x-2132857929774551472-147",
+   "topic": "Software factories",
+   "subcategory": "Architecture & orchestration",
+   "title": "Route workflow stages to different harnesses",
+   "tip": "With the measurements in hand, route each stage of a factory workflow (triage, spec, implement, review, handoff) to the harness that fits it, e.g. a cheaper one for triage and the highest-quality one for review.",
+   "tags": [
+    "routing",
+    "harness",
+    "blueprint"
+   ],
+   "source_id": "x-2132857929774551472",
+   "video_timestamp": "2:27",
+   "added_at": "2026-12-16T05:26:08-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "date": "2026-12-15",
+   "source_type": "post",
+   "source_url": "https://x.com/zachlloydtweets/status/2132883415104118993",
+   "author": "zachlloydtweets",
+   "posted_at": "2026-12-15T17:00:07Z",
+   "id": "x-2132883415104118993-risk",
+   "topic": "Testing & verification",
+   "subcategory": "Code review agents",
+   "title": "Risk-graded agentic code review",
+   "tip": "Agent PRs pile up on human review because people don't trust agent quality. Run agentic risk assessment and vary merge policy by risk score: agents merge low-risk changes without human review, sensitive areas keep a streamlined human review, and a self-improvement loop checks the risk calls after the fact.",
+   "tags": [
+    "auto-merge",
+    "risk",
+    "review"
+   ],
+   "source_id": "x-2132883415104118993",
+   "added_at": "2026-12-16T05:26:08-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "date": "2026-12-15",
+   "source_type": "post",
+   "source_url": "https://x.com/zachlloydtweets/status/2132883415104118993",
+   "author": "zachlloydtweets",
+   "posted_at": "2026-12-15T17:00:07Z",
+   "id": "x-2132883415104118993-proof",
+   "topic": "Testing & verification",
+   "subcategory": "Runtime & end-to-end checks",
+   "title": "Have agents prove their work with videos",
+   "tip": "Beyond tests, have agents record computer-use videos and screenshots of their work and write bespoke QA harnesses that stress features across inputs and failure modes; use formal verification where the domain allows. At Warp every user-facing change now ships with an agent-generated video of the feature.",
+   "tags": [
+    "verification",
+    "video",
+    "qa"
+   ],
+   "source_id": "x-2132883415104118993",
+   "added_at": "2026-12-16T05:26:08-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "date": "2026-12-15",
+   "source_type": "post",
+   "source_url": "https://x.com/BHolmesDev/status/2132853493459484988",
+   "author": "BHolmesDev",
+   "posted_at": "2026-12-15T15:01:13Z",
+   "id": "x-2132853493459484988-criteria",
+   "topic": "Testing & verification",
+   "subcategory": "Code review agents",
+   "title": "Rate PR risk on 5 criteria before auto-merging",
+   "tip": "Use a separate agent and context window to assess each PR on impact, verification, alignment, error detection and rollback cost. Only \"low-risk\" changes can auto-merge, and they also need UI verification checks, no security surfaces, and a small scope (flag flips, small UI fixes).",
+   "tags": [
+    "auto-merge",
+    "risk"
+   ],
+   "source_id": "x-2132853493459484988",
+   "credit": "Shared by @zachlloydtweets",
+   "added_at": "2026-12-16T05:26:08-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "date": "2026-12-15",
+   "source_type": "post",
+   "source_url": "https://x.com/zachlloydtweets/status/2132884577538457643",
+   "author": "zachlloydtweets",
+   "posted_at": "2026-12-15T17:04:45Z",
+   "id": "x-2132884577538457643",
+   "topic": "Testing & verification",
+   "subcategory": "Code review agents",
+   "title": "Tune auto-merge with reverts and incidents",
+   "tip": "Make auto-merge decisions data-driven: track revert rate for auto-merged versus manually merged PRs and use reverts (and incidents) as signals to tune the gate over time.",
+   "tags": [
+    "auto-merge",
+    "metrics"
+   ],
+   "source_id": "x-2132853493459484988",
+   "added_at": "2026-12-16T05:26:08-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "date": "2026-12-15",
+   "source_type": "video",
+   "source_url": "https://x.com/BHolmesDev/status/2132853493459484988",
+   "author": "BHolmesDev",
+   "posted_at": "2026-12-15T15:01:13Z",
+   "id": "x-2132853493459484988-2",
+   "topic": "Testing & verification",
+   "subcategory": "Code review agents",
+   "title": "Scope the merge-gate agent tightly",
+   "tip": "The merge-gate prompt reports only to the orchestrating \"foreman\" and forbids implementing, approving, merging or talking to the requester. In observe-only mode it posts a PR comment with eligibility, a risk breakdown per criterion and a \"How to revert\" note.",
+   "tags": [
+    "auto-merge",
+    "prompt",
+    "scope"
+   ],
+   "source_id": "x-2132853493459484988",
+   "video_timestamp": "0:02",
+   "added_at": "2026-12-16T05:26:08-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "date": "2026-12-15",
+   "source_type": "post",
+   "source_url": "https://x.com/zachlloydtweets/status/2132860086578016474",
+   "author": "zachlloydtweets",
+   "posted_at": "2026-12-15T15:27:25Z",
+   "id": "x-2132860086578016474",
+   "topic": "Agent skills & setup",
+   "subcategory": "Harnesses & tools",
+   "title": "Subtract stale guidance, keep the infrastructure",
+   "tip": "As models improve, trim skills and AGENTS.md guidance they no longer need. But guardrails, when to loop in humans, where agents work and with what permissions, success measurement, auditing and org context must stay outside the model, as infrastructure for running coding agents at scale.",
+   "tags": [
+    "harness",
+    "agents.md",
+    "guardrails"
+   ],
+   "source_id": "x-2132860086578016474",
+   "credit": "Quoting @ClaudeDevs on harness anti-patterns",
+   "added_at": "2026-12-16T05:26:08-07:00",
+   "edition": "2026-12-16"
   }
  ],
  "sources": [
@@ -15526,6 +16177,119 @@
    "date": "2026-12-15",
    "added_at": "2026-12-15T05:08:27-07:00",
    "edition": "2026-12-15"
+  },
+  {
+   "id": "x-2132945446033133958",
+   "type": "post",
+   "title": "Code mode: routines run as repeatable scripts",
+   "author": "bot",
+   "url": "https://x.com/bot/status/2132945446033133958",
+   "date": "2026-12-15",
+   "summary": "@bot announcement, shared by poteto (\"enjoy more efficient bots!\") and Baconbrix (\"I love code mode\").",
+   "added_at": "2026-12-16T05:26:08-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "id": "x-2132993182635880591",
+   "type": "thread",
+   "title": "Connect Apple Mail, Notes, Reminders, Calendar and Contacts from the Mac app",
+   "author": "ericzakariasson",
+   "url": "https://x.com/ericzakariasson/status/2132993182635880591",
+   "date": "2026-12-16",
+   "summary": "Replies to holiday-wishlist requests: these Apple apps already work through Connect apps in the Grok Bot Mac app.",
+   "added_at": "2026-12-16T05:26:08-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "id": "x-2132991639727849748",
+   "type": "post",
+   "title": "Embrace the slop: speedpaint with agents",
+   "author": "poteto",
+   "url": "https://x.com/poteto/status/2132991639727849748",
+   "date": "2026-12-16",
+   "added_at": "2026-12-16T05:26:08-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "id": "x-broadcast-2aWZzYAvplQayd",
+   "type": "video",
+   "title": "AI Coding for Normies: AI That Works #85 (X broadcast)",
+   "author": "dexhorthy",
+   "url": "https://x.com/i/broadcasts/2aWZzYAvplQayd",
+   "posted_in": "https://x.com/dexhorthy/status/2132903222796866031",
+   "date": "2026-12-15",
+   "duration_s": 2796,
+   "summary_status": "done",
+   "has_local_copy": true,
+   "has_transcript": false,
+   "summary": "Dex Horthy and Vaibhav watch clips of streamer xQc building a 3D game by voice with a coding agent and pull out lessons on prompting, voice mode, parallel agents and learning a domain's vocabulary.",
+   "added_at": "2026-12-16T05:26:08-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "id": "x-2132899014794490058",
+   "type": "video",
+   "title": "Factory Workstreams: multiplayer cloud agents that run toward an outcome",
+   "author": "factory",
+   "url": "https://x.com/factory/status/2132899014794490058",
+   "posted_in": "https://x.com/EnoReyes/status/2132900467776888879",
+   "date": "2026-12-15",
+   "duration_s": 59,
+   "summary_status": "done",
+   "has_local_copy": true,
+   "summary": "59-second launch video, shared by EnoReyes (Factory CTO) and dexhorthy, plus their replies on how workstreams are used.",
+   "added_at": "2026-12-16T05:26:08-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "id": "x-2132857929774551472",
+   "type": "video",
+   "title": "Measure coding agents, not just models, and route by the results",
+   "author": "zachlloydtweets",
+   "url": "https://x.com/zachlloydtweets/status/2132857929774551472",
+   "date": "2026-12-15",
+   "duration_s": 186,
+   "summary_status": "done",
+   "has_local_copy": true,
+   "summary": "Post plus a 3-minute Warp demo: a benchmark of one model across three coding-agent harnesses on internal tasks, then a factory blueprint that routes stages to different harnesses.",
+   "note": "Cost and correctness figures in the demo are not reproduced here.",
+   "added_at": "2026-12-16T05:26:08-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "id": "x-2132883415104118993",
+   "type": "post",
+   "title": "Two fixes for the trust bottleneck in agentic code",
+   "author": "zachlloydtweets",
+   "url": "https://x.com/zachlloydtweets/status/2132883415104118993",
+   "date": "2026-12-15",
+   "added_at": "2026-12-16T05:26:08-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "id": "x-2132853493459484988",
+   "type": "video",
+   "title": "An auto-merge gate for agent PRs",
+   "author": "BHolmesDev",
+   "url": "https://x.com/BHolmesDev/status/2132853493459484988",
+   "posted_in": "https://x.com/zachlloydtweets/status/2132884577538457643",
+   "date": "2026-12-15",
+   "duration_s": 13,
+   "summary_status": "done",
+   "has_local_copy": true,
+   "summary": "Warp's experiment, shared by Zach Lloyd: a separate agent rates each PR's risk and only low-risk changes are eligible to merge without a human.",
+   "added_at": "2026-12-16T05:26:08-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "id": "x-2132860086578016474",
+   "type": "post",
+   "title": "Harness guidance shrinks, harness infra doesn't",
+   "author": "zachlloydtweets",
+   "url": "https://x.com/zachlloydtweets/status/2132860086578016474",
+   "date": "2026-12-15",
+   "added_at": "2026-12-16T05:26:08-07:00",
+   "edition": "2026-12-16"
   }
  ],
  "schema_version": 2
