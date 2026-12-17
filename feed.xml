@@ -5,8 +5,87 @@
   <link rel="self" type="application/atom+xml" href="https://cfmayer.github.io/ai-tips-watch/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/"/>
   <id>https://cfmayer.github.io/ai-tips-watch/</id>
-  <updated>2026-12-16T05:26:08-07:00</updated>
+  <updated>2026-12-17T05:09:49-07:00</updated>
   <author><name>Grok Bot Tips Watch</name></author>
+  <entry>
+    <title>Software factories › Measurement &amp; improvement: Ask for a defrag-style view of CI/CD plus agent traces</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2133366744765063334"/>
+    <link rel="related" href="https://x.com/GeoffreyHuntley/status/2133366744765063334"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2133366744765063334</id>
+    <published>2026-12-17T01:00:42.000Z</published>
+    <updated>2026-12-17T05:09:49-07:00</updated>
+    <author><name>@GeoffreyHuntley</name></author>
+    <category term="edition-2026-12-17"/>
+    <summary>• Ask for a defrag-style view of CI/CD plus agent traces: Point an agent at your CI/CD observability data, have it intersect that with your agent traces, and ask it to render the result as a defrag.exe-style visualization to see where time and work go. (Source: https://x.com/GeoffreyHuntley/status/2133366744765063334)</summary>
+  </entry>
+  <entry>
+    <title>Cursor › Cloud agents &amp; environments: Grok Build enterprise updates: Windows VMs, custom RBAC, and more</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-url-grok-build-enterprise-updates"/>
+    <link rel="related" href="https://grok.com/news/grok-build-enterprise-updates"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-url-grok-build-enterprise-updates</id>
+    <published>2026-12-16T18:19:56.000Z</published>
+    <updated>2026-12-17T05:09:49-07:00</updated>
+    <author><name>@build</name></author>
+    <category term="edition-2026-12-17"/>
+    <summary>Grok Build&#x27;s December enterprise release: Windows cloud agents (beta), declarative environments, incremental builds, team base config, HTTP secrets, agentic settings, Project API and custom RBAC. Shared by @ericzakariasson (&quot;now supported in @build cloud agents&quot;) and @aninibread; macOS VMs are listed as coming soon.
+• Run cloud agents on Windows VMs (beta): Cloud agents can now run on Windows, each on its own Windows VM, so they can build and test .NET Framework services and Windows desktop apps, run your test suite and verify the UI with computer use. Set the operating system at agent runtime or in your cloud environments, and run several Windows agents in parallel.
+• Define cloud environments as code: Declare system setup and dependencies in .cursor/environment.json (baseInstall, install and start commands) instead of a VM snapshot, so environment changes get reviewed in pull requests. Existing environments keep working; move one over anytime with the /env-setup skill.
+• Incremental environment builds: Background environment rebuilds now resume from the previous successful build: they pull new commits and rerun only install, not baseInstall. Keep slow system setup in baseInstall and dependency installs in install. Grok Build saw internal builds run up to 7x faster than full builds.
+• One base install script for the whole team or org: Set a shared base install script once in the dashboard at team or organization level; every environment inherits it, and the org&#x27;s base config runs before the team&#x27;s.
+• Keep credentials off agent VMs with HTTP secrets: With HTTP secrets the agent only sees a placeholder token. An egress proxy swaps in the real credential only for requests to the hosts you allowlist, so real credentials never show up in logs, commits, or requests to other hosts.
+• Change team settings by asking your agent: Ask your agent in chat to change a team setting (for example a member spend limit or turning off personal API key creation); it proposes the change inline. Changes always need admin approval and land in the audit log, and sensitive controls such as Privacy Mode and network egress stay off-limits to agents.
+• Launch Projects from tickets or CI with the Project API: Projects (a coordinator agent with shared context) can now be created programmatically: POST a prompt and repo list to https://api.cursor.com/v1/projects with your API key, so a ticket, CI failure or internal workflow can kick off a Project.
+• Custom RBAC roles: Go beyond Admin and Member: create team- or org-level roles starting from a built-in role, grant or remove permissions such as managing cloud agents or cloud agent environments, and assign them in the dashboard, through the API, or in bulk by CSV. (Source: https://grok.com/news/grok-build-enterprise-updates)</summary>
+  </entry>
+  <entry>
+    <title>Cursor › Cloud agents &amp; environments: Grok Build cloud agents now run on Windows</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2133265886790451230"/>
+    <link rel="related" href="https://x.com/build/status/2133265886790451230"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2133265886790451230</id>
+    <published>2026-12-16T18:19:56.000Z</published>
+    <updated>2026-12-17T05:09:49-07:00</updated>
+    <author><name>@build</name></author>
+    <category term="edition-2026-12-17"/>
+    <summary>37-second silent demo: the agent&#x27;s environment is switched to Windows, it adds an approvals flow to a .NET Framework desktop app, verifies it by clicking through the app in the Windows VM, and opens a PR that gets merged.
+• 0:03 Pick Windows in the environment menu, then review a change that already works: Switch the cloud agent&#x27;s environment from Ubuntu to Windows before sending the prompt. The agent builds the .NET app, runs it in the Windows VM and clicks through the new UI to verify it, so the pull request you review has already been exercised end to end. (Source: https://x.com/build/status/2133265886790451230)</summary>
+  </entry>
+  <entry>
+    <title>Software factories › Architecture &amp; orchestration: Extending the Open Factory Spec with Factory Components</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2133242735301624113"/>
+    <link rel="related" href="https://x.com/warpdotdev/status/2133242735301624113"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2133242735301624113</id>
+    <published>2026-12-16T16:47:56.000Z</published>
+    <updated>2026-12-17T05:09:49-07:00</updated>
+    <author><name>@warpdotdev</name></author>
+    <category term="edition-2026-12-17"/>
+    <summary>Warp&#x27;s X article: versioned, shareable factory blueprints and workers, with Warp-hosted components as the default for new Warp factories. Repos: github.com/warpdotdev/open-factory-spec and github.com/warpdotdev/factory-components.
+• Share factory config as versioned components: Factory Components extend the Open Factory Spec with dependency management: factories reference shared, versioned blueprints and workers instead of copying them, so an improvement (a better model for a worker, a better prompt) reaches every factory without a migration.
+• Choose how a factory takes updates: For each shared component, a factory can automatically inherit the latest version, follow a major version, or pin a specific release, like dependencies in a software project.
+• Override per team without forking: Teams can override supported fields such as model selection and parts of a worker&#x27;s prompt while still inheriting updates; for bigger changes, disconnect from the shared blueprint and maintain your own definition.
+• Standardize QA and review once across factories: Put shared practices into org-wide components: a verification process (unit tests, regression checks, acceptance criteria before merge), review workflows with dedicated security/correctness/architecture reviewers, shared scorers for evaluation, specialized runners such as Mac runners for iOS tests, and reusable skills. (Source: https://x.com/warpdotdev/status/2133242735301624113)</summary>
+  </entry>
+  <entry>
+    <title>Agent skills &amp; setup › Skill packs &amp; updates: Prune skills and rules periodically</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2133237334523216028"/>
+    <link rel="related" href="https://x.com/dexhorthy/status/2133237334523216028"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2133237334523216028</id>
+    <published>2026-12-16T16:26:28.000Z</published>
+    <updated>2026-12-17T05:09:49-07:00</updated>
+    <author><name>@dexhorthy</name></author>
+    <category term="edition-2026-12-17"/>
+    <summary>• Prune skills and rules periodically: Agents will keep adding rules to cover themselves, so plan to delete your accumulated skills on a schedule (dexhorthy jokes every six months) rather than letting them pile up. He points to Steve Yegge&#x27;s AI Engineer Code Summit talk on the same idea. (Source: https://x.com/dexhorthy/status/2133237334523216028)</summary>
+  </entry>
+  <entry>
+    <title>Software factories › Concepts &amp; adoption: Team agent scaffolds</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2133221135240036761"/>
+    <link rel="related" href="https://x.com/zachlloydtweets/status/2133221135240036761"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2133221135240036761</id>
+    <published>2026-12-16T15:22:06.000Z</published>
+    <updated>2026-12-17T05:09:49-07:00</updated>
+    <author><name>@zachlloydtweets</name></author>
+    <category term="edition-2026-12-17"/>
+    <summary>• Seven properties of a team agent scaffold: Zach Lloyd&#x27;s checklist for the cloud-hosted scaffold a team&#x27;s coding agents run in: (1) rules for which tools agents can use, when to loop in humans and rough workflows (guardrails); (2) integrations for context a model can&#x27;t have (meetings, docs, comms, dev infra, automation triggers); (3) a full audit trail of what agents did; (4) self-evaluation that tunes the guardrails from that data; (5) controlled freedom to swap models, skills and MCPs and test which work best; (6) the sandbox, repos and build toolchain; (7) team-owned, in the cloud, defined in code and run like a production service. Keep it independent of where work comes in (Slack, Jira, terminal). (Source: https://x.com/zachlloydtweets/status/2133221135240036761)</summary>
+  </entry>
   <entry>
     <title>Grok Bot › Connectors &amp; apps: Connect Apple Mail, Notes, Reminders, Calendar and Contacts from the Mac app</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2132993182635880591"/>
@@ -730,77 +809,5 @@
     <author><name>@zachlloydtweets</name></author>
     <category term="edition-2026-12-10"/>
     <summary>• Model factory workflows as code, not prose: Instead of describing a factory&#x27;s stages in prose spread across skill files, define the workflow in a structured format. The flow becomes easy to read and refactor in one place, and you get throughput and bottleneck metrics, a live view of where work piles up, explicit human gates for sensitive changes, and a way to test different flows systematically. Warp Factories ships such a format plus a visual blueprint panel. (Source: https://x.com/zachlloydtweets/status/2130779213808689422)</summary>
-  </entry>
-  <entry>
-    <title>Software factories › Architecture &amp; orchestration: &quot;Software factories&quot; is just good engineering (clip)</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2130769459430433076"/>
-    <link rel="related" href="https://x.com/dexhorthy/status/2130769459430433076"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2130769459430433076</id>
-    <published>2026-12-09T21:00:01.000Z</published>
-    <updated>2026-12-10T05:11:02-07:00</updated>
-    <author><name>@dexhorthy</name></author>
-    <category term="edition-2026-12-10"/>
-    <summary>138-second clip of Dex&#x27;s AI Engineer talk (full talk: https://www.youtube.com/watch?v=-NFMsM2y0Vk): a pre-AI software factory diagram becomes agentic by swapping &#x27;someone builds the thing&#x27; for &#x27;agent builds the thing&#x27;, then adding forward pressure and back pressure. Most of it is already on the full-talk card; only the routing tip is new.
-• 1:31 Route feature requests and incidents straight into the factory: Add forward pressure by sending user feature requests and monitoring incidents directly to your agents, so whoever gets paged at 3 AM opens a pull request that likely fixes it instead of just a stack trace. (Source: https://x.com/dexhorthy/status/2130769459430433076)</summary>
-  </entry>
-  <entry>
-    <title>Grok Bot › Teams &amp; delegation: How bot sharing works</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2130735950544150683"/>
-    <link rel="related" href="https://x.com/ericzakariasson/status/2130735950544150683"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2130735950544150683</id>
-    <published>2026-12-09T18:46:52.000Z</published>
-    <updated>2026-12-10T05:11:02-07:00</updated>
-    <author><name>@ericzakariasson</name></author>
-    <category term="edition-2026-12-10"/>
-    <summary>Replies to @ryanflorence explaining what a shared bot shares (also https://x.com/ericzakariasson/status/2130749527325876322).
-• What carries over when you share a bot: Sharing a bot gives each person their own private chat with the same bot. Team things like skills and plugins carry over; personal things like your chats and todos stay with you, so a teammate won&#x27;t see what you said to it. (Source: https://x.com/ericzakariasson/status/2130735950544150683)</summary>
-  </entry>
-  <entry>
-    <title>Grok Bot › Automation &amp; routines: Let email access tell the bot what you repeat</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2130472706437198209"/>
-    <link rel="related" href="https://x.com/Baconbrix/status/2130472706437198209"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2130472706437198209</id>
-    <published>2026-12-09T01:20:00.000Z</published>
-    <updated>2026-12-09T05:14:10-07:00</updated>
-    <author><name>@Baconbrix</name></author>
-    <category term="edition-2026-12-09"/>
-    <summary>• Let email access tell the bot what you repeat: When setting up a bot, you don&#x27;t have to list the tasks you repeat every week yourself: give it email access and it can generally work that out on its own. (Source: https://x.com/Baconbrix/status/2130472706437198209)</summary>
-  </entry>
-  <entry>
-    <title>Grok Bot › Connectors &amp; apps: Use your bots from a Tesla</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2130403295336562797"/>
-    <link rel="related" href="https://x.com/Baconbrix/status/2130403295336562797"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2130403295336562797</id>
-    <published>2026-12-08T20:45:00.000Z</published>
-    <updated>2026-12-09T05:14:10-07:00</updated>
-    <author><name>@Baconbrix</name></author>
-    <category term="edition-2026-12-09"/>
-    <summary>• Use your bots from a Tesla: You can now talk to your Grok bots and send text messages from a Tesla. Use the drive to remote-control devices, audit your finances or plan your day.
-• Shop on the drive, then navigate to pickups: Do your holiday shopping by voice while driving, then ask Grok to navigate you to pick up the presents. (Source: https://x.com/Baconbrix/status/2130403295336562797)</summary>
-  </entry>
-  <entry>
-    <title>Grok Bot › Shopping &amp; travel: Keep a cart in chat (1.9.0)</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2130380212487541032"/>
-    <link rel="related" href="https://x.com/ericzakariasson/status/2130380212487541032"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2130380212487541032</id>
-    <published>2026-12-08T19:13:00.000Z</published>
-    <updated>2026-12-09T05:14:10-07:00</updated>
-    <author><name>@ericzakariasson</name></author>
-    <category term="edition-2026-12-09"/>
-    <summary>• Keep a cart in chat (1.9.0): Add to cart on a product puts it in an in-chat cart; a Cart button with the item count appears in the chat header. The cart lists items by store, and Checkout asks the bot to check out everything from one place (Clear cart, Remove and Cancel checkout are in its menus).
-• Flight bag and change rules up front (1.9.0): Flight details now spell out bag and change rules (e.g. No change fee), and a search can list the fare that includes the bag or change flexibility you asked for. When no airline site is on record for a fare, the bot looks up who sells the flight by flight number and asks you before booking there.
-• Other 1.9.0 additions: The changelog is now in the account menu; with Outlook connected the bot can save a whole message as an .eml file; Settings &gt; Computer &gt; Trusted CA certificates lets you add certificate authorities the bot&#x27;s computer and connectors trust (useful behind corporate or self-signed TLS); Connect apps shows each installed app&#x27;s state, such as Connected or Blocked by team admin. (Source: https://x.com/ericzakariasson/status/2130380212487541032)</summary>
-  </entry>
-  <entry>
-    <title>Software factories › Measurement &amp; improvement: Warp Learn Unit 3: software factories that self-improve</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2130362146437697544"/>
-    <link rel="related" href="https://x.com/warpdotdev/status/2130362146437697544"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2130362146437697544</id>
-    <published>2026-12-08T18:26:00.000Z</published>
-    <updated>2026-12-09T05:14:10-07:00</updated>
-    <author><name>@zachlloydtweets</name></author>
-    <category term="edition-2026-12-09"/>
-    <summary>@warpdotdev&#x27;s 66-second launch video, quoted by Zach Lloyd: a multi-stage factory workflow, a spending dashboard, scorer judge instructions, a self-improvement view that turns a found problem into an agent PR, and benchmark runs plotting cost against correctness.
-• 0:30 Free course: factories that self-improve: Warp Learn Unit 3 is a free, hands-on course on building scoring agents that grade past runs against a rubric, self-improvement flows that mine past conversations for where agents went wrong, and benchmarks that compare cost against correctness. Start with the self-improvement and benchmarking lessons. (Source: https://x.com/warpdotdev/status/2130362146437697544)</summary>
   </entry>
 </feed>

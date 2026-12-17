@@ -6,7 +6,7 @@
   "scope_short": "Grok Bot, Cursor, agent skills, prompting and AI coding workflows",
   "scope_about": "Grok Bot and other AI tools (coding agents, Cursor, Claude Code, Codex, agent skills, prompting and workflows)"
  },
- "last_run": "2026-12-16T05:26:08-07:00",
+ "last_run": "2026-12-17T05:09:49-07:00",
  "window": {
   "start": "2026-11-12",
   "end": "2026-11-19"
@@ -259,6 +259,14 @@
    "window": "2026-12-15T12:06:00Z/2026-12-16T12:10:00Z",
    "tips_added": 32,
    "sources_added": 9,
+   "source_summaries_updated": 0
+  },
+  {
+   "at": "2026-12-17T05:09:49-07:00",
+   "edition": "2026-12-17",
+   "window": "2026-12-16T12:10:00Z/2026-12-17T12:08:00Z",
+   "tips_added": 16,
+   "sources_added": 6,
    "source_summaries_updated": 0
   }
  ],
@@ -12791,6 +12799,337 @@
    "credit": "Quoting @ClaudeDevs on harness anti-patterns",
    "added_at": "2026-12-16T05:26:08-07:00",
    "edition": "2026-12-16"
+  },
+  {
+   "date": "2026-12-16",
+   "source_type": "article",
+   "source_url": "https://grok.com/news/grok-build-enterprise-updates",
+   "author": "build",
+   "posted_at": "2026-12-16T18:19:56.000Z",
+   "id": "url-grok-build-enterprise-updates-windows",
+   "topic": "Cursor",
+   "subcategory": "Cloud agents & environments",
+   "title": "Run cloud agents on Windows VMs (beta)",
+   "tip": "Cloud agents can now run on Windows, each on its own Windows VM, so they can build and test .NET Framework services and Windows desktop apps, run your test suite and verify the UI with computer use. Set the operating system at agent runtime or in your cloud environments, and run several Windows agents in parallel.",
+   "tags": [
+    "cloud agents",
+    "windows",
+    ".net"
+   ],
+   "source_id": "url-grok-build-enterprise-updates",
+   "credit": "Shared by @ericzakariasson and @aninibread",
+   "added_at": "2026-12-17T05:09:49-07:00",
+   "edition": "2026-12-17"
+  },
+  {
+   "date": "2026-12-16",
+   "source_type": "article",
+   "source_url": "https://grok.com/news/grok-build-enterprise-updates",
+   "author": "build",
+   "posted_at": "2026-12-16T18:19:56.000Z",
+   "id": "url-grok-build-enterprise-updates-env-json",
+   "topic": "Cursor",
+   "subcategory": "Cloud agents & environments",
+   "title": "Define cloud environments as code",
+   "tip": "Declare system setup and dependencies in .cursor/environment.json (baseInstall, install and start commands) instead of a VM snapshot, so environment changes get reviewed in pull requests. Existing environments keep working; move one over anytime with the /env-setup skill.",
+   "tags": [
+    "environment.json",
+    "cloud agents",
+    "config"
+   ],
+   "source_id": "url-grok-build-enterprise-updates",
+   "credit": "Shared by @ericzakariasson and @aninibread",
+   "added_at": "2026-12-17T05:09:49-07:00",
+   "edition": "2026-12-17"
+  },
+  {
+   "date": "2026-12-16",
+   "source_type": "article",
+   "source_url": "https://grok.com/news/grok-build-enterprise-updates",
+   "author": "build",
+   "posted_at": "2026-12-16T18:19:56.000Z",
+   "id": "url-grok-build-enterprise-updates-incremental",
+   "topic": "Cursor",
+   "subcategory": "Cloud agents & environments",
+   "title": "Incremental environment builds",
+   "tip": "Background environment rebuilds now resume from the previous successful build: they pull new commits and rerun only install, not baseInstall. Keep slow system setup in baseInstall and dependency installs in install. Grok Build saw internal builds run up to 7x faster than full builds.",
+   "tags": [
+    "environments",
+    "build speed"
+   ],
+   "source_id": "url-grok-build-enterprise-updates",
+   "credit": "Shared by @ericzakariasson and @aninibread",
+   "added_at": "2026-12-17T05:09:49-07:00",
+   "edition": "2026-12-17"
+  },
+  {
+   "date": "2026-12-16",
+   "source_type": "article",
+   "source_url": "https://grok.com/news/grok-build-enterprise-updates",
+   "author": "build",
+   "posted_at": "2026-12-16T18:19:56.000Z",
+   "id": "url-grok-build-enterprise-updates-base-config",
+   "topic": "Cursor",
+   "subcategory": "Cloud agents & environments",
+   "title": "One base install script for the whole team or org",
+   "tip": "Set a shared base install script once in the dashboard at team or organization level; every environment inherits it, and the org's base config runs before the team's.",
+   "tags": [
+    "environments",
+    "admin"
+   ],
+   "source_id": "url-grok-build-enterprise-updates",
+   "credit": "Shared by @ericzakariasson and @aninibread",
+   "added_at": "2026-12-17T05:09:49-07:00",
+   "edition": "2026-12-17"
+  },
+  {
+   "date": "2026-12-16",
+   "source_type": "article",
+   "source_url": "https://grok.com/news/grok-build-enterprise-updates",
+   "author": "build",
+   "posted_at": "2026-12-16T18:19:56.000Z",
+   "id": "url-grok-build-enterprise-updates-http-secrets",
+   "topic": "Cursor",
+   "subcategory": "Cloud agents & environments",
+   "title": "Keep credentials off agent VMs with HTTP secrets",
+   "tip": "With HTTP secrets the agent only sees a placeholder token. An egress proxy swaps in the real credential only for requests to the hosts you allowlist, so real credentials never show up in logs, commits, or requests to other hosts.",
+   "tags": [
+    "secrets",
+    "security",
+    "cloud agents"
+   ],
+   "source_id": "url-grok-build-enterprise-updates",
+   "credit": "Shared by @ericzakariasson and @aninibread",
+   "added_at": "2026-12-17T05:09:49-07:00",
+   "edition": "2026-12-17"
+  },
+  {
+   "date": "2026-12-16",
+   "source_type": "article",
+   "source_url": "https://grok.com/news/grok-build-enterprise-updates",
+   "author": "build",
+   "posted_at": "2026-12-16T18:19:56.000Z",
+   "id": "url-grok-build-enterprise-updates-agentic-settings",
+   "topic": "Cursor",
+   "subcategory": "Announcements",
+   "title": "Change team settings by asking your agent",
+   "tip": "Ask your agent in chat to change a team setting (for example a member spend limit or turning off personal API key creation); it proposes the change inline. Changes always need admin approval and land in the audit log, and sensitive controls such as Privacy Mode and network egress stay off-limits to agents.",
+   "tags": [
+    "settings",
+    "admin",
+    "audit"
+   ],
+   "source_id": "url-grok-build-enterprise-updates",
+   "credit": "Shared by @ericzakariasson and @aninibread",
+   "added_at": "2026-12-17T05:09:49-07:00",
+   "edition": "2026-12-17"
+  },
+  {
+   "date": "2026-12-16",
+   "source_type": "article",
+   "source_url": "https://grok.com/news/grok-build-enterprise-updates",
+   "author": "build",
+   "posted_at": "2026-12-16T18:19:56.000Z",
+   "id": "url-grok-build-enterprise-updates-project-api",
+   "topic": "Cursor",
+   "subcategory": "Cloud agents & environments",
+   "title": "Launch Projects from tickets or CI with the Project API",
+   "tip": "Projects (a coordinator agent with shared context) can now be created programmatically: POST a prompt and repo list to https://api.cursor.com/v1/projects with your API key, so a ticket, CI failure or internal workflow can kick off a Project.",
+   "tags": [
+    "projects",
+    "api",
+    "ci"
+   ],
+   "source_id": "url-grok-build-enterprise-updates",
+   "credit": "Shared by @ericzakariasson and @aninibread",
+   "added_at": "2026-12-17T05:09:49-07:00",
+   "edition": "2026-12-17"
+  },
+  {
+   "date": "2026-12-16",
+   "source_type": "article",
+   "source_url": "https://grok.com/news/grok-build-enterprise-updates",
+   "author": "build",
+   "posted_at": "2026-12-16T18:19:56.000Z",
+   "id": "url-grok-build-enterprise-updates-rbac",
+   "topic": "Cursor",
+   "subcategory": "Announcements",
+   "title": "Custom RBAC roles",
+   "tip": "Go beyond Admin and Member: create team- or org-level roles starting from a built-in role, grant or remove permissions such as managing cloud agents or cloud agent environments, and assign them in the dashboard, through the API, or in bulk by CSV.",
+   "tags": [
+    "rbac",
+    "admin",
+    "permissions"
+   ],
+   "source_id": "url-grok-build-enterprise-updates",
+   "credit": "Shared by @ericzakariasson and @aninibread",
+   "added_at": "2026-12-17T05:09:49-07:00",
+   "edition": "2026-12-17"
+  },
+  {
+   "date": "2026-12-16",
+   "source_type": "video",
+   "source_url": "https://x.com/build/status/2133265886790451230",
+   "author": "build",
+   "posted_at": "2026-12-16T18:19:56.000Z",
+   "id": "x-2133265886790451230-3",
+   "topic": "Cursor",
+   "subcategory": "Cloud agents & environments",
+   "title": "Pick Windows in the environment menu, then review a change that already works",
+   "tip": "Switch the cloud agent's environment from Ubuntu to Windows before sending the prompt. The agent builds the .NET app, runs it in the Windows VM and clicks through the new UI to verify it, so the pull request you review has already been exercised end to end.",
+   "tags": [
+    "cloud agents",
+    "windows",
+    "verification"
+   ],
+   "source_id": "x-2133265886790451230",
+   "video_timestamp": "0:03",
+   "added_at": "2026-12-17T05:09:49-07:00",
+   "edition": "2026-12-17"
+  },
+  {
+   "date": "2026-12-16",
+   "source_type": "article",
+   "source_url": "https://x.com/warpdotdev/status/2133242735301624113",
+   "author": "warpdotdev",
+   "posted_at": "2026-12-16T16:47:56.000Z",
+   "id": "x-2133242735301624113-components",
+   "topic": "Software factories",
+   "subcategory": "Architecture & orchestration",
+   "title": "Share factory config as versioned components",
+   "tip": "Factory Components extend the Open Factory Spec with dependency management: factories reference shared, versioned blueprints and workers instead of copying them, so an improvement (a better model for a worker, a better prompt) reaches every factory without a migration.",
+   "tags": [
+    "open factory spec",
+    "versioning",
+    "blueprints"
+   ],
+   "source_id": "x-2133242735301624113",
+   "credit": "Shared by @zachlloydtweets",
+   "added_at": "2026-12-17T05:09:49-07:00",
+   "edition": "2026-12-17"
+  },
+  {
+   "date": "2026-12-16",
+   "source_type": "article",
+   "source_url": "https://x.com/warpdotdev/status/2133242735301624113",
+   "author": "warpdotdev",
+   "posted_at": "2026-12-16T16:47:56.000Z",
+   "id": "x-2133242735301624113-versioning",
+   "topic": "Software factories",
+   "subcategory": "Architecture & orchestration",
+   "title": "Choose how a factory takes updates",
+   "tip": "For each shared component, a factory can automatically inherit the latest version, follow a major version, or pin a specific release, like dependencies in a software project.",
+   "tags": [
+    "versioning",
+    "open factory spec"
+   ],
+   "source_id": "x-2133242735301624113",
+   "credit": "Shared by @zachlloydtweets",
+   "added_at": "2026-12-17T05:09:49-07:00",
+   "edition": "2026-12-17"
+  },
+  {
+   "date": "2026-12-16",
+   "source_type": "article",
+   "source_url": "https://x.com/warpdotdev/status/2133242735301624113",
+   "author": "warpdotdev",
+   "posted_at": "2026-12-16T16:47:56.000Z",
+   "id": "x-2133242735301624113-override",
+   "topic": "Software factories",
+   "subcategory": "Architecture & orchestration",
+   "title": "Override per team without forking",
+   "tip": "Teams can override supported fields such as model selection and parts of a worker's prompt while still inheriting updates; for bigger changes, disconnect from the shared blueprint and maintain your own definition.",
+   "tags": [
+    "open factory spec",
+    "customization"
+   ],
+   "source_id": "x-2133242735301624113",
+   "credit": "Shared by @zachlloydtweets",
+   "added_at": "2026-12-17T05:09:49-07:00",
+   "edition": "2026-12-17"
+  },
+  {
+   "date": "2026-12-16",
+   "source_type": "article",
+   "source_url": "https://x.com/warpdotdev/status/2133242735301624113",
+   "author": "warpdotdev",
+   "posted_at": "2026-12-16T16:47:56.000Z",
+   "id": "x-2133242735301624113-org-library",
+   "topic": "Software factories",
+   "subcategory": "Architecture & orchestration",
+   "title": "Standardize QA and review once across factories",
+   "tip": "Put shared practices into org-wide components: a verification process (unit tests, regression checks, acceptance criteria before merge), review workflows with dedicated security/correctness/architecture reviewers, shared scorers for evaluation, specialized runners such as Mac runners for iOS tests, and reusable skills.",
+   "tags": [
+    "standardization",
+    "review",
+    "evaluation"
+   ],
+   "source_id": "x-2133242735301624113",
+   "credit": "Shared by @zachlloydtweets",
+   "added_at": "2026-12-17T05:09:49-07:00",
+   "edition": "2026-12-17"
+  },
+  {
+   "date": "2026-12-16",
+   "source_type": "post",
+   "source_url": "https://x.com/zachlloydtweets/status/2133221135240036761",
+   "author": "zachlloydtweets",
+   "posted_at": "2026-12-16T15:22:06.000Z",
+   "id": "x-2133221135240036761",
+   "topic": "Software factories",
+   "subcategory": "Concepts & adoption",
+   "title": "Seven properties of a team agent scaffold",
+   "tip": "Zach Lloyd's checklist for the cloud-hosted scaffold a team's coding agents run in: (1) rules for which tools agents can use, when to loop in humans and rough workflows (guardrails); (2) integrations for context a model can't have (meetings, docs, comms, dev infra, automation triggers); (3) a full audit trail of what agents did; (4) self-evaluation that tunes the guardrails from that data; (5) controlled freedom to swap models, skills and MCPs and test which work best; (6) the sandbox, repos and build toolchain; (7) team-owned, in the cloud, defined in code and run like a production service. Keep it independent of where work comes in (Slack, Jira, terminal).",
+   "tags": [
+    "scaffold",
+    "guardrails",
+    "audit",
+    "infrastructure"
+   ],
+   "source_id": "x-2133221135240036761",
+   "added_at": "2026-12-17T05:09:49-07:00",
+   "edition": "2026-12-17"
+  },
+  {
+   "date": "2026-12-17",
+   "source_type": "post",
+   "source_url": "https://x.com/GeoffreyHuntley/status/2133366744765063334",
+   "author": "GeoffreyHuntley",
+   "posted_at": "2026-12-17T01:00:42.000Z",
+   "id": "x-2133366744765063334",
+   "topic": "Software factories",
+   "subcategory": "Measurement & improvement",
+   "title": "Ask for a defrag-style view of CI/CD plus agent traces",
+   "tip": "Point an agent at your CI/CD observability data, have it intersect that with your agent traces, and ask it to render the result as a defrag.exe-style visualization to see where time and work go.",
+   "tags": [
+    "observability",
+    "ci/cd",
+    "agent traces",
+    "visualization"
+   ],
+   "source_id": "x-2133366744765063334",
+   "added_at": "2026-12-17T05:09:49-07:00",
+   "edition": "2026-12-17"
+  },
+  {
+   "date": "2026-12-16",
+   "source_type": "post",
+   "source_url": "https://x.com/dexhorthy/status/2133237334523216028",
+   "author": "dexhorthy",
+   "posted_at": "2026-12-16T16:26:28.000Z",
+   "id": "x-2133237334523216028",
+   "topic": "Agent skills & setup",
+   "subcategory": "Skill packs & updates",
+   "title": "Prune skills and rules periodically",
+   "tip": "Agents will keep adding rules to cover themselves, so plan to delete your accumulated skills on a schedule (dexhorthy jokes every six months) rather than letting them pile up. He points to Steve Yegge's AI Engineer Code Summit talk on the same idea.",
+   "tags": [
+    "skills",
+    "rules",
+    "pruning"
+   ],
+   "source_id": "x-2133237334523216028",
+   "added_at": "2026-12-17T05:09:49-07:00",
+   "edition": "2026-12-17"
   }
  ],
  "sources": [
@@ -16290,6 +16629,74 @@
    "date": "2026-12-15",
    "added_at": "2026-12-16T05:26:08-07:00",
    "edition": "2026-12-16"
+  },
+  {
+   "id": "url-grok-build-enterprise-updates",
+   "type": "article",
+   "title": "Grok Build enterprise updates: Windows VMs, custom RBAC, and more",
+   "author": "build",
+   "url": "https://grok.com/news/grok-build-enterprise-updates",
+   "date": "2026-12-16",
+   "summary": "Grok Build's December enterprise release: Windows cloud agents (beta), declarative environments, incremental builds, team base config, HTTP secrets, agentic settings, Project API and custom RBAC. Shared by @ericzakariasson (\"now supported in @build cloud agents\") and @aninibread; macOS VMs are listed as coming soon.",
+   "added_at": "2026-12-17T05:09:49-07:00",
+   "edition": "2026-12-17"
+  },
+  {
+   "id": "x-2133265886790451230",
+   "type": "video",
+   "title": "Grok Build cloud agents now run on Windows",
+   "author": "build",
+   "url": "https://x.com/build/status/2133265886790451230",
+   "posted_in": "https://x.com/ericzakariasson/status/2133266359207502019",
+   "date": "2026-12-16",
+   "duration_s": 37,
+   "summary_status": "done",
+   "has_local_copy": true,
+   "summary": "37-second silent demo: the agent's environment is switched to Windows, it adds an approvals flow to a .NET Framework desktop app, verifies it by clicking through the app in the Windows VM, and opens a PR that gets merged.",
+   "added_at": "2026-12-17T05:09:49-07:00",
+   "edition": "2026-12-17"
+  },
+  {
+   "id": "x-2133242735301624113",
+   "type": "article",
+   "title": "Extending the Open Factory Spec with Factory Components",
+   "author": "warpdotdev",
+   "url": "https://x.com/warpdotdev/status/2133242735301624113",
+   "posted_in": "https://x.com/zachlloydtweets/status/2133244328998736263",
+   "date": "2026-12-16",
+   "summary": "Warp's X article: versioned, shareable factory blueprints and workers, with Warp-hosted components as the default for new Warp factories. Repos: github.com/warpdotdev/open-factory-spec and github.com/warpdotdev/factory-components.",
+   "added_at": "2026-12-17T05:09:49-07:00",
+   "edition": "2026-12-17"
+  },
+  {
+   "id": "x-2133221135240036761",
+   "type": "post",
+   "title": "Team agent scaffolds",
+   "author": "zachlloydtweets",
+   "url": "https://x.com/zachlloydtweets/status/2133221135240036761",
+   "date": "2026-12-16",
+   "added_at": "2026-12-17T05:09:49-07:00",
+   "edition": "2026-12-17"
+  },
+  {
+   "id": "x-2133366744765063334",
+   "type": "post",
+   "title": null,
+   "author": "GeoffreyHuntley",
+   "url": "https://x.com/GeoffreyHuntley/status/2133366744765063334",
+   "date": "2026-12-17",
+   "added_at": "2026-12-17T05:09:49-07:00",
+   "edition": "2026-12-17"
+  },
+  {
+   "id": "x-2133237334523216028",
+   "type": "post",
+   "title": null,
+   "author": "dexhorthy",
+   "url": "https://x.com/dexhorthy/status/2133237334523216028",
+   "date": "2026-12-16",
+   "added_at": "2026-12-17T05:09:49-07:00",
+   "edition": "2026-12-17"
   }
  ],
  "schema_version": 2
