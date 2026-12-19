@@ -5,8 +5,168 @@
   <link rel="self" type="application/atom+xml" href="https://cfmayer.github.io/ai-tips-watch/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/"/>
   <id>https://cfmayer.github.io/ai-tips-watch/</id>
-  <updated>2026-12-18T05:22:50-07:00</updated>
+  <updated>2026-12-19T05:11:20-07:00</updated>
   <author><name>Grok Bot Tips Watch</name></author>
+  <entry>
+    <title>Grok Bot › Automation &amp; routines: Magic todo list with /page</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2134076245679706167"/>
+    <link rel="related" href="https://x.com/ajambrosino/status/2134076245679706167"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2134076245679706167</id>
+    <published>2026-12-19T00:00:00.000Z</published>
+    <updated>2026-12-19T05:11:20-07:00</updated>
+    <author><name>@ajambrosino</name></author>
+    <category term="edition-2026-12-19"/>
+    <summary>• Turn a /page todo list into a live autonomous queue: Type `/page` to create a todo list, then tell your Bot that this is your shared todo list and it should work through everything on it and check each item off as it finishes. (Source: https://x.com/ajambrosino/status/2134076245679706167)</summary>
+  </entry>
+  <entry>
+    <title>Agent skills &amp; setup › Harnesses &amp; tools: Open-source sub-200 ms voice + video browser agent</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2134033376902627837"/>
+    <link rel="related" href="https://x.com/riti_agarwal084/status/2134033376902627837"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2134033376902627837</id>
+    <published>2026-12-18T21:09:40.000Z</published>
+    <updated>2026-12-19T05:11:20-07:00</updated>
+    <author><name>@riti_agarwal084</name></author>
+    <category term="edition-2026-12-19"/>
+    <summary>2-minute 1x-speed Chrome demo (shared by @EnoReyes) of an open-source full-duplex voice + vision browser agent built with Droid workstreams and Neon: mid-action barge-in, zero-DOM HTML5 canvas interaction, visual target circling, and cross-tab spreadsheet-to-email context.
+• Pair pure-vision grounding with full-duplex barge-in for interactive browser agents: An open-source Chrome browser agent built with Droid workstreams and Neon demonstrates sub-200 ms full-duplex voice interruption (mid-action barge-in at 0:05 and 1:00–1:14), pure-vision interaction on zero-DOM HTML5 canvases and games (0:24–0:52), live visual annotations circling targets before clicking (0:18, 0:35), and cross-tab workflow memory from spreadsheet charts to email attachments (1:23–2:05). (Source: https://x.com/riti_agarwal084/status/2134033376902627837)</summary>
+  </entry>
+  <entry>
+    <title>Models &amp; evaluation › Model releases: OpenAI Skydive for Windows</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2134029835479499198"/>
+    <link rel="related" href="https://x.com/ChatGPT/status/2134029835479499198"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2134029835479499198</id>
+    <published>2026-12-18T20:55:35.000Z</published>
+    <updated>2026-12-19T05:11:20-07:00</updated>
+    <author><name>@ChatGPT</name></author>
+    <category term="edition-2026-12-19"/>
+    <summary>5-second promotional animation announcing Skydive in the ChatGPT desktop app for Windows (shared by @ajambrosino), plus up to 1 free hour/week through Jan 2 for Plus and Business Standard users on Windows and Mac.
+• OpenAI Skydive rolls out to the ChatGPT Windows desktop app: Skydive is now available in the ChatGPT desktop app for Windows, and Plus and Business Standard users on both Windows and Mac get up to one hour per week free (usage included) through January 2. (Source: https://x.com/ChatGPT/status/2134029835479499198)</summary>
+  </entry>
+  <entry>
+    <title>Grok Bot › Releases &amp; features: Grok Bot 1.13.1 release &amp; Dec 18 changelog</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2134017753946448033"/>
+    <link rel="related" href="https://x.com/ericzakariasson/status/2134017753946448033"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2134017753946448033</id>
+    <published>2026-12-18T20:07:35.000Z</published>
+    <updated>2026-12-19T05:11:20-07:00</updated>
+    <author><name>@ericzakariasson</name></author>
+    <category term="edition-2026-12-19"/>
+    <summary>Grok Bot 1.13.1 rollout and Dec 18 changelog: right-click Read aloud, editable/rollbackable skill files, Point and Chat chips in Composer, Microsoft Teams channel listening, Slack workspace access switch, Send to bot insights, persistent Bot background, and 15-minute routine continuation.
+• Read aloud, edit/roll back skill files, and Point and Chat in Grok Bot 1.13.1: Right-click any Bot reply (or open its menu) to Read aloud or Stop reading; open, edit, and roll back files stored inside saved skills without turning the Bot&#x27;s computer on; and pick UI elements with Point and Chat from the Composer actions menu to attach them as chips with the app&#x27;s icon and name.
+• Microsoft Teams channel listening, Slack workspace access, and Send to bot insights: Once a team owner or admin approves it, a Bot in Microsoft Teams hears every post in its channel so channel routines run without an @-mention. Team admins also get a Slack workspace access switch for non-team members (excluding guests and Slack Connect) and a Send to bot action on noisy routine insights so the Bot can fix itself.
+• Give Bots persistent background and continue routines firing within 15 minutes: Attach links, files, or chat text as persistent background for a Bot (and remove them later), press pictures on a Page to open them full screen with captions, and let a Grok-powered routine that runs again within 15 minutes continue directly from its previous run. (Source: https://x.com/ericzakariasson/status/2134017753946448033)</summary>
+  </entry>
+  <entry>
+    <title>Mobile &amp; app building › Cloud simulators: Grok Build &amp; Grok Bot Cloud Agents on macOS</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2133990381687918854"/>
+    <link rel="related" href="https://x.com/build/status/2133990381687918854"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2133990381687918854</id>
+    <published>2026-12-18T18:18:49.000Z</published>
+    <updated>2026-12-19T05:11:20-07:00</updated>
+    <author><name>@build</name></author>
+    <category term="edition-2026-12-19"/>
+    <summary>38-second demo of Cloud Agents in beta on macOS VMs (shared by @Baconbrix and @aninibread): building an iOS app in Xcode, verifying checkout in a live iPhone 16 Pro Simulator in the Desktop tab, and opening a merge-ready PR.
+• Build, test, and record iOS simulator demos in macOS Cloud Agents: Cloud Agents in Grok Build and Grok Bot now run in beta on macOS VMs alongside Linux and Windows. Pick `Cloud` and `macOS` in the environment selector (0:04) so an agent can compile Xcode projects, verify flows in a live iPhone Simulator under the `Desktop` tab (0:10–0:23), and open a PR with recorded demos ready to merge (0:24–0:28). (Source: https://x.com/build/status/2133990381687918854)</summary>
+  </entry>
+  <entry>
+    <title>Grok Bot › Releases &amp; features: Grok Bot for Apple CarPlay</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2133975379274551591"/>
+    <link rel="related" href="https://x.com/bot/status/2133975379274551591"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2133975379274551591</id>
+    <published>2026-12-18T17:19:12.000Z</published>
+    <updated>2026-12-19T05:11:20-07:00</updated>
+    <author><name>@bot</name></author>
+    <category term="edition-2026-12-19"/>
+    <summary>16-second demo of Grok Bot on Apple CarPlay (shared by @poteto and @Baconbrix, also noting Apple HomeView support): hands-free voice call to reschedule a calendar meeting with live transcription and spoken confirmation.
+• Talk to Grok Bot hands-free in Apple CarPlay and Apple HomeView: Grok Bot now works on Apple CarPlay and Apple HomeView alongside Windows, Mac, Linux, iOS, Android, Apple Watch, and Tesla. Launch the CarPlay app to call your Bot by voice and handle tasks like rescheduling a calendar meeting (&quot;I&#x27;m running late. Move my 10 to 10:30&quot;, 0:03–0:09) with live transcription and spoken confirmation. (Source: https://x.com/bot/status/2133975379274551591)</summary>
+  </entry>
+  <entry>
+    <title>Software factories › Measurement &amp; improvement: Prerequisites for self-improving software factories</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2133970569779638723"/>
+    <link rel="related" href="https://x.com/zachlloydtweets/status/2133970569779638723"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2133970569779638723</id>
+    <published>2026-12-18T17:00:05.000Z</published>
+    <updated>2026-12-19T05:11:20-07:00</updated>
+    <author><name>@zachlloydtweets</name></author>
+    <category term="edition-2026-12-19"/>
+    <summary>• Three prerequisites for a self-improving software factory: To let agents run automatic retros on defects and A/B-test factory improvements themselves, put three pieces in place first: (1) define your software factory as code so agents can branch and edit it, (2) record all prior agent runs, and (3) run online evals and benchmarks to measure whether changes actually improve results. (Source: https://x.com/zachlloydtweets/status/2133970569779638723)</summary>
+  </entry>
+  <entry>
+    <title>Software factories › Security &amp; identity: Factory CVE Remediation Workstream</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2133969948087300419"/>
+    <link rel="related" href="https://x.com/factory/status/2133969948087300419"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2133969948087300419</id>
+    <published>2026-12-18T16:57:37.000Z</published>
+    <updated>2026-12-19T05:11:20-07:00</updated>
+    <author><name>@factory</name></author>
+    <category term="edition-2026-12-19"/>
+    <summary>50-second concept overview of Factory&#x27;s CVE Remediation Workstream (shared by @EnoReyes and @dexhorthy): routing vulnerability alerts to parallel isolated Droid agents through Triage, Trace Code, Fix, Sandbox, and Pull Request for human approval.
+• Automate CVE remediation as a 5-stage sandboxed fleet with human PR approval: Instead of turning scanner alerts into backlog tickets, route each vulnerability to a parallel fleet of isolated agents that run Triage → Trace Code → Fix → Sandbox verification → Pull Request (0:19–0:37), keeping a human engineer at the PR approval gate. Doing this reliably requires isolated environments at scale, persistent event-driven orchestration, and flexibility to swap frontier models across providers. (Source: https://x.com/factory/status/2133969948087300419)</summary>
+  </entry>
+  <entry>
+    <title>Models &amp; evaluation › Model releases: OpenAI GPT-Live-1.2</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2133960979360985268"/>
+    <link rel="related" href="https://x.com/OpenAI/status/2133960979360985268"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2133960979360985268</id>
+    <published>2026-12-18T16:21:59.000Z</published>
+    <updated>2026-12-19T05:11:20-07:00</updated>
+    <author><name>@OpenAI</name></author>
+    <category term="edition-2026-12-19"/>
+    <summary>76-second demo of GPT-Live-1.2 (endorsed by @jkup): simultaneous voice, live smartphone camera troubleshooting, screen sharing, stronger reasoning, and 15 new ChatGPT voices.
+• GPT-Live-1.2 adds simultaneous live video, screen sharing, and 15 new voices: OpenAI&#x27;s GPT-Live-1.2 listens, speaks, and sees simultaneously—supporting real-time smartphone camera troubleshooting (0:24–1:00), phone screen sharing, stronger reasoning and instruction following, and 15 new ChatGPT voices. (Source: https://x.com/OpenAI/status/2133960979360985268)</summary>
+  </entry>
+  <entry>
+    <title>Prompting › Steering &amp; context: Screenshot + &#x27;pls fix&#x27; in Codex</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2133955744223691071"/>
+    <link rel="related" href="https://x.com/ajambrosino/status/2133955744223691071"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2133955744223691071</id>
+    <published>2026-12-18T16:01:11.000Z</published>
+    <updated>2026-12-19T05:11:20-07:00</updated>
+    <author><name>@ajambrosino</name></author>
+    <category term="edition-2026-12-19"/>
+    <summary>• Drop a UI screenshot into Codex with a minimal prompt: For straightforward visual or UI bugs, dropping a screenshot directly into Codex with a brief &quot;pls fix&quot; is often enough without writing a long prose bug report. (Source: https://x.com/ajambrosino/status/2133955744223691071)</summary>
+  </entry>
+  <entry>
+    <title>Workflows › Remixable software: Atlassian Story Factory &amp; Jira agent sessions (clip)</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2133952036786110841"/>
+    <link rel="related" href="https://x.com/swyx/status/2133952036786110841"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2133952036786110841</id>
+    <published>2026-12-18T15:46:27.000Z</published>
+    <updated>2026-12-19T05:11:20-07:00</updated>
+    <author><name>@swyx</name></author>
+    <category term="edition-2026-12-19"/>
+    <summary>82-second clip of Atlassian CEO Mike Cannon-Brookes showing Story Factory (a token-backed React replica of Loom&#x27;s Swift client for programmatic 4K demo videos) and a Jira board tracking Claude Code and Codex sessions.
+• Rebuild native apps as token-backed React replicas to generate product demos programmatically: Atlassian&#x27;s internal Story Factory used coding agents to rebuild Loom&#x27;s Swift desktop app as a 100%-fidelity React/HTML/CSS replica wired to design system tokens (0:01–0:20, 1:01–1:18). Teams then write text prompts (&quot;stories&quot;) to render 4K product demos, toggle dark mode, or localize videos without manual screen recording (0:39–1:18), while Jira tracks linked and &quot;Unlinked agent sessions&quot; from Claude Code and Codex alongside PRs (0:26–0:39). (Source: https://x.com/swyx/status/2133952036786110841)</summary>
+  </entry>
+  <entry>
+    <title>Agent skills &amp; setup › Harnesses &amp; tools: Why Software Factories still need Human Teams (Mike Cannon-Brookes)</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-yt-5AC_gIAjrtg"/>
+    <link rel="related" href="https://www.youtube.com/watch?v=5AC_gIAjrtg"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-yt-5AC_gIAjrtg</id>
+    <published>2026-12-18T15:18:04.000Z</published>
+    <updated>2026-12-19T05:11:20-07:00</updated>
+    <author><name>@latentspacepod</name></author>
+    <category term="edition-2026-12-19"/>
+    <summary>56-minute Latent Space interview with Atlassian CEO Mike Cannon-Brookes (transcript-based; full video hit video-model resource limits): Teamwork Graph context selection and CLI vs. MCP token savings, line-level AI code survivorship, CI bottlenecks, living vs. dark software factories, and pulling AI wizards into the town square.
+• Pre-index org context into a graph and prefer a CLI over MCP to cut token spend: Instead of letting a harness spider links one document at a time, pre-index permissioned code, tickets, and docs and serve only the relevant fragment—yielding 20–40%+ token savings (24:12). Prefer a CLI over MCP where available for extra token savings, and use CLI hooks to feed completed agent sessions back into memory for future context queries (24:54–25:35).
+• Track line-level AI code survivorship and decouple fast-merge checks from full CI: Move beyond token leaderboards by tracking line-level survivorship of AI-generated code to see whether output actually sticks rather than creating rework (32:52–34:53). When higher PR volume backlogs CI, test running a fast subset of checks per merge while running the full suite continuously with automated rollback on breaks (35:38–36:13).
+• Build a &#x27;living factory&#x27; with explicit review tiers and pull AI wizards into the town square: Treat your software factory as a &quot;living factory&quot; you continually evolve rather than a hands-off &quot;dark factory,&quot; focusing on deciding which changes need human review and which can safely skip it (45:18–46:22). To lift the whole team, pull top AI practitioners out of the &quot;wizard tower&quot; into the town square so their workflows and unlocks diffuse across everyone (41:17–42:09). (Source: https://www.youtube.com/watch?v=5AC_gIAjrtg)</summary>
+  </entry>
+  <entry>
+    <title>Software factories › Measurement &amp; improvement: It&#x27;s time to get serious about evals</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2133925534094491979"/>
+    <link rel="related" href="https://x.com/BHolmesDev/status/2133925534094491979"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2133925534094491979</id>
+    <published>2026-12-18T14:01:08.000Z</published>
+    <updated>2026-12-19T05:11:20-07:00</updated>
+    <author><name>@BHolmesDev</name></author>
+    <category term="edition-2026-12-19"/>
+    <summary>Warp&#x27;s guide to building real-world coding-agent evals (shared by @zachlloydtweets): mining merged PRs and agent transcripts, pinning commits in sandboxes, LLM-as-a-judge rubrics, and benchmark results comparing self-introspection vs. adversarial review and research subagent cost-vs-latency tradeoffs.
+• Build coding-agent eval sets from merged PRs plus full agent traces: Merged PRs alone miss multi-repo scope and mid-session steers. Pair merged PRs with completed transcripts (from `.claude`, `.codex`, or shared cloud runners), have an LLM tag candidates by area and difficulty, trim to 10–20 representative tasks, and define each eval with an initial prompt, a pinned pre-task commit, static CI checks, and an LLM-as-a-judge rubric drafted from the transcript.
+• Pin the starting commit and sandbox evals to prevent git-history leaks: Run eval trials in isolated containers or cloud sandboxes pinned to the exact commit before the original task started, and instruct the agent (or denylist git commands in the harness) not to fetch newer commits from the repository history.
+• Compare self-introspection vs. adversarial review loops on cost and correctness: In Warp&#x27;s eval of 7 hard tasks (2 runs each), having the implementation agent review its own diff via a dedicated skill matched an independent adversarial review loop on correctness while cutting cost by more than half, since it avoided a second context window and multi-round comment passing.
+• Watch the latency-vs-cost tradeoff when offloading research to a cheaper subagent: Moving codebase Q&amp;A into a separate research subagent on a lighter model (GPT-5.6 Luna) raised answer correctness and lowered token spend, but more than doubled average latency (from 2m 30s to 5m 50s) due to handoffs—making it better suited for background workflows or optional use on hard questions than interactive chat. (Source: https://x.com/BHolmesDev/status/2133925534094491979)</summary>
+  </entry>
   <entry>
     <title>Agent skills &amp; setup › Alignment &amp; domain docs: Software Factories: Escape from Trash Mountain (Steve Yegge)</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-yt-SRhXgeNluIk"/>
@@ -624,184 +784,5 @@
     <author><name>@poteto</name></author>
     <category term="edition-2026-12-14"/>
     <summary>• Get to something tangible before writing a spec: Instead of a detailed up-front spec, keep the plan fluid and iterate: you learn what you want while it&#x27;s being built, so aim first for the earliest moment you can give critical feedback on something real. (Source: https://x.com/poteto/status/2132243920314872156)</summary>
-  </entry>
-  <entry>
-    <title>Testing &amp; verification › Code review agents: Socratic tutor skill for PR review</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2132192773730361789"/>
-    <link rel="related" href="https://x.com/owickstrom/status/2132192773730361789"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2132192773730361789</id>
-    <published>2026-12-13T19:15:46.000Z</published>
-    <updated>2026-12-14T05:09:04-07:00</updated>
-    <author><name>@owickstrom</name></author>
-    <category term="edition-2026-12-14"/>
-    <summary>• Socratic tutor skill for PR review: Try Jane Street&#x27;s Socratic tutor skill when reviewing PRs. owickstrom found it takes as long or longer, but gives another dimension for understanding a change. (Source: https://x.com/owickstrom/status/2132192773730361789)</summary>
-  </entry>
-  <entry>
-    <title>Software factories › Measurement &amp; improvement: Big problems for coding agents in 2027</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2132158625691078896"/>
-    <link rel="related" href="https://x.com/zachlloydtweets/status/2132158625691078896"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2132158625691078896</id>
-    <published>2026-12-13T17:00:04.000Z</published>
-    <updated>2026-12-14T05:09:04-07:00</updated>
-    <author><name>@zachlloydtweets</name></author>
-    <category term="edition-2026-12-14"/>
-    <summary>Zach&#x27;s 8-item list (review and verification, long-horizon tasks, value metrics, self-improvement, sandboxed security, team-centric systems, determinism vs. orchestration, product decisions).
-• Measure business value, not PRs shipped: Judge a software factory by the business impact of the software it ships rather than by how many PRs it merges, and tune the factory to maximize that. (Source: https://x.com/zachlloydtweets/status/2132158625691078896)</summary>
-  </entry>
-  <entry>
-    <title>Testing &amp; verification › Property-based, fuzzing &amp; formal: Focus on the verification layer</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2132059635146441077"/>
-    <link rel="related" href="https://x.com/GeoffreyHuntley/status/2132059635146441077"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2132059635146441077</id>
-    <published>2026-12-13T10:26:00.000Z</published>
-    <updated>2026-12-13T05:05:55-07:00</updated>
-    <author><name>@GeoffreyHuntley</name></author>
-    <category term="edition-2026-12-13"/>
-    <summary>Huntley echoing @zack_overflow: deterministic checks over skill-pack and AGENTS.md tuning, plus a reply on reading traces.
-• Engineer the verification layer, not AGENTS.md: Put your effort into the verification layer and run agent output through deterministic checks (Huntley spent the week fuzzing everything from databases to Rust). Stop min-maxing skill packs (unless they&#x27;re workflows) and AGENTS.md: engineer the machine.
-• Harness builders: read the traces: Even if you stop reading the code agents write, read the agent traces if you do research or build harnesses. (Source: https://x.com/GeoffreyHuntley/status/2132059635146441077)</summary>
-  </entry>
-  <entry>
-    <title>Testing &amp; verification › Property-based, fuzzing &amp; formal: Steer Bombadil&#x27;s randomness</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2132006516668633225"/>
-    <link rel="related" href="https://x.com/owickstrom/status/2132006516668633225"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2132006516668633225</id>
-    <published>2026-12-13T06:55:00.000Z</published>
-    <updated>2026-12-13T05:05:55-07:00</updated>
-    <author><name>@owickstrom</name></author>
-    <category term="edition-2026-12-13"/>
-    <summary>• Steer Bombadil&#x27;s randomness: To steer Bombadil&#x27;s random exploration toward the parts you care about, weight the randomness and use gated generators. (Source: https://x.com/owickstrom/status/2132006516668633225)</summary>
-  </entry>
-  <entry>
-    <title>Code quality › Codebase structure: Artisan spaghetti: guard rails via primitives</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2131953025732444669"/>
-    <link rel="related" href="https://x.com/dexhorthy/status/2131953025732444669"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2131953025732444669</id>
-    <published>2026-12-13T03:23:00.000Z</published>
-    <updated>2026-12-13T05:05:55-07:00</updated>
-    <author><name>@dexhorthy</name></author>
-    <category term="edition-2026-12-13"/>
-    <summary>Dex quoting @badlogicgames (&quot;this guy gets it&quot;) on how agents spaghettify codebases and what reins it in.
-• Guard rails through system primitives: Frontier models&#x27; designs look fine on paper but turn into a growing ball of spaghetti for anything beyond a CRUD app, because they patch locally with limited context. The guard rail that works: put a lot of thought into the system primitives and force the model to use them. (Source: https://x.com/dexhorthy/status/2131953025732444669)</summary>
-  </entry>
-  <entry>
-    <title>Grok Bot › Automation &amp; routines: Your Bot as a hardware project manager</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2131856739435946431"/>
-    <link rel="related" href="https://x.com/Baconbrix/status/2131856739435946431"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2131856739435946431</id>
-    <published>2026-12-12T21:00:00.000Z</published>
-    <updated>2026-12-13T05:05:55-07:00</updated>
-    <author><name>@Baconbrix</name></author>
-    <category term="edition-2026-12-13"/>
-    <summary>• Your Bot as a hardware project manager: For a hardware project, let the Bot manage logistics: Evan&#x27;s Bot schedules part deliveries and 3D prints and plans when he&#x27;ll be free to assemble the parts while he builds robots. (Source: https://x.com/Baconbrix/status/2131856739435946431)</summary>
-  </entry>
-  <entry>
-    <title>Testing &amp; verification › Property-based, fuzzing &amp; formal: Rageprompt like a super overlord</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2131783153215766591"/>
-    <link rel="related" href="https://x.com/poteto/status/2131783153215766591"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2131783153215766591</id>
-    <published>2026-12-12T16:08:00.000Z</published>
-    <updated>2026-12-13T05:05:55-07:00</updated>
-    <author><name>@poteto</name></author>
-    <category term="edition-2026-12-13"/>
-    <summary>poteto&#x27;s tongue-in-cheek list of game-building prompts (shared with @xQc during his Roblox stream): parallel versions, bot swarms, invariants, property tests, profiling targets, empirical verification, plus a list of game-design terms to steer the swarm.
-• Build five versions, keep the best: Have agents build several versions of the same thing in parallel (poteto&#x27;s example: 5 versions of a game), keep the best one and delete the rest.
-• Swarm headless bots to break the game: Send a swarm of headless bots (poteto says 10,000) to grief the map until they clip through walls, dupe loot or crash the server. Save every crash as a replay seed and keep going until every run passes.
-• Let bots find degenerate strategies: Have bots play many matches (poteto says 1,000) as nastily as possible to surface every degenerate strategy, then patch out the boring ones.
-• Prove the invariants or show a counterexample: At max effort, ask the agent to find every implicit invariant in a core loop (e.g. no dupes, no softlocks, no clipping out of bounds) and to either prove each one or hand you a counterexample.
-• Every bug becomes a property test: Turn every bug the swarm finds into a permanent property test, so the next swarm can never reintroduce it.
-• Concrete stress target, then delete code: Give performance work a concrete stress scenario and target (&quot;spawn 200 exploding cars downtown, profile until it holds 120fps&quot;), then tell the agent to delete half the codebase without breaking anything.
-• Don&#x27;t accept &quot;it works&quot;: Don&#x27;t accept &quot;it works&quot; from the agent: tell it to boot the game, verify the fix empirically and find out what the actual problem is.
-• Steer with game-design vocabulary: Steer game-building agents with precise game-design terms, e.g. coyote time, input buffering, bullet magnetism, hit confirmation, sound occlusion, silhouette readability, rubber banding, pity timer, economy sink, diegetic UI, AI director and invisible tutorial. (Source: https://x.com/poteto/status/2131783153215766591)</summary>
-  </entry>
-  <entry>
-    <title>Grok Bot › Connectors &amp; apps: iPhone simulators in Grok Bot with npx serve-sim --tunnel</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2131768537689792561"/>
-    <link rel="related" href="https://x.com/Baconbrix/status/2131768537689792561"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2131768537689792561</id>
-    <published>2026-12-12T15:10:00.000Z</published>
-    <updated>2026-12-13T05:05:55-07:00</updated>
-    <author><name>@Baconbrix</name></author>
-    <category term="edition-2026-12-13"/>
-    <summary>18-second demo: the Bot runs serve-sim with a tunnel on a Mac mini, opens the simulator in its browser, and the user takes control from the Computer pane to tap through Maps and swipe home.
-• Keep the Mac awake while a server runs: Asked whether the tunnel survives the Mac sleeping, Evan said his Bot is usually smart enough to caffeinate the Mac while a server is running on it.
-• 0:00 iPhone simulators in Grok Bot with serve-sim: Prompt &quot;Run npx serve-sim --tunnel on my mac and open in your computer&quot;: the Bot starts serve-sim with a tunnel on your connected Mac, opens the simulator in its own computer&#x27;s browser and can use the device itself. You can use the simulator from the Grok Bot app, the website, or by voice in a Tesla.
-• 0:00 Shut the tunnel down when done: The serve-sim tunnel stays up until you tell the Bot to shut it down, and anyone with its link can control the simulator, so ask the Bot to close it when you&#x27;re finished.
-• 0:01 Watch, then take control: Click the @Computer link in the Bot&#x27;s reply to open its browser in the right pane. You start in Watching mode; press Take control to tap and swipe the simulator with your mouse (drag up from the home indicator to go home), then Stop to hand it back. (Source: https://x.com/Baconbrix/status/2131768537689792561)</summary>
-  </entry>
-  <entry>
-    <title>Testing &amp; verification › Property-based, fuzzing &amp; formal: Property testing for UIs with Bombadil (AI That Works)</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-yt-u5QP7pgu1QY"/>
-    <link rel="related" href="https://www.youtube.com/watch?v=u5QP7pgu1QY"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-yt-u5QP7pgu1QY</id>
-    <published>2026-12-11T22:15:48.000Z</published>
-    <updated>2026-12-12T05:08:15-07:00</updated>
-    <author><name>@dexhorthy</name></author>
-    <category term="edition-2026-12-12"/>
-    <summary>65-minute livestream: @dexhorthy and @vaibcode with @owickstrom (Antithesis) on why example-based and LLM-driven UI tests fall short, how property testing explores a UI with weighted random walks, writing invariant and temporal properties, and inspecting failure traces in Bombadil.
-• 7:35 Property tests find bugs you didn&#x27;t think of: Example-based tests only catch the bugs you anticipated. For UIs, state what should always be true and let a property tester like Bombadil click around with deterministic algorithms (no LLM), then shrink any failure to the smallest repro.
-• 15:20 Weighted random walks beat LLM clicking: LLM-driven browser testing is slow and unpredictable. Random walks beat LLMs at picking the next UI action, and targeted walks beat random ones: weight the available actions (links, form fields, submit) so exploration reaches deeper states.
-• 39:50 Write UI properties as invariants and timed rules: Good UI properties are simple invariants (e.g. the page never has broken images) and temporal rules (after a button click, a loading state eventually appears within about a second). Write custom extractors for app-specific state like a loading class.
-• 52:15 Debug failures by stepping through the trace: When a property fails, open the recorded trace in Bombadil&#x27;s inspector and step through each action with the page state before and after, instead of trying to reproduce the bug by hand. (Source: https://www.youtube.com/watch?v=u5QP7pgu1QY)</summary>
-  </entry>
-  <entry>
-    <title>Grok Bot › Links &amp; docs: Grok Bot 1.11: Point and Chat, Pages maps and more</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2131472263115350121"/>
-    <link rel="related" href="https://x.com/ericzakariasson/status/2131472263115350121"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2131472263115350121</id>
-    <published>2026-12-11T19:32:43.000Z</published>
-    <updated>2026-12-12T05:08:15-07:00</updated>
-    <author><name>@ericzakariasson</name></author>
-    <category term="edition-2026-12-12"/>
-    <summary>@ericzakariasson&#x27;s ship list (point and chat, interactive maps in Pages, camera card scanning, $0 card-hold bookings, roomier settings, check-in preferences, cross-team bot sharing); details from the 1.11.1 changelog.
-• Point and Chat on macOS: Grok Bot 1.11 adds Point and Chat on macOS: open it from the menu bar or its keyboard shortcut, point a Bot at anything on your screen, and ask or start work in context. Change the shortcut in Settings under &quot;Point and chat&quot;.
-• Interactive maps in Pages: Pages can now include interactive street maps for places, spots and routes, so ask for a map when a Page covers a trip or a list of locations.
-• Toggle purchase auto-approve from chat: Ask a Bot in chat to turn purchase auto-approve on or off, or say &quot;pay now, auto approve&quot; to approve a single- or multi-item order on the spot.
-• Edit Google Slides decks in place: A Bot can edit a named Google Slides deck in place, duplicate slides, skip the outline for one- or two-slide edits, and style a new deck from a PDF, image, HTML or Google Slides reference.
-• Routines check their connectors before saving: Before saving a routine, a Bot now checks which connectors it needs and asks you to connect missing ones; runs that need a Mac or phone app pause and explain why. &quot;Create a routine&quot; starts a guided setup.
-• Audit log shows guardrail and hook blocks: The team audit log now records when a guardrail or hook blocks or pauses an agent&#x27;s action, so you can see where your guardrails fired. (Source: https://x.com/ericzakariasson/status/2131472263115350121)</summary>
-  </entry>
-  <entry>
-    <title>Mobile &amp; app building › Cloud simulators: iOS simulators in Grok Build with npx serve-sim</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2131468743222182136"/>
-    <link rel="related" href="https://x.com/Baconbrix/status/2131468743222182136"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2131468743222182136</id>
-    <published>2026-12-11T19:18:43.000Z</published>
-    <updated>2026-12-12T05:08:15-07:00</updated>
-    <author><name>@Baconbrix</name></author>
-    <category term="edition-2026-12-12"/>
-    <summary>30-second screen recording: an iOS simulator served by serve-sim runs in Grok Build&#x27;s browser preview while the agent adds pinch-to-zoom to an Expo app and queued prompts wait their turn.
-• 0:00 Stream an iOS simulator into Grok Build: Run `npx serve-sim` to serve an iOS simulator (iPhone, iPad, Apple Watch) as a local web page and open it in Grok Build&#x27;s (formerly Cursor) browser preview, so you can watch the agent&#x27;s change land and try it, including multitouch gestures like pinch-to-zoom, next to the code.
-• 0:22 Queue follow-up prompts while the agent works: Don&#x27;t wait for the agent to finish: type your next requests while it&#x27;s working and they stack up in a Queued list it takes on in order. (Source: https://x.com/Baconbrix/status/2131468743222182136)</summary>
-  </entry>
-  <entry>
-    <title>Workflows › Automation loops: Is 100% code coverage even necessary?</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2131448933326987379"/>
-    <link rel="related" href="https://x.com/dexhorthy/status/2131448933326987379"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2131448933326987379</id>
-    <published>2026-12-11T18:00:00.000Z</published>
-    <updated>2026-12-12T05:08:15-07:00</updated>
-    <author><name>@dexhorthy</name></author>
-    <category term="edition-2026-12-12"/>
-    <summary>22-second AI That Works clip with @vaibcode on code coverage, plus Dex&#x27;s note on running a gardening agent. Full episode: yt-pg9lbGDUZUs.
-• Keep a gardening agent running: Keep a &quot;gardening&quot; agent running constantly that deletes unneeded tests and cleans up complex functions, instead of letting agent-written tests and code pile up.
-• 0:00 Don&#x27;t chase 100% code coverage: 100% coverage in a real production codebase is a smell. Coverage is a directional signal that you&#x27;re thinking about testing, not proof of full testing; 60% or even 40% can be right depending on the codebase. (Source: https://x.com/dexhorthy/status/2131448933326987379)</summary>
-  </entry>
-  <entry>
-    <title>Workflows › Automation loops: Learning by pushing frontier models to their limits</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2131448019023520018"/>
-    <link rel="related" href="https://x.com/__ruiters/status/2131448019023520018"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2131448019023520018</id>
-    <published>2026-12-11T17:40:00.000Z</published>
-    <updated>2026-12-12T05:08:15-07:00</updated>
-    <author><name>@__ruiters</name></author>
-    <category term="edition-2026-12-12"/>
-    <summary>X article by @__ruiters, shared by @dexhorthy as a &quot;high taste, hand written, low slop guide for folks building w/ AI&quot;: just send it, pick harder goals, align up front, build feedback loops, ask for security reviews.
-• Ask the agent first, even for small things: Default to asking the agent, even for chores like starting the dev server or grepping logs. You don&#x27;t have to use the answer, but every ask is a data point on what the model can do, and your mental model of its limits goes stale every month or two.
-• Give agents a goal harder than you think they can do: To find a model&#x27;s limits, hand it a project more complex than you think it can manage; you don&#x27;t know where the boundaries are until you hit them, and it calibrates how much upfront work your real tasks need.
-• Have the agent interview you about the problem: Before spending tokens on a build, ask the agent to interview you about the problem you&#x27;re solving (not the solution). The more you align up front, the better the result.
-• Ask what feedback loop would have caught it: At every layer, ask what feedback loop could have caught a problem before it happened: turn PR comments into linters, run a cron job that analyzes agent traces, or a daily job that reads error logs and puts up fixes.
-• Ship a submit_feedback tool in your product: Make feedback effortless for users and their agents by adding a `submit_feedback` MCP/agent tool to your product, then fold that feedback in every day.
-• Always ask the agent for a security review: If a project is exposed to the internet, always ask the agent for a security review; one quick security prompt can have a big impact. (Source: https://x.com/__ruiters/status/2131448019023520018)</summary>
   </entry>
 </feed>
