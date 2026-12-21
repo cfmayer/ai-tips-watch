@@ -5,8 +5,49 @@
   <link rel="self" type="application/atom+xml" href="https://cfmayer.github.io/ai-tips-watch/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/"/>
   <id>https://cfmayer.github.io/ai-tips-watch/</id>
-  <updated>2026-12-19T05:11:20-07:00</updated>
+  <updated>2026-12-21T05:10:41-07:00</updated>
   <author><name>Grok Bot Tips Watch</name></author>
+  <entry>
+    <title>Software factories › Concepts &amp; adoption: A &quot;personal partner&quot; Droid session to set up Factory</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2134762125180772653"/>
+    <link rel="related" href="https://x.com/dexhorthy/status/2134762125180772653"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2134762125180772653</id>
+    <published>2026-12-20T21:25:27.000Z</published>
+    <updated>2026-12-21T05:10:41-07:00</updated>
+    <author><name>@dexhorthy</name></author>
+    <category term="edition-2026-12-21"/>
+    <summary>110-second demo: start a Factory cloud session on the default droid-environment and give it a prompt telling it to use its FACTORY_API_KEY, the docs and the OpenAPI spec to help configure the platform. Dex calls this session his &quot;meta-droid&quot; or &quot;personal partner&quot; and comes back to it with questions like &quot;this thing is broken in this way, what can I do about it&quot;. The post adds a follow-up prompt that turns the session into a recurring usage review.
+• Have the partner session review your Droid usage: Once you&#x27;re rolling, ask that same session: &quot;create an automation that runs every [day|week] that reviews my usage of droid, where things get stuck waiting, what the bottlenecks are, and suggests new droid features or how to better leverage the platform&quot;.
+• 0:26 Set up a &quot;personal partner&quot; Droid session: If you&#x27;re trying Factory for the first time, start a new session or workstream and prompt it: &quot;you are gonna use your FACTORY_API_KEY to help me configure and integrate with the factory platform, setting up environments, connectors, service accounts, etc - you should use docs and the openAPI spec to help&quot;. Then ask it how to do things in Droid, like configure an org-wide plugin or &quot;bake a new computer for me with $SETUP_STEPS&quot;.
+• 0:26 Run it in a cloud environment to get the API key: Run that session in an on-demand cloud sandbox (an &quot;environment&quot; in Droid, e.g. droid-environment) so it automatically gets a FACTORY_API_KEY; you can also run it locally and put a key on your machine for it to use. (Source: https://x.com/dexhorthy/status/2134762125180772653)</summary>
+  </entry>
+  <entry>
+    <title>Grok Bot › Releases &amp; features: Grok Bot 1.14.0: Point and Chat stays on top, inline app connecting, Erase computer</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2134736446410064000"/>
+    <link rel="related" href="https://x.com/ericzakariasson/status/2134736446410064000"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2134736446410064000</id>
+    <published>2026-12-20T19:43:24.000Z</published>
+    <updated>2026-12-21T05:10:41-07:00</updated>
+    <author><name>@ericzakariasson</name></author>
+    <category term="edition-2026-12-21"/>
+    <summary>Grok Bot 1.14.0 rollout, with the Dec 20 changelog entries it links: Point and Chat stays on top, connecting apps from the @ menu, Erase computer, a Tailscale key expiry warning, and fixes for attachments, the Esc key and flight currencies.
+• Point and Chat stays on top: Point and Chat stays pinned on top while you work in other apps (Desktop 1.14.0+).
+• Connect apps inline from the @ menu: Connect apps inline from the @ menu: typing @ and an app&#x27;s name in the message box also finds apps you have not connected, with a Connect option.
+• Erase your bot&#x27;s computer to start fresh: Erase your bot&#x27;s computer in Settings anytime to start fresh. Use it if you or your bot mess something up on its computer, install something you regret, or get it into a bad state; wiping it starts fresh in one click and keeps your chats and connected apps intact.
+• Tailscale key expiry warning: When your Tailscale key is close to expiring, your Bot warns you and offers to reconnect.
+• Other 1.14.0 fixes: Other 1.14.0 fixes: files you attach send even on networks that block the app&#x27;s usual upload; pressing Esc once closes the details sidebar, even while you are typing in the message box; flight searches in another currency also show fares priced in US dollars, labeled by currency. (Source: https://x.com/ericzakariasson/status/2134736446410064000)</summary>
+  </entry>
+  <entry>
+    <title>Prompting › Steering &amp; context: Tell your agent to &quot;shift left&quot; when you correct it</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2134680206749352047"/>
+    <link rel="related" href="https://x.com/poteto/status/2134680206749352047"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2134680206749352047</id>
+    <published>2026-12-20T15:59:56.000Z</published>
+    <updated>2026-12-21T05:10:41-07:00</updated>
+    <author><name>@poteto</name></author>
+    <category term="edition-2026-12-21"/>
+    <summary>• Tell your agent to &quot;shift left&quot; when you correct it: Whenever you find yourself correcting your agent, tell it to &quot;shift left&quot;. (Source: https://x.com/poteto/status/2134680206749352047)</summary>
+  </entry>
   <entry>
     <title>Grok Bot › Automation &amp; routines: Magic todo list with /page</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2134076245679706167"/>
@@ -747,42 +788,5 @@
     <author><name>@poteto</name></author>
     <category term="edition-2026-12-14"/>
     <summary>• Have agents teach you the missing prerequisites: Use agents to teach you any subject in whatever way your brain learns best, starting from the prerequisites you don&#x27;t have yet. poteto links lelouch.dev&#x27;s &quot;You are NOT dumb, you just lack the prerequisites&quot;. (Source: https://x.com/poteto/status/2132284194713960710)</summary>
-  </entry>
-  <entry>
-    <title>Testing &amp; verification › Property-based, fuzzing &amp; formal: Automatically verifying software via loops of agony</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-url-ghuntley-agony"/>
-    <link rel="related" href="https://ghuntley.com/agony/"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-url-ghuntley-agony</id>
-    <published>2026-12-14T01:12:36.000Z</published>
-    <updated>2026-12-14T05:09:04-07:00</updated>
-    <author><name>@GeoffreyHuntley</name></author>
-    <category term="edition-2026-12-14"/>
-    <summary>Huntley&#x27;s case for property-based testing plus agent-driven fault injection over formal methods: Hegel and Bombadil skill packs, an agent-built property catalog, and a chaos prompt that reports faults instead of fixing them.
-• Use the Hegel and Bombadil skill packs: Write property-based tests with Antithesis&#x27;s open-source engines, Hegel (Rust core with FFI bindings; backend and desktop apps) and Bombadil (websites plus mobile, desktop and terminal apps), and load their agent skill packs (hegeldev/hegel-skill, antithesishq/bombadil .agents/skills) to steer the LLM while it writes them.
-• Build a property catalog first: Have agents generate a property catalog of your codebase with the antithesis-skills pack (antithesis-research skill), then turn it into Hegel or Bombadil tests. Huntley&#x27;s prompt: generate the catalog with as many agents as needed, then write the property tests, and don&#x27;t fix the problems they surface; write one markdown report per issue in faults/.
-• Domain experts pick the properties: Models are still weak at writing properties because they must infer what matters in your domain. Have someone who knows the domain direct the high-value ones (e.g. a customer is only ever charged once or refunded once) and let the machine explore the state space for counterexamples.
-• Turn agents into a chaos &quot;agony box&quot;: Once you have property tests, prompt a swarm of agents to break the software with fault injection: skew clocks, tear disk writes and drop IO, drop network connections with netem, squeeze CPU and memory, until a property fails. Have them write each fault to its own markdown report instead of fixing it, and keep the work on the machine (restrict outbound network). Huntley warns a few loops can burn $10k+ in tokens; for serious distributed systems he recommends the Antithesis platform itself. (Source: https://ghuntley.com/agony/)</summary>
-  </entry>
-  <entry>
-    <title>Agent skills &amp; setup › Skill packs &amp; updates: /reframe and /sharpen to improve your prompts</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2132280461514924209"/>
-    <link rel="related" href="https://x.com/poteto/status/2132280461514924209"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2132280461514924209</id>
-    <published>2026-12-14T01:04:12.000Z</published>
-    <updated>2026-12-14T05:09:04-07:00</updated>
-    <author><name>@poteto</name></author>
-    <category term="edition-2026-12-14"/>
-    <summary>• /reframe and /sharpen to improve your prompts: Run /reframe (teaches the expert terms for what you&#x27;re building and rewrites your description with them) and /sharpen (asks what a top professional would do, which raw material, methods and checks they&#x27;d use, then rewrites the task to be deeper, not bigger) from the pstack plugin&#x27;s skills (github.com/cursor/plugins/tree/main/pstack/skills). (Source: https://x.com/poteto/status/2132280461514924209)</summary>
-  </entry>
-  <entry>
-    <title>Workflows › Planning &amp; process: Get to something tangible before writing a spec</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2132243920314872156"/>
-    <link rel="related" href="https://x.com/poteto/status/2132243920314872156"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2132243920314872156</id>
-    <published>2026-12-13T22:39:00.000Z</published>
-    <updated>2026-12-14T05:09:04-07:00</updated>
-    <author><name>@poteto</name></author>
-    <category term="edition-2026-12-14"/>
-    <summary>• Get to something tangible before writing a spec: Instead of a detailed up-front spec, keep the plan fluid and iterate: you learn what you want while it&#x27;s being built, so aim first for the earliest moment you can give critical feedback on something real. (Source: https://x.com/poteto/status/2132243920314872156)</summary>
   </entry>
 </feed>

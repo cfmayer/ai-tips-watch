@@ -6,7 +6,7 @@
   "scope_short": "Grok Bot, Cursor, agent skills, prompting and AI coding workflows",
   "scope_about": "Grok Bot and other AI tools (coding agents, Cursor, Claude Code, Codex, agent skills, prompting and workflows)"
  },
- "last_run": "2026-12-19T05:11:20-07:00",
+ "last_run": "2026-12-21T05:10:41-07:00",
  "window": {
   "start": "2026-11-12",
   "end": "2026-11-19"
@@ -283,6 +283,14 @@
    "window": "2026-12-18T12:08Z/2026-12-19T12:03Z",
    "tips_added": 20,
    "sources_added": 13,
+   "source_summaries_updated": 0
+  },
+  {
+   "at": "2026-12-21T05:10:41-07:00",
+   "edition": "2026-12-21",
+   "window": "2026-12-20T12:03Z/2026-12-21T12:05Z",
+   "tips_added": 9,
+   "sources_added": 3,
    "source_summaries_updated": 0
   }
  ],
@@ -14337,6 +14345,183 @@
    ],
    "added_at": "2026-12-19T05:11:20-07:00",
    "edition": "2026-12-19"
+  },
+  {
+   "id": "x-2134680206749352047",
+   "date": "2026-12-20",
+   "posted_at": "2026-12-20T15:59:56.000Z",
+   "source_type": "post",
+   "source_url": "https://x.com/poteto/status/2134680206749352047",
+   "source_id": "x-2134680206749352047",
+   "author": "poteto",
+   "topic": "Prompting",
+   "subcategory": "Steering & context",
+   "title": "Tell your agent to \"shift left\" when you correct it",
+   "tip": "Whenever you find yourself correcting your agent, tell it to \"shift left\".",
+   "tags": [
+    "shift left",
+    "corrections",
+    "prompting"
+   ],
+   "added_at": "2026-12-21T05:10:41-07:00",
+   "edition": "2026-12-21"
+  },
+  {
+   "id": "x-2134736446410064000-point-chat",
+   "date": "2026-12-20",
+   "posted_at": "2026-12-20T19:43:24.000Z",
+   "source_type": "post",
+   "source_url": "https://x.com/ericzakariasson/status/2134736446410064000",
+   "source_id": "x-2134736446410064000",
+   "author": "ericzakariasson",
+   "topic": "Grok Bot",
+   "subcategory": "Releases & features",
+   "title": "Point and Chat stays on top",
+   "tip": "Point and Chat stays pinned on top while you work in other apps (Desktop 1.14.0+).",
+   "tags": [
+    "1.14.0",
+    "Point and Chat"
+   ],
+   "added_at": "2026-12-21T05:10:41-07:00",
+   "edition": "2026-12-21"
+  },
+  {
+   "id": "x-2134736446410064000-at-connect",
+   "date": "2026-12-20",
+   "posted_at": "2026-12-20T19:43:24.000Z",
+   "source_type": "post",
+   "source_url": "https://x.com/ericzakariasson/status/2134736446410064000",
+   "source_id": "x-2134736446410064000",
+   "author": "ericzakariasson",
+   "topic": "Grok Bot",
+   "subcategory": "Connectors & apps",
+   "title": "Connect apps inline from the @ menu",
+   "tip": "Connect apps inline from the @ menu: typing @ and an app's name in the message box also finds apps you have not connected, with a Connect option.",
+   "credit": "Detail from grok.com/product/bot/changelog",
+   "tags": [
+    "connectors",
+    "@ menu"
+   ],
+   "added_at": "2026-12-21T05:10:41-07:00",
+   "edition": "2026-12-21"
+  },
+  {
+   "id": "x-2134736446410064000-erase",
+   "date": "2026-12-20",
+   "posted_at": "2026-12-20T19:43:24.000Z",
+   "source_type": "post",
+   "source_url": "https://x.com/ericzakariasson/status/2134736446410064000",
+   "source_id": "x-2134736446410064000",
+   "author": "ericzakariasson",
+   "topic": "Grok Bot",
+   "subcategory": "Releases & features",
+   "title": "Erase your bot's computer to start fresh",
+   "tip": "Erase your bot's computer in Settings anytime to start fresh. Use it if you or your bot mess something up on its computer, install something you regret, or get it into a bad state; wiping it starts fresh in one click and keeps your chats and connected apps intact.",
+   "tags": [
+    "Erase computer",
+    "settings"
+   ],
+   "added_at": "2026-12-21T05:10:41-07:00",
+   "edition": "2026-12-21"
+  },
+  {
+   "id": "url-grok-bot-changelog-tailscale",
+   "date": "2026-12-20",
+   "posted_at": "2026-12-20T19:43:24.000Z",
+   "source_type": "article",
+   "source_url": "https://grok.com/product/bot/changelog",
+   "source_id": "x-2134736446410064000",
+   "author": "ericzakariasson",
+   "topic": "Grok Bot",
+   "subcategory": "Connectors & apps",
+   "title": "Tailscale key expiry warning",
+   "tip": "When your Tailscale key is close to expiring, your Bot warns you and offers to reconnect.",
+   "tags": [
+    "Tailscale",
+    "changelog"
+   ],
+   "added_at": "2026-12-21T05:10:41-07:00",
+   "edition": "2026-12-21"
+  },
+  {
+   "id": "url-grok-bot-changelog-fixes",
+   "date": "2026-12-20",
+   "posted_at": "2026-12-20T19:43:24.000Z",
+   "source_type": "article",
+   "source_url": "https://grok.com/product/bot/changelog",
+   "source_id": "x-2134736446410064000",
+   "author": "ericzakariasson",
+   "topic": "Grok Bot",
+   "subcategory": "Releases & features",
+   "title": "Other 1.14.0 fixes",
+   "tip": "Other 1.14.0 fixes: files you attach send even on networks that block the app's usual upload; pressing Esc once closes the details sidebar, even while you are typing in the message box; flight searches in another currency also show fares priced in US dollars, labeled by currency.",
+   "tags": [
+    "1.14.0",
+    "changelog"
+   ],
+   "added_at": "2026-12-21T05:10:41-07:00",
+   "edition": "2026-12-21"
+  },
+  {
+   "id": "x-2134762125180772653-partner",
+   "date": "2026-12-20",
+   "posted_at": "2026-12-20T21:25:27.000Z",
+   "source_type": "video",
+   "source_url": "https://x.com/dexhorthy/status/2134762125180772653",
+   "source_id": "x-2134762125180772653",
+   "author": "dexhorthy",
+   "topic": "Software factories",
+   "subcategory": "Concepts & adoption",
+   "title": "Set up a \"personal partner\" Droid session",
+   "tip": "If you're trying Factory for the first time, start a new session or workstream and prompt it: \"you are gonna use your FACTORY_API_KEY to help me configure and integrate with the factory platform, setting up environments, connectors, service accounts, etc - you should use docs and the openAPI spec to help\". Then ask it how to do things in Droid, like configure an org-wide plugin or \"bake a new computer for me with $SETUP_STEPS\".",
+   "video_timestamp": "0:26",
+   "tags": [
+    "Factory",
+    "Droid",
+    "FACTORY_API_KEY"
+   ],
+   "added_at": "2026-12-21T05:10:41-07:00",
+   "edition": "2026-12-21"
+  },
+  {
+   "id": "x-2134762125180772653-env",
+   "date": "2026-12-20",
+   "posted_at": "2026-12-20T21:25:27.000Z",
+   "source_type": "video",
+   "source_url": "https://x.com/dexhorthy/status/2134762125180772653",
+   "source_id": "x-2134762125180772653",
+   "author": "dexhorthy",
+   "topic": "Software factories",
+   "subcategory": "Concepts & adoption",
+   "title": "Run it in a cloud environment to get the API key",
+   "tip": "Run that session in an on-demand cloud sandbox (an \"environment\" in Droid, e.g. droid-environment) so it automatically gets a FACTORY_API_KEY; you can also run it locally and put a key on your machine for it to use.",
+   "video_timestamp": "0:26",
+   "tags": [
+    "Factory",
+    "environments"
+   ],
+   "added_at": "2026-12-21T05:10:41-07:00",
+   "edition": "2026-12-21"
+  },
+  {
+   "id": "x-2134762125180772653-review",
+   "date": "2026-12-20",
+   "posted_at": "2026-12-20T21:25:27.000Z",
+   "source_type": "video",
+   "source_url": "https://x.com/dexhorthy/status/2134762125180772653",
+   "source_id": "x-2134762125180772653",
+   "author": "dexhorthy",
+   "topic": "Software factories",
+   "subcategory": "Measurement & improvement",
+   "title": "Have the partner session review your Droid usage",
+   "tip": "Once you're rolling, ask that same session: \"create an automation that runs every [day|week] that reviews my usage of droid, where things get stuck waiting, what the bottlenecks are, and suggests new droid features or how to better leverage the platform\".",
+   "tags": [
+    "Factory",
+    "automation",
+    "usage review"
+   ],
+   "added_at": "2026-12-21T05:10:41-07:00",
+   "edition": "2026-12-21"
   }
  ],
  "sources": [
@@ -18288,6 +18473,41 @@
    "summary": "5-second promotional animation announcing Skydive in the ChatGPT desktop app for Windows (shared by @ajambrosino), plus up to 1 free hour/week through Jan 2 for Plus and Business Standard users on Windows and Mac.",
    "added_at": "2026-12-19T05:11:20-07:00",
    "edition": "2026-12-19"
+  },
+  {
+   "id": "x-2134680206749352047",
+   "type": "post",
+   "title": "Tell your agent to \"shift left\" when you correct it",
+   "author": "poteto",
+   "url": "https://x.com/poteto/status/2134680206749352047",
+   "date": "2026-12-20",
+   "added_at": "2026-12-21T05:10:41-07:00",
+   "edition": "2026-12-21"
+  },
+  {
+   "id": "x-2134736446410064000",
+   "type": "post",
+   "title": "Grok Bot 1.14.0: Point and Chat stays on top, inline app connecting, Erase computer",
+   "author": "ericzakariasson",
+   "url": "https://x.com/ericzakariasson/status/2134736446410064000",
+   "date": "2026-12-20",
+   "summary": "Grok Bot 1.14.0 rollout, with the Dec 20 changelog entries it links: Point and Chat stays on top, connecting apps from the @ menu, Erase computer, a Tailscale key expiry warning, and fixes for attachments, the Esc key and flight currencies.",
+   "added_at": "2026-12-21T05:10:41-07:00",
+   "edition": "2026-12-21"
+  },
+  {
+   "id": "x-2134762125180772653",
+   "type": "video",
+   "title": "A \"personal partner\" Droid session to set up Factory",
+   "author": "dexhorthy",
+   "url": "https://x.com/dexhorthy/status/2134762125180772653",
+   "date": "2026-12-20",
+   "duration_s": 110,
+   "summary_status": "done",
+   "has_local_copy": true,
+   "summary": "110-second demo: start a Factory cloud session on the default droid-environment and give it a prompt telling it to use its FACTORY_API_KEY, the docs and the OpenAPI spec to help configure the platform. Dex calls this session his \"meta-droid\" or \"personal partner\" and comes back to it with questions like \"this thing is broken in this way, what can I do about it\". The post adds a follow-up prompt that turns the session into a recurring usage review.",
+   "added_at": "2026-12-21T05:10:41-07:00",
+   "edition": "2026-12-21"
   }
  ],
  "schema_version": 2
