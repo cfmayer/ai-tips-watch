@@ -5,8 +5,151 @@
   <link rel="self" type="application/atom+xml" href="https://cfmayer.github.io/ai-tips-watch/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/"/>
   <id>https://cfmayer.github.io/ai-tips-watch/</id>
-  <updated>2026-12-21T05:10:41-07:00</updated>
+  <updated>2026-12-22T05:10:40-07:00</updated>
   <author><name>Grok Bot Tips Watch</name></author>
+  <entry>
+    <title>Testing &amp; verification › Property-based, fuzzing &amp; formal: Bombadil a11y fuzzing package: 80–150x faster than axe-core</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2135288548500689156"/>
+    <link rel="related" href="https://x.com/owickstrom/status/2135288548500689156"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2135288548500689156</id>
+    <published>2026-12-22T08:17:16.000Z</published>
+    <updated>2026-12-22T05:10:40-07:00</updated>
+    <author><name>@owickstrom</name></author>
+    <category term="edition-2026-12-22"/>
+    <summary>• Fuzz accessibility conformance on every UI state with Bombadil: Import only the accessibility rules you care about into a Bombadil fuzzer to check every reachable state for conformance; the upcoming npm package runs 80–150x faster than axe-core, fixes ~250 spec/Chrome inconsistencies, and is validated with Hegel property-based testing. (Source: https://x.com/owickstrom/status/2135288548500689156)</summary>
+  </entry>
+  <entry>
+    <title>Models &amp; evaluation › Model releases: Opus 5.6 gets Bun AoT good enough to ship</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2135228446209110156"/>
+    <link rel="related" href="https://x.com/ccheever/status/2135228446209110156"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2135228446209110156</id>
+    <published>2026-12-22T04:18:26.000Z</published>
+    <updated>2026-12-22T05:10:40-07:00</updated>
+    <author><name>@ccheever</name></author>
+    <category term="edition-2026-12-22"/>
+    <summary>• Opus 5.6 crossed the threshold on hard compiler work like Bun AoT: Claude Opus 5.6 was the first model to get Bun&#x27;s AoT compiler good enough to ship without bloated binaries, worse-than-JIT performance, or excessive compile times. (Source: https://x.com/ccheever/status/2135228446209110156)</summary>
+  </entry>
+  <entry>
+    <title>Testing &amp; verification › Runtime &amp; end-to-end checks: Voiceover narration for computer-use verification videos</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2135217393559589080"/>
+    <link rel="related" href="https://x.com/zachlloydtweets/status/2135217393559589080"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2135217393559589080</id>
+    <published>2026-12-22T03:34:31.000Z</published>
+    <updated>2026-12-22T05:10:40-07:00</updated>
+    <author><name>@zachlloydtweets</name></author>
+    <category term="edition-2026-12-22"/>
+    <summary>57-second Warp demo showing a computer-use agent verifying a Christmas theme across views and page reloads with synthesized voiceover narration explaining each step.
+• 0:00 Add voiceover narration to computer-use verification videos: Adding synthesized voiceover narration to computer-use agent recordings makes end-to-end UI verification clips (checking themes, navigation views, and reload persistence) much easier to review asynchronously. (Source: https://x.com/zachlloydtweets/status/2135217393559589080)</summary>
+  </entry>
+  <entry>
+    <title>Grok Bot › Releases &amp; features: Mac, Windows, and Linux Cloud Agents in the Grok Build CLI</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2135149078455722166"/>
+    <link rel="related" href="https://x.com/aninibread/status/2135149078455722166"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2135149078455722166</id>
+    <published>2026-12-21T23:03:04.000Z</published>
+    <updated>2026-12-22T05:10:40-07:00</updated>
+    <author><name>@aninibread</name></author>
+    <category term="edition-2026-12-22"/>
+    <summary>27-second demo shared by @aninibread (quoting @build) showing `&amp;` prompts to launch cloud agents from the terminal, `/project` for parallel agent teams, and a unified sidebar switching between projects and sessions.
+• 0:00 Prefix prompts with `&amp;` in Grok Build CLI for Mac, Windows, or Linux cloud agents: In the Grok Build CLI, start a prompt with `&amp;` (for example `&amp; fix the flaky test`) to kick off a cloud agent on a macOS, Windows, or Linux VM right from your terminal; agents keep working even if you close the terminal.
+• 0:09 Use `/project` in Grok Build CLI to run parallel agent teams in one sidebar: Type `/project` in the Grok Build CLI to run a team of cloud agents in parallel, then switch between active projects and Today/Yesterday sessions from the terminal sidebar. (Source: https://x.com/aninibread/status/2135149078455722166)</summary>
+  </entry>
+  <entry>
+    <title>Models &amp; evaluation › Model picks: Claude Opus 5.6 and Sonnet 5.6: why Sonnet is the new Haiku</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2135134970553528709"/>
+    <link rel="related" href="https://x.com/swyx/status/2135134970553528709"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2135134970553528709</id>
+    <published>2026-12-21T22:07:00.000Z</published>
+    <updated>2026-12-22T05:10:40-07:00</updated>
+    <author><name>@swyx</name></author>
+    <category term="edition-2026-12-22"/>
+    <summary>• Default to Claude Opus 5.6; treat Sonnet 5.6 as the new Haiku: With Claude Opus 5.6 and Sonnet 5.6 out, Sonnet 5.6 sits well below trend and is Pareto-dominated within Opus&#x27;s cost range; use Sonnet only for low-intelligence tasks in the under-$1-per-task range and reach for Opus 5.6 otherwise. (Source: https://x.com/swyx/status/2135134970553528709)</summary>
+  </entry>
+  <entry>
+    <title>Mobile &amp; app building › Builds &amp; distribution: Building an Expo app with Mac support in Grok Build</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2135091745444741307"/>
+    <link rel="related" href="https://x.com/Baconbrix/status/2135091745444741307"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2135091745444741307</id>
+    <published>2026-12-21T19:15:14.000Z</published>
+    <updated>2026-12-22T05:10:40-07:00</updated>
+    <author><name>@Baconbrix</name></author>
+    <category term="edition-2026-12-22"/>
+    <summary>• Use Grok Build&#x27;s new Mac support to build Expo apps: With macOS support in @build, you can build and port Expo apps on Mac cloud agents (example repo: github.com/EvanBacon/geist-mono-highlight-expo). (Source: https://x.com/Baconbrix/status/2135091745444741307)</summary>
+  </entry>
+  <entry>
+    <title>Workflows › Planning &amp; process: When to use AI instead of your brain</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2135072814604435579"/>
+    <link rel="related" href="https://x.com/dexhorthy/status/2135072814604435579"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2135072814604435579</id>
+    <published>2026-12-21T18:00:01.000Z</published>
+    <updated>2026-12-22T05:10:40-07:00</updated>
+    <author><name>@dexhorthy</name></author>
+    <category term="edition-2026-12-22"/>
+    <summary>61-second clip with @vaibcode arguing that taste, bigger ambition, and saving human brainpower for iteration loops—rather than upfront manual crafting—separates expert AI users from generic output.
+• 0:42 Apply your brain during iteration loops, not upfront manual crafting: Because everyone has the same models, generic prompts produce the same generic output; let the model spin up initial ideas and drafts first, then apply your taste, judgment, and bigger ambition during the iteration and refinement loops instead of burning effort crafting everything upfront. (Source: https://x.com/dexhorthy/status/2135072814604435579)</summary>
+  </entry>
+  <entry>
+    <title>Workflows › Delegation &amp; agent teams: The Orchestration Tax: cutting agent costs 75% with evals and a single context window</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2135058470005006754"/>
+    <link rel="related" href="https://x.com/zachlloydtweets/status/2135058470005006754"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2135058470005006754</id>
+    <published>2026-12-21T17:03:01.000Z</published>
+    <updated>2026-12-22T05:10:40-07:00</updated>
+    <author><name>@zachlloydtweets</name></author>
+    <category term="edition-2026-12-22"/>
+    <summary>64-second walkthrough by @BHolmesDev (quoted by @zachlloydtweets) comparing Solo, Foreman + worker, and Multi-agent setups: consolidating triage, spec, implementation, security check, and review into one shared sandbox cut costs 75% while keeping a separate real-time foreman sandbox.
+• 0:17 Avoid the orchestration tax: share one context window for core coding stages: Evals showed that assigning separate agents and models to every stage (triage, spec, implementation, security check, review) doubled or tripled token spend (over $11 vs ~$4 on hard tasks) with little gain; consolidating core work and code review into a single context window and sandbox cut costs 75% while keeping code quality high.
+• 0:50 Keep multi-agent only for a real-time foreman and lightweight research: Separate a coordinating &quot;foreman&quot; agent into its own sandbox so status questions get answered in seconds without interrupting the background worker, and optionally delegate codebase research to a lightweight model in a separate context window (trading some latency for lower token cost and higher quality). (Source: https://x.com/zachlloydtweets/status/2135058470005006754)</summary>
+  </entry>
+  <entry>
+    <title>Software factories › Measurement &amp; improvement: Expanding coding agents to the product lifecycle needs value metrics beyond PRs shipped</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2135057727177228539"/>
+    <link rel="related" href="https://x.com/zachlloydtweets/status/2135057727177228539"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2135057727177228539</id>
+    <published>2026-12-21T17:00:04.000Z</published>
+    <updated>2026-12-22T05:10:40-07:00</updated>
+    <author><name>@zachlloydtweets</name></author>
+    <category term="edition-2026-12-22"/>
+    <summary>• Give autonomous product agents value metrics beyond &quot;PRs shipped&quot;: Expanding coding agents into suggesting, defining, and testing features from customer signals depends on reliable outcome metrics that measure whether shipped code actually solved customer problems, paired with human taste and user empathy rather than optimizing for PR count. (Source: https://x.com/zachlloydtweets/status/2135057727177228539)</summary>
+  </entry>
+  <entry>
+    <title>Software factories › Concepts &amp; adoption: An application in Lisp you grow by talking to it (Jiti)</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-url-ghuntley-lisp"/>
+    <link rel="related" href="https://ghuntley.com/lisp/"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-url-ghuntley-lisp</id>
+    <published>2026-12-21T15:31:12.000Z</published>
+    <updated>2026-12-22T05:10:40-07:00</updated>
+    <author><name>@GeoffreyHuntley</name></author>
+    <category term="edition-2026-12-22"/>
+    <summary>Essay and open-source Common Lisp kernel (ghuntley/jiti) showing how to grow a running application live through LLM conversation using separate develop_form and execute_form tools with persistent revisions and no compile/CI loop.
+• Grow the product inside the running product instead of only automating CI/CD: Treat a software factory as an embedded substrate where anyone on the team can extend a running application live through conversation, avoiding costly external compile-and-deploy loops.
+• Split `develop_form` and `execute_form` when letting an LLM extend a live runtime: In Jiti (github.com/ghuntley/jiti), separate agent tools into `develop_form` (add, redefine, or remove Lisp functions) and `execute_form` (call or compose existing functions) over a transactional evaluator; once accepted, functions execute natively without another LLM call and build a reusable vocabulary. (Source: https://ghuntley.com/lisp/)</summary>
+  </entry>
+  <entry>
+    <title>Grok Bot › Connectors &amp; apps: Robinhood connector on Grok Bot: research, routines, and trading from X</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2135034698304995699"/>
+    <link rel="related" href="https://x.com/Baconbrix/status/2135034698304995699"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2135034698304995699</id>
+    <published>2026-12-21T15:28:33.000Z</published>
+    <updated>2026-12-22T05:10:40-07:00</updated>
+    <author><name>@Baconbrix</name></author>
+    <category term="edition-2026-12-22"/>
+    <summary>41-second demo shared by @Baconbrix (quoting @RobinhoodApp) showing the Robinhood connector on Grok Bot: a TradeBot agent checks buying power, schedules a weekday 6:30 AM MST X news-scan routine, and places market buy orders directly in the Robinhood app.
+• 0:00 Connect Robinhood to Grok Bot and trade from X: The Robinhood connector is now on Grok Bot (rbnhd.co/GrokPlugin), letting you set up an agent to check buying power, research trends on X, place orders, and trade right from X by tagging @bot.
+• 0:06 Pair the Robinhood connector with a morning monitoring routine: Ask a Robinhood-connected Grok Bot agent to schedule a daily pre-market X scan routine (e.g., weekday mornings at 6:30 AM MST) that monitors news sentiment, rebalances positions, and posts a brief. (Source: https://x.com/Baconbrix/status/2135034698304995699)</summary>
+  </entry>
+  <entry>
+    <title>Grok Bot › Releases &amp; features: Grok Bot builds itself a 3D-printed smart lamp body</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2135030531222093850"/>
+    <link rel="related" href="https://x.com/Baconbrix/status/2135030531222093850"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2135030531222093850</id>
+    <published>2026-12-21T15:12:00.000Z</published>
+    <updated>2026-12-22T05:10:40-07:00</updated>
+    <author><name>@Baconbrix</name></author>
+    <category term="edition-2026-12-22"/>
+    <summary>13-second demo of a 3D-printed articulated robotic desk lamp that tracks the camera after Grok Bot modeled it in CAD, printed the parts, ordered the electronics, and guided assembly.
+• 0:00 Have Grok Bot model CAD, order parts, and guide hardware assembly: Grok Bot can handle end-to-end physical hardware projects: model a design in CAD, prepare 3D-printable parts, purchase the electronics, walk you through assembly, and connect to the finished device (shown with a camera-tracking robotic smart lamp). (Source: https://x.com/Baconbrix/status/2135030531222093850)</summary>
+  </entry>
   <entry>
     <title>Software factories › Concepts &amp; adoption: A &quot;personal partner&quot; Droid session to set up Factory</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2134762125180772653"/>
@@ -637,156 +780,5 @@
 • 1.11.3: connect OneNote: Connect OneNote so a bot can read and write your notebooks, sections and pages. When the bot&#x27;s computer hits a sign-in page for a site with a saved login, it now fills it in and keeps going, and uses a connected connector instead of handing you the computer.
 • 1.11.3: meeting chat commands: Bots in the same meeting share one tile, and the meeting chat answers /bot list, /bot help and /bot kick.
 • 1.11.3: personal bots keep their own skills: A personal bot can learn and keep its own skills without a team; they show in the Library. Its main chat can also use recent messages from its chats in connected apps such as Notion. (Source: https://x.com/ericzakariasson/status/2132692911766856104)</summary>
-  </entry>
-  <entry>
-    <title>Prompting › Prompt templates: Prompt: reinvent your repo&#x27;s SDLC for coding agents</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2132605256504955043"/>
-    <link rel="related" href="https://x.com/ericzakariasson/status/2132605256504955043"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2132605256504955043</id>
-    <published>2026-12-14T22:34:49.000Z</published>
-    <updated>2026-12-15T05:08:27-07:00</updated>
-    <author><name>@ericzakariasson</name></author>
-    <category term="edition-2026-12-15"/>
-    <summary>A long paste-in prompt that has an agent audit a repo (codebase as memory, self-verification, formal-verification targets, rule ablation, one feedback loop) and then follow execution rules. It accompanies @build&#x27;s guide &quot;Reinventing the SDLC around superintelligence&quot; (grok.com/news/reinvent-the-sdlc-around-superintelligence).
-• SDLC-reinvention prompt: the inverted pyramid of constraints: Paste the prompt to have an agent audit your repo for agent-driven development. Its core rule: push recurring guidance as high as possible — 1) architecture and APIs, 2) types, linters and CI gates, 3) agent rules and skills (advisory, rots quickly), 4) human review comments (never leave a recurring correction there). Optional inputs: recent agent mistakes, high-churn areas, and a mode (audit-only, audit + plan, or audit + quick wins).
-• Hunt viral suppressions before agents copy them: Search for eslint-disable, @ts-ignore, @ts-expect-error, #[allow(...)], # noqa and type-ignore comments: agents copy them and spread the pattern. When you add a lint, clean up every existing violation and enforce it in CI instead of leaving suppressions behind.
-• Fix the example the agent copied: For a recent agent mistake (or revert/fixup commit), read the neighboring files the agent would have read and find the existing pattern or API that led it astray. Fix that root example before adding any new instruction.
-• Give agents hands and eyes: Find where agents are a &quot;brain in a vat&quot; (can edit and guess but can&#x27;t run the software and observe the result). Pick one high-churn feature and give agents a small driving CLI plus a feature/entry-point map to run the app, reach the feature and capture evidence suited to the domain (video/screenshots and perf traces for UI, golden fixtures for pipelines, telemetry queries for services).
-• Ablate your agent rules: Audit AGENTS.md, CLAUDE.md, .cursor/rules and skills for stale, contradictory or already-enforced rules. For 1–3 costly or doubtful rules, run representative tasks with and without each rule and delete the ones that don&#x27;t measurably help.
-• State the evidence before the fix: Before modifying code, have the agent state the exact artifact that will prove the change worked, then produce it. Cold-start test any new CLI, script or feature map to confirm it hits the changed behavior, and ship in small reviewable slices. (Source: https://x.com/ericzakariasson/status/2132605256504955043)</summary>
-  </entry>
-  <entry>
-    <title>Grok Bot › Connectors &amp; apps: Ask for custom MCP servers to replace single-purpose apps</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2132585206523822562"/>
-    <link rel="related" href="https://x.com/Baconbrix/status/2132585206523822562"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2132585206523822562</id>
-    <published>2026-12-14T21:15:09.000Z</published>
-    <updated>2026-12-15T05:08:27-07:00</updated>
-    <author><name>@Baconbrix</name></author>
-    <category term="edition-2026-12-15"/>
-    <summary>• Ask for custom MCP servers to replace single-purpose apps: Grok Bot can now deploy things itself, so you can ask it for custom MCP servers that add your own tools to the chat. Baconbrix replaced his smart-home and apartment-delivery apps this way; they now show up right in the chat. (Source: https://x.com/Baconbrix/status/2132585206523822562)</summary>
-  </entry>
-  <entry>
-    <title>Grok Bot › Releases &amp; features: Grok Bot can now build and deploy apps</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2132582066567123369"/>
-    <link rel="related" href="https://x.com/bot/status/2132582066567123369"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2132582066567123369</id>
-    <published>2026-12-14T21:02:40.000Z</published>
-    <updated>2026-12-15T05:08:27-07:00</updated>
-    <author><name>@bot</name></author>
-    <category term="edition-2026-12-15"/>
-    <summary>23-second @bot promo, shared by poteto (&quot;build apps with bot!&quot;) and Baconbrix: apps with hosting, a database and user sign-in built in. A chat request becomes an app preview card with a Publish button, then a shareable app.
-• 0:00 Ask for an app in plain words: Type a request like &quot;Build a synthesizer app&quot; and the bot builds it, then replies with an app preview card and a Publish button when it&#x27;s ready.
-• 0:12 Share a built app with teammates or the world: A published app opens full-screen with a Share button; share it with teammates or publicly. Other example asks shown: &quot;Make an app for ARR tracking&quot; and &quot;Help me furnish my living room&quot;. (Source: https://x.com/bot/status/2132582066567123369)</summary>
-  </entry>
-  <entry>
-    <title>Grok Bot › Releases &amp; features: Grok Bot 1.11.2: say yes to approve, email attachments, repos</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2132569761397735582"/>
-    <link rel="related" href="https://x.com/ericzakariasson/status/2132569761397735582"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2132569761397735582</id>
-    <published>2026-12-14T20:13:47.000Z</published>
-    <updated>2026-12-15T05:08:27-07:00</updated>
-    <author><name>@ericzakariasson</name></author>
-    <category term="edition-2026-12-15"/>
-    <summary>Release post plus grok.com/product/bot/changelog details.
-• 1.11.2: reply &quot;yes&quot; to approve a card: Saying yes in chat approves a single open approval card, the same as tapping Yes or Pay.
-• 1.11.2: Outlook and Greenhouse attachments: The bot can download attachments from your Outlook email and from Greenhouse.
-• 1.11.2: connect a repo mid-task: When a task needs a code repository, the bot asks you to connect it and picks the task back up once you do.
-• 1.11.2: voice chat can see your screen: During a voice chat, the voice can see a screen you pick and talk about it.
-• 1.11.2: team reactions, cross-team bots, invite links: Teammates can react to messages in their chat with a Team Bot and in its task threads, and the bot wakes for the reaction. A bot can find and message bots on other teams you&#x27;re allowed to use. Team admins can turn off invite links so only email invites work. (Source: https://x.com/ericzakariasson/status/2132569761397735582)</summary>
-  </entry>
-  <entry>
-    <title>Grok Bot › Connectors &amp; apps: Connectors are shared with Grok chat</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2132536914884616245"/>
-    <link rel="related" href="https://x.com/Baconbrix/status/2132536914884616245"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2132536914884616245</id>
-    <published>2026-12-14T18:03:15.000Z</published>
-    <updated>2026-12-15T05:08:27-07:00</updated>
-    <author><name>@Baconbrix</name></author>
-    <category term="edition-2026-12-15"/>
-    <summary>• Connectors are shared with Grok chat: Connectors are shared across the bot and Grok chat, and most are added and configured by asking in the chat transcript for now. (Source: https://x.com/Baconbrix/status/2132536914884616245)</summary>
-  </entry>
-  <entry>
-    <title>Grok Bot › Releases &amp; features: Turn off bot launching in Grok chat</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2132536699226030553"/>
-    <link rel="related" href="https://x.com/Baconbrix/status/2132536699226030553"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2132536699226030553</id>
-    <published>2026-12-14T18:02:24.000Z</published>
-    <updated>2026-12-15T05:08:27-07:00</updated>
-    <author><name>@Baconbrix</name></author>
-    <category term="edition-2026-12-15"/>
-    <summary>• Turn off bot launching in Grok chat: The Grok chat app has a setting to disable launching the bot. The bot harness can also handle a new question on every other message without getting distracted. (Source: https://x.com/Baconbrix/status/2132536699226030553)</summary>
-  </entry>
-  <entry>
-    <title>Code quality › Anti-patterns &amp; fixes: Ban tautological unit tests</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2132536126040858784"/>
-    <link rel="related" href="https://x.com/Baconbrix/status/2132536126040858784"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2132536126040858784</id>
-    <published>2026-12-14T18:00:07.000Z</published>
-    <updated>2026-12-15T05:08:27-07:00</updated>
-    <author><name>@Baconbrix</name></author>
-    <category term="edition-2026-12-15"/>
-    <summary>• Ban tautological unit tests: Add the agent guidance &quot;Ban all tautological unit tests&quot;: agents love small tests where everything is mocked and the outcome can never change. Prefer a system that&#x27;s fast to fix over a slow one that rarely breaks because it&#x27;s too slow to change. (Source: https://x.com/Baconbrix/status/2132536126040858784)</summary>
-  </entry>
-  <entry>
-    <title>Grok Bot › Teams &amp; delegation: Invite a bot to Slack for complex work</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2132535186164511112"/>
-    <link rel="related" href="https://x.com/Baconbrix/status/2132535186164511112"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2132535186164511112</id>
-    <published>2026-12-14T17:56:23.000Z</published>
-    <updated>2026-12-15T05:08:27-07:00</updated>
-    <author><name>@Baconbrix</name></author>
-    <category term="edition-2026-12-15"/>
-    <summary>• Invite a bot to Slack for complex work: Try inviting a @bot to Slack — Baconbrix says that&#x27;s primarily how they use bots for complex work at SpaceX. (Source: https://x.com/Baconbrix/status/2132535186164511112)</summary>
-  </entry>
-  <entry>
-    <title>Agent skills &amp; setup › Harnesses &amp; tools: Prompt: improve your agent harness&#x27;s token efficiency</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2102853511637774551"/>
-    <link rel="related" href="https://x.com/ericzakariasson/status/2102853511637774551"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2102853511637774551</id>
-    <published>2026-09-23T20:12:00.000Z</published>
-    <updated>2026-12-15T05:08:27-07:00</updated>
-    <author><name>@ericzakariasson</name></author>
-    <category term="edition-2026-12-15"/>
-    <summary>Eric&#x27;s September prompt built on Cursor&#x27;s harness lessons, reshared on Dec 15 as &quot;also a banger&quot; (x.com/ericzakariasson/status/2132630307631460475). Figures in it come from one team&#x27;s production agent; one round of changes cut overall token cost about 7%.
-• Harness token-efficiency prompt: measure cost per task: Eric&#x27;s prompt for improving an agent harness targets price-weighted token cost per completed task with no drop in quality. Measure per task, not per request (a change that shrinks requests but adds turns can cost more), and weight output, uncached input and cached input by their prices.
-• Don&#x27;t tell the model to save tokens: Change what the harness sends, not how hard the model tries: a harness that told its model to avoid wasting tokens found it grew reluctant to take on ambitious tasks and sometimes quit.
-• Definitions, not commands, in system prompts: Replace &quot;DO NOT&quot; / &quot;You must&quot; lists with plain descriptions of what each tool does; one team cut about two-thirds of its system prompt this way. Turn reminders into constraints (&quot;No TODOs, no partial implementations&quot;) and vague quantities into ranges (&quot;generate 20–100 tasks&quot;).
-• Offload rarely used tool schemas: Keep high-frequency tools (read, search, edit, shell) in static context and leave only a name or pointer for the rest, discoverable on demand. Doing this for MCP tools — names in context, full schemas in one folder per server searchable with grep or jq — cut total tokens 46.9% in sessions that used them.
-• Order requests for the longest cacheable prefix: Lay out requests as tool definitions → system instructions → [breakpoint] → setup message (skills, subagents, rules, environment) → [breakpoint] → conversation, and keep the prefix byte-identical across turns; move per-user or per-request values after the cache boundary. (Source: https://x.com/ericzakariasson/status/2102853511637774551)</summary>
-  </entry>
-  <entry>
-    <title>Prompting › Steering &amp; context: Beware the curse of knowledge</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2132373899623178489"/>
-    <link rel="related" href="https://x.com/poteto/status/2132373899623178489"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2132373899623178489</id>
-    <published>2026-12-14T07:15:29.000Z</published>
-    <updated>2026-12-14T05:09:04-07:00</updated>
-    <author><name>@poteto</name></author>
-    <category term="edition-2026-12-14"/>
-    <summary>• Beware the curse of knowledge: Experienced engineers can prompt too specifically and box the model in. Leave room for the agent to find its own approach instead of dictating every step. (Source: https://x.com/poteto/status/2132373899623178489)</summary>
-  </entry>
-  <entry>
-    <title>Prompting › Steering &amp; context: Learn more words</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2132279637657235527"/>
-    <link rel="related" href="https://x.com/poteto/status/2132279637657235527"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2132279637657235527</id>
-    <published>2026-12-14T07:07:24.000Z</published>
-    <updated>2026-12-14T05:09:04-07:00</updated>
-    <author><name>@poteto</name></author>
-    <category term="edition-2026-12-14"/>
-    <summary>15-second livestream clip: asked what made prompting easier once learned, the answer is &quot;learn more words&quot; (&quot;read a dictionary?&quot;). poteto&#x27;s follow-up replies explain the point.
-• 0:11 Name the concept, not the symptom: Learn the vocabulary for what you want so you can describe your vision precisely. poteto&#x27;s example: saying &quot;diegetic UI&quot; is clearer than &quot;I don&#x27;t like this UI, there&#x27;s too much stuff on the screen&quot;. (Source: https://x.com/poteto/status/2132279637657235527)</summary>
-  </entry>
-  <entry>
-    <title>Workflows › Planning &amp; process: Have agents teach you the missing prerequisites</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2132284194713960710"/>
-    <link rel="related" href="https://x.com/poteto/status/2132284194713960710"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2132284194713960710</id>
-    <published>2026-12-14T01:19:02.000Z</published>
-    <updated>2026-12-14T05:09:04-07:00</updated>
-    <author><name>@poteto</name></author>
-    <category term="edition-2026-12-14"/>
-    <summary>• Have agents teach you the missing prerequisites: Use agents to teach you any subject in whatever way your brain learns best, starting from the prerequisites you don&#x27;t have yet. poteto links lelouch.dev&#x27;s &quot;You are NOT dumb, you just lack the prerequisites&quot;. (Source: https://x.com/poteto/status/2132284194713960710)</summary>
   </entry>
 </feed>

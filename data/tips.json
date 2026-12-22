@@ -6,7 +6,7 @@
   "scope_short": "Grok Bot, Cursor, agent skills, prompting and AI coding workflows",
   "scope_about": "Grok Bot and other AI tools (coding agents, Cursor, Claude Code, Codex, agent skills, prompting and workflows)"
  },
- "last_run": "2026-12-21T05:10:41-07:00",
+ "last_run": "2026-12-22T05:10:40-07:00",
  "window": {
   "start": "2026-11-12",
   "end": "2026-11-19"
@@ -291,6 +291,14 @@
    "window": "2026-12-20T12:03Z/2026-12-21T12:05Z",
    "tips_added": 9,
    "sources_added": 3,
+   "source_summaries_updated": 0
+  },
+  {
+   "at": "2026-12-22T05:10:40-07:00",
+   "edition": "2026-12-22",
+   "window": "2026-12-21T12:05Z/2026-12-22T12:05Z",
+   "tips_added": 16,
+   "sources_added": 12,
    "source_summaries_updated": 0
   }
  ],
@@ -14522,6 +14530,347 @@
    ],
    "added_at": "2026-12-21T05:10:41-07:00",
    "edition": "2026-12-21"
+  },
+  {
+   "id": "x-2135034698304995699-robinhood",
+   "date": "2026-12-21",
+   "posted_at": "2026-12-21T15:28:33.000Z",
+   "source_type": "video",
+   "source_url": "https://x.com/Baconbrix/status/2135034698304995699",
+   "source_id": "x-2135034698304995699",
+   "author": "Baconbrix",
+   "credit": "Quoting @RobinhoodApp",
+   "topic": "Grok Bot",
+   "subcategory": "Connectors & apps",
+   "title": "Connect Robinhood to Grok Bot and trade from X",
+   "tip": "The Robinhood connector is now on Grok Bot (rbnhd.co/GrokPlugin), letting you set up an agent to check buying power, research trends on X, place orders, and trade right from X by tagging @bot.",
+   "video_timestamp": "0:00",
+   "tags": [
+    "Grok Bot",
+    "Robinhood",
+    "connectors"
+   ],
+   "added_at": "2026-12-22T05:10:40-07:00",
+   "edition": "2026-12-22"
+  },
+  {
+   "id": "x-2135034698304995699-routine",
+   "date": "2026-12-21",
+   "posted_at": "2026-12-21T15:28:33.000Z",
+   "source_type": "video",
+   "source_url": "https://x.com/Baconbrix/status/2135034698304995699",
+   "source_id": "x-2135034698304995699",
+   "author": "Baconbrix",
+   "credit": "Quoting @RobinhoodApp",
+   "topic": "Grok Bot",
+   "subcategory": "Automation & routines",
+   "title": "Pair the Robinhood connector with a morning monitoring routine",
+   "tip": "Ask a Robinhood-connected Grok Bot agent to schedule a daily pre-market X scan routine (e.g., weekday mornings at 6:30 AM MST) that monitors news sentiment, rebalances positions, and posts a brief.",
+   "video_timestamp": "0:06",
+   "tags": [
+    "Grok Bot",
+    "Robinhood",
+    "routines"
+   ],
+   "added_at": "2026-12-22T05:10:40-07:00",
+   "edition": "2026-12-22"
+  },
+  {
+   "id": "x-2135030531222093850-cad",
+   "date": "2026-12-21",
+   "posted_at": "2026-12-21T15:12:00.000Z",
+   "source_type": "video",
+   "source_url": "https://x.com/Baconbrix/status/2135030531222093850",
+   "source_id": "x-2135030531222093850",
+   "author": "Baconbrix",
+   "topic": "Grok Bot",
+   "subcategory": "Releases & features",
+   "title": "Have Grok Bot model CAD, order parts, and guide hardware assembly",
+   "tip": "Grok Bot can handle end-to-end physical hardware projects: model a design in CAD, prepare 3D-printable parts, purchase the electronics, walk you through assembly, and connect to the finished device (shown with a camera-tracking robotic smart lamp).",
+   "video_timestamp": "0:00",
+   "tags": [
+    "Grok Bot",
+    "CAD",
+    "3D printing",
+    "hardware"
+   ],
+   "added_at": "2026-12-22T05:10:40-07:00",
+   "edition": "2026-12-22"
+  },
+  {
+   "id": "x-2135149078455722166-amp",
+   "date": "2026-12-21",
+   "posted_at": "2026-12-21T23:03:04.000Z",
+   "source_type": "video",
+   "source_url": "https://x.com/aninibread/status/2135149078455722166",
+   "source_id": "x-2135149078455722166",
+   "author": "aninibread",
+   "credit": "Quoting @build",
+   "topic": "Grok Bot",
+   "subcategory": "Releases & features",
+   "title": "Prefix prompts with `&` in Grok Build CLI for Mac, Windows, or Linux cloud agents",
+   "tip": "In the Grok Build CLI, start a prompt with `&` (for example `& fix the flaky test`) to kick off a cloud agent on a macOS, Windows, or Linux VM right from your terminal; agents keep working even if you close the terminal.",
+   "video_timestamp": "0:00",
+   "tags": [
+    "Grok Build",
+    "CLI",
+    "cloud agents"
+   ],
+   "added_at": "2026-12-22T05:10:40-07:00",
+   "edition": "2026-12-22"
+  },
+  {
+   "id": "x-2135149078455722166-project",
+   "date": "2026-12-21",
+   "posted_at": "2026-12-21T23:03:04.000Z",
+   "source_type": "video",
+   "source_url": "https://x.com/aninibread/status/2135149078455722166",
+   "source_id": "x-2135149078455722166",
+   "author": "aninibread",
+   "credit": "Quoting @build",
+   "topic": "Grok Bot",
+   "subcategory": "Teams & delegation",
+   "title": "Use `/project` in Grok Build CLI to run parallel agent teams in one sidebar",
+   "tip": "Type `/project` in the Grok Build CLI to run a team of cloud agents in parallel, then switch between active projects and Today/Yesterday sessions from the terminal sidebar.",
+   "video_timestamp": "0:09",
+   "tags": [
+    "Grok Build",
+    "CLI",
+    "parallel agents"
+   ],
+   "added_at": "2026-12-22T05:10:40-07:00",
+   "edition": "2026-12-22"
+  },
+  {
+   "id": "x-2135091745444741307-expo-mac",
+   "date": "2026-12-21",
+   "posted_at": "2026-12-21T19:15:14.000Z",
+   "source_type": "post",
+   "source_url": "https://x.com/Baconbrix/status/2135091745444741307",
+   "source_id": "x-2135091745444741307",
+   "author": "Baconbrix",
+   "topic": "Mobile & app building",
+   "subcategory": "Builds & distribution",
+   "title": "Use Grok Build's new Mac support to build Expo apps",
+   "tip": "With macOS support in @build, you can build and port Expo apps on Mac cloud agents (example repo: github.com/EvanBacon/geist-mono-highlight-expo).",
+   "tags": [
+    "Expo",
+    "Grok Build",
+    "macOS"
+   ],
+   "added_at": "2026-12-22T05:10:40-07:00",
+   "edition": "2026-12-22"
+  },
+  {
+   "id": "x-2135058470005006754-single-ctx",
+   "date": "2026-12-21",
+   "posted_at": "2026-12-21T17:03:01.000Z",
+   "source_type": "video",
+   "source_url": "https://x.com/zachlloydtweets/status/2135058470005006754",
+   "source_id": "x-2135058470005006754",
+   "author": "zachlloydtweets",
+   "credit": "Quoting @BHolmesDev",
+   "topic": "Workflows",
+   "subcategory": "Delegation & agent teams",
+   "title": "Avoid the orchestration tax: share one context window for core coding stages",
+   "tip": "Evals showed that assigning separate agents and models to every stage (triage, spec, implementation, security check, review) doubled or tripled token spend (over $11 vs ~$4 on hard tasks) with little gain; consolidating core work and code review into a single context window and sandbox cut costs 75% while keeping code quality high.",
+   "video_timestamp": "0:17",
+   "tags": [
+    "evals",
+    "multi-agent",
+    "cost",
+    "context window"
+   ],
+   "added_at": "2026-12-22T05:10:40-07:00",
+   "edition": "2026-12-22"
+  },
+  {
+   "id": "x-2135058470005006754-foreman",
+   "date": "2026-12-21",
+   "posted_at": "2026-12-21T17:03:01.000Z",
+   "source_type": "video",
+   "source_url": "https://x.com/zachlloydtweets/status/2135058470005006754",
+   "source_id": "x-2135058470005006754",
+   "author": "zachlloydtweets",
+   "credit": "Quoting @BHolmesDev",
+   "topic": "Workflows",
+   "subcategory": "Delegation & agent teams",
+   "title": "Keep multi-agent only for a real-time foreman and lightweight research",
+   "tip": "Separate a coordinating \"foreman\" agent into its own sandbox so status questions get answered in seconds without interrupting the background worker, and optionally delegate codebase research to a lightweight model in a separate context window (trading some latency for lower token cost and higher quality).",
+   "video_timestamp": "0:50",
+   "tags": [
+    "foreman",
+    "multi-agent",
+    "research"
+   ],
+   "added_at": "2026-12-22T05:10:40-07:00",
+   "edition": "2026-12-22"
+  },
+  {
+   "id": "x-2135057727177228539-metrics",
+   "date": "2026-12-21",
+   "posted_at": "2026-12-21T17:00:04.000Z",
+   "source_type": "post",
+   "source_url": "https://x.com/zachlloydtweets/status/2135057727177228539",
+   "source_id": "x-2135057727177228539",
+   "author": "zachlloydtweets",
+   "topic": "Software factories",
+   "subcategory": "Measurement & improvement",
+   "title": "Give autonomous product agents value metrics beyond \"PRs shipped\"",
+   "tip": "Expanding coding agents into suggesting, defining, and testing features from customer signals depends on reliable outcome metrics that measure whether shipped code actually solved customer problems, paired with human taste and user empathy rather than optimizing for PR count.",
+   "tags": [
+    "metrics",
+    "product lifecycle",
+    "evals"
+   ],
+   "added_at": "2026-12-22T05:10:40-07:00",
+   "edition": "2026-12-22"
+  },
+  {
+   "id": "x-2135072814604435579-brain",
+   "date": "2026-12-21",
+   "posted_at": "2026-12-21T18:00:01.000Z",
+   "source_type": "video",
+   "source_url": "https://x.com/dexhorthy/status/2135072814604435579",
+   "source_id": "x-2135072814604435579",
+   "author": "dexhorthy",
+   "credit": "With @vaibcode",
+   "topic": "Workflows",
+   "subcategory": "Planning & process",
+   "title": "Apply your brain during iteration loops, not upfront manual crafting",
+   "tip": "Because everyone has the same models, generic prompts produce the same generic output; let the model spin up initial ideas and drafts first, then apply your taste, judgment, and bigger ambition during the iteration and refinement loops instead of burning effort crafting everything upfront.",
+   "video_timestamp": "0:42",
+   "tags": [
+    "iteration",
+    "taste",
+    "workflow"
+   ],
+   "added_at": "2026-12-22T05:10:40-07:00",
+   "edition": "2026-12-22"
+  },
+  {
+   "id": "x-2135134970553528709-opus56",
+   "date": "2026-12-21",
+   "posted_at": "2026-12-21T22:07:00.000Z",
+   "source_type": "post",
+   "source_url": "https://x.com/swyx/status/2135134970553528709",
+   "source_id": "x-2135134970553528709",
+   "author": "swyx",
+   "credit": "Quoting @claudeai",
+   "topic": "Models & evaluation",
+   "subcategory": "Model picks",
+   "title": "Default to Claude Opus 5.6; treat Sonnet 5.6 as the new Haiku",
+   "tip": "With Claude Opus 5.6 and Sonnet 5.6 out, Sonnet 5.6 sits well below trend and is Pareto-dominated within Opus's cost range; use Sonnet only for low-intelligence tasks in the under-$1-per-task range and reach for Opus 5.6 otherwise.",
+   "tags": [
+    "Claude",
+    "Opus 5.6",
+    "Sonnet 5.6"
+   ],
+   "added_at": "2026-12-22T05:10:40-07:00",
+   "edition": "2026-12-22"
+  },
+  {
+   "id": "x-2135228446209110156-bun-aot",
+   "date": "2026-12-22",
+   "posted_at": "2026-12-22T04:18:26.000Z",
+   "source_type": "post",
+   "source_url": "https://x.com/ccheever/status/2135228446209110156",
+   "source_id": "x-2135228446209110156",
+   "author": "ccheever",
+   "credit": "Quoting @jarredsumner",
+   "topic": "Models & evaluation",
+   "subcategory": "Model releases",
+   "title": "Opus 5.6 crossed the threshold on hard compiler work like Bun AoT",
+   "tip": "Claude Opus 5.6 was the first model to get Bun's AoT compiler good enough to ship without bloated binaries, worse-than-JIT performance, or excessive compile times.",
+   "tags": [
+    "Claude",
+    "Opus 5.6",
+    "Bun"
+   ],
+   "added_at": "2026-12-22T05:10:40-07:00",
+   "edition": "2026-12-22"
+  },
+  {
+   "id": "x-2135288548500689156-bombadil-a11y",
+   "date": "2026-12-22",
+   "posted_at": "2026-12-22T08:17:16.000Z",
+   "source_type": "post",
+   "source_url": "https://x.com/owickstrom/status/2135288548500689156",
+   "source_id": "x-2135288548500689156",
+   "author": "owickstrom",
+   "topic": "Testing & verification",
+   "subcategory": "Property-based, fuzzing & formal",
+   "title": "Fuzz accessibility conformance on every UI state with Bombadil",
+   "tip": "Import only the accessibility rules you care about into a Bombadil fuzzer to check every reachable state for conformance; the upcoming npm package runs 80–150x faster than axe-core, fixes ~250 spec/Chrome inconsistencies, and is validated with Hegel property-based testing.",
+   "tags": [
+    "Bombadil",
+    "fuzzing",
+    "a11y",
+    "Hegel"
+   ],
+   "added_at": "2026-12-22T05:10:40-07:00",
+   "edition": "2026-12-22"
+  },
+  {
+   "id": "url-ghuntley-lisp-embedded",
+   "date": "2026-12-21",
+   "posted_at": "2026-12-21T15:31:12.000Z",
+   "source_type": "article",
+   "source_url": "https://ghuntley.com/lisp/",
+   "source_id": "url-ghuntley-lisp",
+   "author": "GeoffreyHuntley",
+   "topic": "Software factories",
+   "subcategory": "Concepts & adoption",
+   "title": "Grow the product inside the running product instead of only automating CI/CD",
+   "tip": "Treat a software factory as an embedded substrate where anyone on the team can extend a running application live through conversation, avoiding costly external compile-and-deploy loops.",
+   "tags": [
+    "software factory",
+    "Lisp",
+    "Jiti"
+   ],
+   "added_at": "2026-12-22T05:10:40-07:00",
+   "edition": "2026-12-22"
+  },
+  {
+   "id": "url-ghuntley-lisp-tools",
+   "date": "2026-12-21",
+   "posted_at": "2026-12-21T15:31:12.000Z",
+   "source_type": "article",
+   "source_url": "https://ghuntley.com/lisp/",
+   "source_id": "url-ghuntley-lisp",
+   "author": "GeoffreyHuntley",
+   "topic": "Workflows",
+   "subcategory": "Remixable software",
+   "title": "Split `develop_form` and `execute_form` when letting an LLM extend a live runtime",
+   "tip": "In Jiti (github.com/ghuntley/jiti), separate agent tools into `develop_form` (add, redefine, or remove Lisp functions) and `execute_form` (call or compose existing functions) over a transactional evaluator; once accepted, functions execute natively without another LLM call and build a reusable vocabulary.",
+   "tags": [
+    "Lisp",
+    "Jiti",
+    "tool design"
+   ],
+   "added_at": "2026-12-22T05:10:40-07:00",
+   "edition": "2026-12-22"
+  },
+  {
+   "id": "x-2135217393559589080-voiceover",
+   "date": "2026-12-22",
+   "posted_at": "2026-12-22T03:34:31.000Z",
+   "source_type": "video",
+   "source_url": "https://x.com/zachlloydtweets/status/2135217393559589080",
+   "source_id": "x-2135217393559589080",
+   "author": "zachlloydtweets",
+   "topic": "Testing & verification",
+   "subcategory": "Runtime & end-to-end checks",
+   "title": "Add voiceover narration to computer-use verification videos",
+   "tip": "Adding synthesized voiceover narration to computer-use agent recordings makes end-to-end UI verification clips (checking themes, navigation views, and reload persistence) much easier to review asynchronously.",
+   "video_timestamp": "0:00",
+   "tags": [
+    "computer use",
+    "Warp",
+    "verification"
+   ],
+   "added_at": "2026-12-22T05:10:40-07:00",
+   "edition": "2026-12-22"
   }
  ],
  "sources": [
@@ -18508,6 +18857,152 @@
    "summary": "110-second demo: start a Factory cloud session on the default droid-environment and give it a prompt telling it to use its FACTORY_API_KEY, the docs and the OpenAPI spec to help configure the platform. Dex calls this session his \"meta-droid\" or \"personal partner\" and comes back to it with questions like \"this thing is broken in this way, what can I do about it\". The post adds a follow-up prompt that turns the session into a recurring usage review.",
    "added_at": "2026-12-21T05:10:41-07:00",
    "edition": "2026-12-21"
+  },
+  {
+   "id": "x-2135034698304995699",
+   "type": "video",
+   "title": "Robinhood connector on Grok Bot: research, routines, and trading from X",
+   "author": "Baconbrix",
+   "url": "https://x.com/Baconbrix/status/2135034698304995699",
+   "date": "2026-12-21",
+   "duration_s": 41,
+   "summary_status": "done",
+   "has_local_copy": true,
+   "summary": "41-second demo shared by @Baconbrix (quoting @RobinhoodApp) showing the Robinhood connector on Grok Bot: a TradeBot agent checks buying power, schedules a weekday 6:30 AM MST X news-scan routine, and places market buy orders directly in the Robinhood app.",
+   "added_at": "2026-12-22T05:10:40-07:00",
+   "edition": "2026-12-22"
+  },
+  {
+   "id": "x-2135030531222093850",
+   "type": "video",
+   "title": "Grok Bot builds itself a 3D-printed smart lamp body",
+   "author": "Baconbrix",
+   "url": "https://x.com/Baconbrix/status/2135030531222093850",
+   "date": "2026-12-21",
+   "duration_s": 13,
+   "summary_status": "done",
+   "has_local_copy": true,
+   "summary": "13-second demo of a 3D-printed articulated robotic desk lamp that tracks the camera after Grok Bot modeled it in CAD, printed the parts, ordered the electronics, and guided assembly.",
+   "added_at": "2026-12-22T05:10:40-07:00",
+   "edition": "2026-12-22"
+  },
+  {
+   "id": "x-2135149078455722166",
+   "type": "video",
+   "title": "Mac, Windows, and Linux Cloud Agents in the Grok Build CLI",
+   "author": "aninibread",
+   "url": "https://x.com/aninibread/status/2135149078455722166",
+   "date": "2026-12-21",
+   "duration_s": 27,
+   "summary_status": "done",
+   "has_local_copy": true,
+   "summary": "27-second demo shared by @aninibread (quoting @build) showing `&` prompts to launch cloud agents from the terminal, `/project` for parallel agent teams, and a unified sidebar switching between projects and sessions.",
+   "added_at": "2026-12-22T05:10:40-07:00",
+   "edition": "2026-12-22"
+  },
+  {
+   "id": "x-2135091745444741307",
+   "type": "post",
+   "title": "Building an Expo app with Mac support in Grok Build",
+   "author": "Baconbrix",
+   "url": "https://x.com/Baconbrix/status/2135091745444741307",
+   "date": "2026-12-21",
+   "added_at": "2026-12-22T05:10:40-07:00",
+   "edition": "2026-12-22"
+  },
+  {
+   "id": "x-2135058470005006754",
+   "type": "video",
+   "title": "The Orchestration Tax: cutting agent costs 75% with evals and a single context window",
+   "author": "zachlloydtweets",
+   "url": "https://x.com/zachlloydtweets/status/2135058470005006754",
+   "date": "2026-12-21",
+   "duration_s": 64,
+   "summary_status": "done",
+   "has_local_copy": true,
+   "summary": "64-second walkthrough by @BHolmesDev (quoted by @zachlloydtweets) comparing Solo, Foreman + worker, and Multi-agent setups: consolidating triage, spec, implementation, security check, and review into one shared sandbox cut costs 75% while keeping a separate real-time foreman sandbox.",
+   "added_at": "2026-12-22T05:10:40-07:00",
+   "edition": "2026-12-22"
+  },
+  {
+   "id": "x-2135057727177228539",
+   "type": "post",
+   "title": "Expanding coding agents to the product lifecycle needs value metrics beyond PRs shipped",
+   "author": "zachlloydtweets",
+   "url": "https://x.com/zachlloydtweets/status/2135057727177228539",
+   "date": "2026-12-21",
+   "added_at": "2026-12-22T05:10:40-07:00",
+   "edition": "2026-12-22"
+  },
+  {
+   "id": "x-2135072814604435579",
+   "type": "video",
+   "title": "When to use AI instead of your brain",
+   "author": "dexhorthy",
+   "url": "https://x.com/dexhorthy/status/2135072814604435579",
+   "date": "2026-12-21",
+   "duration_s": 61,
+   "summary_status": "done",
+   "has_local_copy": true,
+   "summary": "61-second clip with @vaibcode arguing that taste, bigger ambition, and saving human brainpower for iteration loops—rather than upfront manual crafting—separates expert AI users from generic output.",
+   "added_at": "2026-12-22T05:10:40-07:00",
+   "edition": "2026-12-22"
+  },
+  {
+   "id": "x-2135134970553528709",
+   "type": "post",
+   "title": "Claude Opus 5.6 and Sonnet 5.6: why Sonnet is the new Haiku",
+   "author": "swyx",
+   "url": "https://x.com/swyx/status/2135134970553528709",
+   "date": "2026-12-21",
+   "added_at": "2026-12-22T05:10:40-07:00",
+   "edition": "2026-12-22"
+  },
+  {
+   "id": "x-2135228446209110156",
+   "type": "post",
+   "title": "Opus 5.6 gets Bun AoT good enough to ship",
+   "author": "ccheever",
+   "url": "https://x.com/ccheever/status/2135228446209110156",
+   "date": "2026-12-22",
+   "added_at": "2026-12-22T05:10:40-07:00",
+   "edition": "2026-12-22"
+  },
+  {
+   "id": "x-2135288548500689156",
+   "type": "post",
+   "title": "Bombadil a11y fuzzing package: 80–150x faster than axe-core",
+   "author": "owickstrom",
+   "url": "https://x.com/owickstrom/status/2135288548500689156",
+   "date": "2026-12-22",
+   "added_at": "2026-12-22T05:10:40-07:00",
+   "edition": "2026-12-22"
+  },
+  {
+   "id": "url-ghuntley-lisp",
+   "type": "article",
+   "title": "An application in Lisp you grow by talking to it (Jiti)",
+   "author": "GeoffreyHuntley",
+   "url": "https://ghuntley.com/lisp/",
+   "posted_in": "https://x.com/GeoffreyHuntley/status/2135035364616417312",
+   "date": "2026-12-21",
+   "summary": "Essay and open-source Common Lisp kernel (ghuntley/jiti) showing how to grow a running application live through LLM conversation using separate develop_form and execute_form tools with persistent revisions and no compile/CI loop.",
+   "added_at": "2026-12-22T05:10:40-07:00",
+   "edition": "2026-12-22"
+  },
+  {
+   "id": "x-2135217393559589080",
+   "type": "video",
+   "title": "Voiceover narration for computer-use verification videos",
+   "author": "zachlloydtweets",
+   "url": "https://x.com/zachlloydtweets/status/2135217393559589080",
+   "date": "2026-12-22",
+   "duration_s": 57,
+   "summary_status": "done",
+   "has_local_copy": true,
+   "summary": "57-second Warp demo showing a computer-use agent verifying a Christmas theme across views and page reloads with synthesized voiceover narration explaining each step.",
+   "added_at": "2026-12-22T05:10:40-07:00",
+   "edition": "2026-12-22"
   }
  ],
  "schema_version": 2
