@@ -5,8 +5,122 @@
   <link rel="self" type="application/atom+xml" href="https://cfmayer.github.io/ai-tips-watch/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/"/>
   <id>https://cfmayer.github.io/ai-tips-watch/</id>
-  <updated>2026-12-23T05:11:18-07:00</updated>
+  <updated>2026-12-25T05:17:47-07:00</updated>
   <author><name>Grok Bot Tips Watch</name></author>
+  <entry>
+    <title>Testing &amp; verification › Property-based, fuzzing &amp; formal: Executable mathematics and falsification loops for self-improving compilers (Seed)</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2136372669805379975"/>
+    <link rel="related" href="https://x.com/GeoffreyHuntley/status/2136372669805379975"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2136372669805379975</id>
+    <published>2026-12-25T08:05:11.000Z</published>
+    <updated>2026-12-25T05:17:47-07:00</updated>
+    <author><name>@GeoffreyHuntley</name></author>
+    <category term="edition-2026-12-25"/>
+    <summary>• Encode mathematical laws as executable properties to falsify and verify agent optimizations: Express invariants as formal laws (such as map composition), let the environment generate candidate transformations, falsify unsound ones with minimized counterexamples, benchmark verified candidates, and retain the evidence for future model runs. (Source: https://x.com/GeoffreyHuntley/status/2136372669805379975)</summary>
+  </entry>
+  <entry>
+    <title>Testing &amp; verification › Code review agents: The Death of Human Code Review? — Greptile CEO Daksh Gupta</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-yt--qR0XiuQCDo"/>
+    <link rel="related" href="https://www.youtube.com/watch?v=-qR0XiuQCDo"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-yt--qR0XiuQCDo</id>
+    <published>2026-12-24T23:11:21.000Z</published>
+    <updated>2026-12-25T05:17:47-07:00</updated>
+    <author><name>@LatentSpace</name></author>
+    <category term="edition-2026-12-25"/>
+    <summary>85m Latent Space podcast shared by @swyx on AI code review in software factories: optimizing reviewers for precision over recall, running multiple independent reviewers, three-part patch validation, recursive semantic caching, deleting scaffolding on new model releases, Grep Loop review cycles, and feeding reverted PRs back as telemetry.
+• 5:25 Run independent—and even multiple—AI reviewers instead of letting a model grade itself: Keep the validator independent from the authoring model; because inference is cheap relative to production bugs, roughly a quarter of Greptile&#x27;s customers run multiple different AI code-review bots on the same PR (5:25).
+• 8:14 Optimize AI code reviewers for precision over recall when agents auto-fix comments: Humans can ignore nitpicky false positives, but coding agents will indiscriminately implement every review comment and bloat the codebase with defensive slop; tune automated reviewers for high precision so every comment earns trust (8:14).
+• 11:15 Define a valid patch with a three-part contract rubric: Evaluate every patch against three rules: it does not violate the existing user contract, it does not increase the future risk of violating it (such as performance or scaling regressions), and it fulfills the author&#x27;s stated intent; treat security issues as logic bugs with security impact (11:15).
+• 13:40 Build a recursive semantic cache instead of letting agents blindly grep large repos: Avoid relying purely on raw file reads and massive context windows; recursively summarize functions, files, and directories into an embedded semantic cache or agent-readable wiki so agents query codebase structure efficiently (13:40, 28:36).
+• 26:30 Strip away custom agent scaffolding and re-eval whenever a new frontier model drops: Treat custom workflow workarounds as ~3-month depreciating assets: on every major model release, delete complex scaffolding, benchmark the raw model against your evals, and rebuild only what the new model still fails at natively (26:30).
+• 39:58 Use a Grep Loop with strict exit criteria and feed reverted PRs back as telemetry: Loop authoring and reviewing agents until strict exit conditions are met (such as 5/5 confidence and zero open notes) before auto-merging (39:58, 42:00), and feed production rollbacks and reverted PRs back into agent context so the system learns why a change failed (35:10, 76:57). (Source: https://www.youtube.com/watch?v=-qR0XiuQCDo)</summary>
+  </entry>
+  <entry>
+    <title>Code quality › Review &amp; judgment: Discerning what to understand vs. delegate to agents</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2136182233400594652"/>
+    <link rel="related" href="https://x.com/zachlloydtweets/status/2136182233400594652"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2136182233400594652</id>
+    <published>2026-12-24T19:28:27.000Z</published>
+    <updated>2026-12-25T05:17:47-07:00</updated>
+    <author><name>@zachlloydtweets</name></author>
+    <category term="edition-2026-12-25"/>
+    <summary>• Focus engineering attention on high-blast-radius changes and delegate the rest: Treat attention allocation as the core engineering skill: trying to understand every line agents write slows everything down, while ignoring changes that can catastrophically break core system invariants risks major outages. (Source: https://x.com/zachlloydtweets/status/2136182233400594652)</summary>
+  </entry>
+  <entry>
+    <title>Code quality › Review &amp; judgment: Stay close to your systems for problems frontier models still can&#x27;t solve</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2135910565717700745"/>
+    <link rel="related" href="https://x.com/dexhorthy/status/2135910565717700745"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2135910565717700745</id>
+    <published>2026-12-24T01:28:56.000Z</published>
+    <updated>2026-12-25T05:17:47-07:00</updated>
+    <author><name>@dexhorthy</name></author>
+    <category term="edition-2026-12-25"/>
+    <summary>• Keep hands-on system understanding for hard optimization targets models miss: Maintain direct familiarity with your architecture so when frontier models plateau (such as hitting ~30% vs. an 80% optimization target), you can instrument debug monitoring, read the code, form hypotheses, and validate against real usage yourself. (Source: https://x.com/dexhorthy/status/2135910565717700745)</summary>
+  </entry>
+  <entry>
+    <title>Workflows › Planning &amp; process: Why Opus Medium Beats X-High at Writing Maintainable Code (SlopCodeBench)</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-yt-VLonoD9m4VY"/>
+    <link rel="related" href="https://www.youtube.com/watch?v=VLonoD9m4VY"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-yt-VLonoD9m4VY</id>
+    <published>2026-12-23T22:00:01.000Z</published>
+    <updated>2026-12-25T05:17:47-07:00</updated>
+    <author><name>@dexhorthy</name></author>
+    <category term="edition-2026-12-25"/>
+    <summary>38m episode by @dexhorthy and @vaibcode on SlopCodeBench, evaluating whether coding models can maintain a codebase over iterative updates: strict cumulative pass rates, why higher reasoning effort can hurt maintainability and cost, custom AI slop linters, and explicit style guidelines.
+• 7:05 Prompt agents for &quot;disobedience&quot; to refactor before piling on features: Over iterative updates, agents that blindly implement every prompt accumulate technical slop until new features break old behavior (3:32); instruct agents to push back and prioritize refactoring, centralizing logic, and cleaning up abstractions when maintainability degrades (7:05).
+• 12:04 Grade coding agents on strict cumulative pass rates, not single-checkpoint success: Measure strict pass rates where a run only counts if it satisfies the new requirement and passes every prior regression test (12:04); extra reasoning compute (such as Opus X-High vs. Medium) can cost over 4x more while scoring lower on long-term maintainability (14:11, 17:03).
+• 18:36 Pair standard complexity linters with custom AI &quot;slop detectors&quot;: Functional tests miss &quot;AGI if you don&#x27;t look&quot; code that passes checks while being unreadable (15:20); combine standard complexity and graph-depth linters with custom slop detectors mined from real AI-authored repos to catch structural debt automatically (18:36).
+• 26:21 Give explicit rule-based style guidelines for newer or custom languages: Include concrete style rules in prompts—such as naming repeated values as constants, throwing errors instead of returning error-field structs, using exhaustive match over nested if chains, preferring functional collection pipelines (.filter().map()), and using idiomatic truthiness—so models stop emitting verbose boilerplate (26:21). (Source: https://www.youtube.com/watch?v=VLonoD9m4VY)</summary>
+  </entry>
+  <entry>
+    <title>Software factories › Architecture &amp; orchestration: Shared factory components walkthrough (Open Factory Spec)</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2135824343469105605"/>
+    <link rel="related" href="https://x.com/BHolmesDev/status/2135824343469105605"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2135824343469105605</id>
+    <published>2026-12-23T19:46:19.000Z</published>
+    <updated>2026-12-25T05:17:47-07:00</updated>
+    <author><name>@BHolmesDev</name></author>
+    <category term="edition-2026-12-25"/>
+    <summary>3m21s walkthrough showing how to package reusable blueprints, workers, runners, settings, and skills in a Git repo, import them into team factories pinned to a branch or SHA, and extend shared workers (e.g., overriding runner to macOS with XCTest iOS instructions).
+• 0:28 Publish reusable factory blueprints, workers, and skills in a shared Git repo: Organize org-wide factory components into /blueprints, /runners, /settings, /skills, and /workers directories (0:05), extend core defaults in blueprint.yaml (0:28), and import them via an imports YAML file pinned to a branch or commit SHA (0:54) so teams inherit updates automatically.
+• 2:25 Extend shared worker roles to override runner OS and append team-specific prompts: Keep a shared foreman, researcher, and task-worker stack (2:15), and let specialized teams extend a worker (extends: org/task-worker) to swap the execution runner (e.g., runner: macos) and append targeted instructions like XCTest and iOS Simulator checks without forking the whole factory (2:35). (Source: https://x.com/BHolmesDev/status/2135824343469105605)</summary>
+  </entry>
+  <entry>
+    <title>Software factories › Measurement &amp; improvement: Building the self-improvement loop for software factories</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2135794237148922335"/>
+    <link rel="related" href="https://x.com/warpdotdev/status/2135794237148922335"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2135794237148922335</id>
+    <published>2026-12-23T17:46:41.000Z</published>
+    <updated>2026-12-25T05:17:47-07:00</updated>
+    <author><name>@warpdotdev</name></author>
+    <category term="edition-2026-12-25"/>
+    <summary>Warp engineer @varoonkodithala details how Warp Factories run file-based LLM-as-a-judge scorers (code quality, efficiency, compliance) on ~25% of runs and batch failures into a scheduled self-improvement agent that proposes holistic skill and config PRs.
+• Sample ~25% of factory runs with file-based LLM-as-a-judge scorers: Define file-based scorers per factory stage (triage, spec, implementation, code review) with 0–1 rubric labels and a pass threshold, sampling roughly 25% of completed runs with full turn-by-turn transcripts and tool calls rather than grading 100%.
+• Force self-improvement agents to redraft skills holistically, not append addendums: Batch scorer failures on a schedule for a self-improvement agent that opens review PRs with failure evidence, and explicitly bar it from piling on addendums—require holistic redrafts that prune outdated guidance.
+• Use transcript scorers to catch hidden routing, no-op chatter, and visual-loop waste: Audit full run transcripts for failure modes agents hide—such as routing around missing skills, subagents sending no-op messages to orchestrators, orchestrators doing implementation directly (causing context rot), or burning hundreds of screenshot actions instead of inspecting DOM and computed styles. (Source: https://x.com/warpdotdev/status/2135794237148922335)</summary>
+  </entry>
+  <entry>
+    <title>Agent skills &amp; setup › Home Repo &amp; multi-repo: Grok Build cloud agents can pull in multiple repos mid-task</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2135786803621687596"/>
+    <link rel="related" href="https://x.com/build/status/2135786803621687596"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2135786803621687596</id>
+    <published>2026-12-23T17:17:09.000Z</published>
+    <updated>2026-12-25T05:17:47-07:00</updated>
+    <author><name>@build</name></author>
+    <category term="edition-2026-12-25"/>
+    <summary>• Let cloud agents pull in extra repos and spawn subagents mid-task: Start a Grok Build cloud agent in one repo and describe cross-repo work directly; when the task requires another repository, the agent can clone it in mid-task or spin up a subagent on a new target machine. (Source: https://x.com/build/status/2135786803621687596)</summary>
+  </entry>
+  <entry>
+    <title>Workflows › Delegation &amp; agent teams: One bot per function (POSIX-style bot composition)</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2135742630113988901"/>
+    <link rel="related" href="https://x.com/GeoffreyHuntley/status/2135742630113988901"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2135742630113988901</id>
+    <published>2026-12-23T14:21:37.000Z</published>
+    <updated>2026-12-25T05:17:47-07:00</updated>
+    <author><name>@GeoffreyHuntley</name></author>
+    <category term="edition-2026-12-25"/>
+    <summary>• Scope one bot per function and compose them POSIX-style: Split personal and operational workflows into single-purpose bots (for example, gmail bot |&gt; travel search bot |&gt; visa research bot |&gt; laser jet printer bot) rather than overloading one generalist bot with every task. (Source: https://x.com/GeoffreyHuntley/status/2135742630113988901)</summary>
+  </entry>
   <entry>
     <title>Testing &amp; verification › Property-based, fuzzing &amp; formal: Grammars, specs, and properties as the durable program</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2135704310050942985"/>
@@ -644,122 +758,5 @@
 • Coordinate agent swarms through shared Tasks and structured markdown tables: Structure multi-agent swarms hierarchically—orchestrator → workers → read-only subagents (9:02)—and share state laterally via centralized Task objects and structured markdown documents (such as dependency/CVE upgrade tables, 11:18) instead of isolated chat contexts.
 • Pair threshold-based CVE remediation with an inbound PR security gate: When automating backlog remediation with explicit thresholds (e.g., keep high/critical CVEs under 10 and proactively open PRs when exceeded, 5:59) plus scheduled cron audits (14:33), turn on automated security review on all new PRs simultaneously so humans don&#x27;t merge fresh regressions while the agent cleans up.
 • Steer agent PRs with high-level architectural pushback and permission gates: Pause high-risk changes (like security configs) in an `IN REVIEW` gate (17:38), give high-level conceptual feedback instead of line-by-line edits and send it back to the swarm to redesign (22:17), and require agents to confirm execution boundaries before fanning out large parallel experiment batches (28:09). (Source: https://x.com/i/broadcasts/2ZBJgKBapeErgW)</summary>
-  </entry>
-  <entry>
-    <title>Agent skills &amp; setup › Review &amp; explainer skills: Mining coding agent traces with Raven-1</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2133613793179734497"/>
-    <link rel="related" href="https://x.com/hwchase17/status/2133613793179734497"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2133613793179734497</id>
-    <published>2026-12-17T17:22:23.000Z</published>
-    <updated>2026-12-18T05:22:50-07:00</updated>
-    <author><name>@hwchase17</name></author>
-    <category term="edition-2026-12-18"/>
-    <summary>5m44s walkthrough by Harrison Chase showing how to install hwchase17/agent-trace-analyzer and use LangChain&#x27;s Raven-1 trajectory model (free on OpenRouter) to mine local .claude/.codex traces into candidate CLAUDE.md rules.
-• Mine local .claude and .codex traces with agent-trace-analyzer and Raven-1: Export `OPENROUTER_API_KEY` (LangChain&#x27;s Raven-1 trajectory model is free on OpenRouter, 1:53), install `hwchase17/agent-trace-analyzer` via `/plugin marketplace add hwchase17/agent-trace-analyzer` and `/plugin install agent-trace-analyzer@agent-trace-analyzer` (3:00), and prompt your agent to analyze local `.claude` or `.codex` traces. It runs a local dry run first and tests a 3-session batch before processing all sessions.
-• Turn repeated trace friction into candidate CLAUDE.md rules: Run trace analysis across three categories—`durable_preference`, `skill_correction`, and `setup_friction` (4:02)—to pinpoint recurring snags (such as a CLI command failing on existing directories) and generate ready-to-paste candidate lines for `CLAUDE.md` (5:31). (Source: https://x.com/hwchase17/status/2133613793179734497)</summary>
-  </entry>
-  <entry>
-    <title>Software factories › Measurement &amp; improvement: Closed-loop agent factories &amp; value metrics</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2133608186108428309"/>
-    <link rel="related" href="https://x.com/zachlloydtweets/status/2133608186108428309"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2133608186108428309</id>
-    <published>2026-12-17T17:00:06.000Z</published>
-    <updated>2026-12-18T05:22:50-07:00</updated>
-    <author><name>@zachlloydtweets</name></author>
-    <category term="edition-2026-12-18"/>
-    <summary>• Record all agent conversations alongside versioned factory-as-code state: Set up two primitives for a closed-loop agent system: record every agent conversation and define your agent factory as code so you know its exact state during each run. Then move beyond counting PRs shipped and optimize against business-value metrics. (Source: https://x.com/zachlloydtweets/status/2133608186108428309)</summary>
-  </entry>
-  <entry>
-    <title>Cursor › Cloud agents &amp; environments: Grok Build for Android</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2133598724538744852"/>
-    <link rel="related" href="https://x.com/build/status/2133598724538744852"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2133598724538744852</id>
-    <published>2026-12-17T16:22:30.000Z</published>
-    <updated>2026-12-18T05:22:50-07:00</updated>
-    <author><name>@build</name></author>
-    <category term="edition-2026-12-18"/>
-    <summary>23-second demo of Grok Build on Android: selecting repo, Cloud environment, target OS, and model, dictating a bug report by voice, and tracking the agent&#x27;s live plan and PR checklist.
-• Launch and steer Cloud Agents from Android and iOS: Grok Build is now on Android alongside iOS: pick your repository, Cloud environment, target OS (including Windows), and model from the mobile input sheet, dictate bug reports by voice (0:10), and monitor the agent&#x27;s live plan, to-dos, and PR progress from your phone. (Source: https://x.com/build/status/2133598724538744852)</summary>
-  </entry>
-  <entry>
-    <title>Testing &amp; verification › Property-based, fuzzing &amp; formal: Fuzzing all the UIs with Bombadil (v0.9.0)</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-url-bombadil-0-9-0"/>
-    <link rel="related" href="https://wickstrom.tech/2026-12-17-cross-browser-fuzzing-in-bombadil.html"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-url-bombadil-0-9-0</id>
-    <published>2026-12-17T15:50:35.000Z</published>
-    <updated>2026-12-18T05:22:50-07:00</updated>
-    <author><name>@owickstrom</name></author>
-    <category term="edition-2026-12-18"/>
-    <summary>Bombadil 0.9.0 adds experimental cross-browser fuzzing via WebDriver BiDi (Chrome, Firefox, Ladybird), an external driver protocol for desktop/mobile/Flutter/Rune, and 5-40% faster CDP fuzzing with chrome-headless-shell. Also demonstrated in @UzaAft&#x27;s 34-second clip (x.com/UzaAft/status/2133657281472725244).
-• Fuzz web apps across Firefox, Ladybird, and Chrome with Bombadil 0.9.0: Bombadil 0.9.0 adds experimental WebDriver BiDi support (`bombadil bidi test --browser ladybird http://localhost:8080 my.spec.ts`) so existing Chrome fuzzing specs run across Firefox, Ladybird, and Chrome, plus an external driver protocol with experimental drivers for Linux, macOS, iOS, Android, Flutter, and Rune (20–60 states/sec).
-• Pair Bombadil&#x27;s CDP driver with chrome-headless-shell for 5–40% higher throughput: Use `chrome-headless-shell` instead of regular Chrome/Chromium with Bombadil&#x27;s stable CDP browser driver for 5–40% faster UI fuzzing and more reliable screenshot capture. (Source: https://wickstrom.tech/2026-12-17-cross-browser-fuzzing-in-bombadil.html)</summary>
-  </entry>
-  <entry>
-    <title>Prompting › Steering &amp; context: Custom instructions for naming agent threads</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2133586074102612196"/>
-    <link rel="related" href="https://x.com/ajambrosino/status/2133586074102612196"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2133586074102612196</id>
-    <published>2026-12-17T15:32:14.000Z</published>
-    <updated>2026-12-18T05:22:50-07:00</updated>
-    <author><name>@ajambrosino</name></author>
-    <category term="edition-2026-12-18"/>
-    <summary>• Use custom instructions to auto-name and emoji-prefix agent threads: In your custom instructions, tell your coding agent how to name threads, how often to rename them, and to prepend status emojis as it works so you can visually scan active sidebar threads at a glance. (Source: https://x.com/ajambrosino/status/2133586074102612196)</summary>
-  </entry>
-  <entry>
-    <title>Software factories › Measurement &amp; improvement: Ask for a defrag-style view of CI/CD plus agent traces</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2133366744765063334"/>
-    <link rel="related" href="https://x.com/GeoffreyHuntley/status/2133366744765063334"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2133366744765063334</id>
-    <published>2026-12-17T01:00:42.000Z</published>
-    <updated>2026-12-17T05:09:49-07:00</updated>
-    <author><name>@GeoffreyHuntley</name></author>
-    <category term="edition-2026-12-17"/>
-    <summary>• Ask for a defrag-style view of CI/CD plus agent traces: Point an agent at your CI/CD observability data, have it intersect that with your agent traces, and ask it to render the result as a defrag.exe-style visualization to see where time and work go. (Source: https://x.com/GeoffreyHuntley/status/2133366744765063334)</summary>
-  </entry>
-  <entry>
-    <title>Cursor › Cloud agents &amp; environments: Grok Build enterprise updates: Windows VMs, custom RBAC, and more</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-url-grok-build-enterprise-updates"/>
-    <link rel="related" href="https://grok.com/news/grok-build-enterprise-updates"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-url-grok-build-enterprise-updates</id>
-    <published>2026-12-16T18:19:56.000Z</published>
-    <updated>2026-12-17T05:09:49-07:00</updated>
-    <author><name>@build</name></author>
-    <category term="edition-2026-12-17"/>
-    <summary>Grok Build&#x27;s December enterprise release: Windows cloud agents (beta), declarative environments, incremental builds, team base config, HTTP secrets, agentic settings, Project API and custom RBAC. Shared by @ericzakariasson (&quot;now supported in @build cloud agents&quot;) and @aninibread; macOS VMs are listed as coming soon.
-• Run cloud agents on Windows VMs (beta): Cloud agents can now run on Windows, each on its own Windows VM, so they can build and test .NET Framework services and Windows desktop apps, run your test suite and verify the UI with computer use. Set the operating system at agent runtime or in your cloud environments, and run several Windows agents in parallel.
-• Define cloud environments as code: Declare system setup and dependencies in .cursor/environment.json (baseInstall, install and start commands) instead of a VM snapshot, so environment changes get reviewed in pull requests. Existing environments keep working; move one over anytime with the /env-setup skill.
-• Incremental environment builds: Background environment rebuilds now resume from the previous successful build: they pull new commits and rerun only install, not baseInstall. Keep slow system setup in baseInstall and dependency installs in install. Grok Build saw internal builds run up to 7x faster than full builds.
-• One base install script for the whole team or org: Set a shared base install script once in the dashboard at team or organization level; every environment inherits it, and the org&#x27;s base config runs before the team&#x27;s.
-• Keep credentials off agent VMs with HTTP secrets: With HTTP secrets the agent only sees a placeholder token. An egress proxy swaps in the real credential only for requests to the hosts you allowlist, so real credentials never show up in logs, commits, or requests to other hosts.
-• Change team settings by asking your agent: Ask your agent in chat to change a team setting (for example a member spend limit or turning off personal API key creation); it proposes the change inline. Changes always need admin approval and land in the audit log, and sensitive controls such as Privacy Mode and network egress stay off-limits to agents.
-• Launch Projects from tickets or CI with the Project API: Projects (a coordinator agent with shared context) can now be created programmatically: POST a prompt and repo list to https://api.cursor.com/v1/projects with your API key, so a ticket, CI failure or internal workflow can kick off a Project.
-• Custom RBAC roles: Go beyond Admin and Member: create team- or org-level roles starting from a built-in role, grant or remove permissions such as managing cloud agents or cloud agent environments, and assign them in the dashboard, through the API, or in bulk by CSV. (Source: https://grok.com/news/grok-build-enterprise-updates)</summary>
-  </entry>
-  <entry>
-    <title>Cursor › Cloud agents &amp; environments: Grok Build cloud agents now run on Windows</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2133265886790451230"/>
-    <link rel="related" href="https://x.com/build/status/2133265886790451230"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2133265886790451230</id>
-    <published>2026-12-16T18:19:56.000Z</published>
-    <updated>2026-12-17T05:09:49-07:00</updated>
-    <author><name>@build</name></author>
-    <category term="edition-2026-12-17"/>
-    <summary>37-second silent demo: the agent&#x27;s environment is switched to Windows, it adds an approvals flow to a .NET Framework desktop app, verifies it by clicking through the app in the Windows VM, and opens a PR that gets merged.
-• 0:03 Pick Windows in the environment menu, then review a change that already works: Switch the cloud agent&#x27;s environment from Ubuntu to Windows before sending the prompt. The agent builds the .NET app, runs it in the Windows VM and clicks through the new UI to verify it, so the pull request you review has already been exercised end to end. (Source: https://x.com/build/status/2133265886790451230)</summary>
-  </entry>
-  <entry>
-    <title>Software factories › Architecture &amp; orchestration: Extending the Open Factory Spec with Factory Components</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2133242735301624113"/>
-    <link rel="related" href="https://x.com/warpdotdev/status/2133242735301624113"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2133242735301624113</id>
-    <published>2026-12-16T16:47:56.000Z</published>
-    <updated>2026-12-17T05:09:49-07:00</updated>
-    <author><name>@warpdotdev</name></author>
-    <category term="edition-2026-12-17"/>
-    <summary>Warp&#x27;s X article: versioned, shareable factory blueprints and workers, with Warp-hosted components as the default for new Warp factories. Repos: github.com/warpdotdev/open-factory-spec and github.com/warpdotdev/factory-components.
-• Share factory config as versioned components: Factory Components extend the Open Factory Spec with dependency management: factories reference shared, versioned blueprints and workers instead of copying them, so an improvement (a better model for a worker, a better prompt) reaches every factory without a migration.
-• Choose how a factory takes updates: For each shared component, a factory can automatically inherit the latest version, follow a major version, or pin a specific release, like dependencies in a software project.
-• Override per team without forking: Teams can override supported fields such as model selection and parts of a worker&#x27;s prompt while still inheriting updates; for bigger changes, disconnect from the shared blueprint and maintain your own definition.
-• Standardize QA and review once across factories: Put shared practices into org-wide components: a verification process (unit tests, regression checks, acceptance criteria before merge), review workflows with dedicated security/correctness/architecture reviewers, shared scorers for evaluation, specialized runners such as Mac runners for iOS tests, and reusable skills. (Source: https://x.com/warpdotdev/status/2133242735301624113)</summary>
   </entry>
 </feed>
