@@ -6,7 +6,7 @@
   "scope_short": "Grok Bot, Cursor, agent skills, prompting and AI coding workflows",
   "scope_about": "Grok Bot and other AI tools (coding agents, Cursor, Claude Code, Codex, agent skills, prompting and workflows)"
  },
- "last_run": "2026-12-25T05:17:47-07:00",
+ "last_run": "2026-12-26T05:09:23-07:00",
  "window": {
   "start": "2026-11-12",
   "end": "2026-11-19"
@@ -315,6 +315,14 @@
    "window": "2026-12-23/2026-12-25",
    "tips_added": 20,
    "sources_added": 9,
+   "source_summaries_updated": 0
+  },
+  {
+   "at": "2026-12-26T05:09:23-07:00",
+   "edition": "2026-12-26",
+   "window": "2026-12-25T12:05Z/2026-12-26T12:06Z",
+   "tips_added": 14,
+   "sources_added": 6,
    "source_summaries_updated": 0
   }
  ],
@@ -15780,6 +15788,292 @@
    ],
    "added_at": "2026-12-25T05:17:47-07:00",
    "edition": "2026-12-25"
+  },
+  {
+   "id": "x-2136219911873855935-1",
+   "topic": "Software factories",
+   "subcategory": "Architecture & orchestration",
+   "title": "Cap active coding agent threads to reduce churn and test waste",
+   "tip": "Set a hard cap on concurrent coding agent threads (such as 10 active threads); dropping from 165 simultaneous threads to 24 merged the same volume (87 vs. 86 changes over 17 hours) with 69% fewer test runs (237 vs. 775).",
+   "author": "garrytan",
+   "credit": "Quoted by @dexhorthy",
+   "date": "2026-12-24",
+   "source_url": "https://x.com/garrytan/status/2136219911873855935",
+   "source_type": "post",
+   "source_id": "x-2136219911873855935",
+   "posted_at": "2026-12-24T21:58:10.000Z",
+   "tags": [
+    "agent swarms",
+    "concurrency",
+    "WIP limits"
+   ],
+   "added_at": "2026-12-26T05:09:23-07:00",
+   "edition": "2026-12-26"
+  },
+  {
+   "id": "x-2136219911873855935-2",
+   "topic": "Software factories",
+   "subcategory": "Architecture & orchestration",
+   "title": "Require single-agent ownership through merge and enforce a queue WIP limit",
+   "tip": "Have whichever agent writes a change land it with no handoffs, and pause starting new work whenever finished changes pile up waiting to merge (for example, more than 10 waiting).",
+   "author": "garrytan",
+   "credit": "Quoted by @dexhorthy",
+   "date": "2026-12-24",
+   "source_url": "https://x.com/garrytan/status/2136219911873855935",
+   "source_type": "post",
+   "source_id": "x-2136219911873855935",
+   "posted_at": "2026-12-24T21:58:10.000Z",
+   "tags": [
+    "ownership",
+    "handoffs",
+    "WIP limits"
+   ],
+   "added_at": "2026-12-26T05:09:23-07:00",
+   "edition": "2026-12-26"
+  },
+  {
+   "id": "x-2136219911873855935-3",
+   "topic": "Software factories",
+   "subcategory": "Measurement & improvement",
+   "title": "Add a runaway-swarm detector to halt unproductive token burn",
+   "tip": "Run an automated runaway-swarm detector that stops spawning new agents whenever active agents are burning tokens without landing work.",
+   "author": "garrytan",
+   "credit": "Quoted by @dexhorthy",
+   "date": "2026-12-24",
+   "source_url": "https://x.com/garrytan/status/2136219911873855935",
+   "source_type": "post",
+   "source_id": "x-2136219911873855935",
+   "posted_at": "2026-12-24T21:58:10.000Z",
+   "tags": [
+    "guardrails",
+    "token burn",
+    "monitoring"
+   ],
+   "added_at": "2026-12-26T05:09:23-07:00",
+   "edition": "2026-12-26"
+  },
+  {
+   "id": "x-2136219911873855935-4",
+   "topic": "Agent skills & setup",
+   "subcategory": "Skill packs & updates",
+   "title": "Keep agent instructions short and delete skills that do not earn their cost",
+   "tip": "Aggressively trim the instruction page that drives your agents (for example, shrinking 27 KB down to 6 KB) and delete skills that add bloat without paying for themselves (such as removing 3 skills totaling 23,869 lines).",
+   "author": "garrytan",
+   "credit": "Quoted by @dexhorthy",
+   "date": "2026-12-24",
+   "source_url": "https://x.com/garrytan/status/2136219911873855935",
+   "source_type": "post",
+   "source_id": "x-2136219911873855935",
+   "posted_at": "2026-12-24T21:58:10.000Z",
+   "tags": [
+    "instructions",
+    "skills",
+    "pruning"
+   ],
+   "added_at": "2026-12-26T05:09:23-07:00",
+   "edition": "2026-12-26"
+  },
+  {
+   "id": "x-2136219911873855935-5",
+   "topic": "Testing & verification",
+   "subcategory": "Code review agents",
+   "title": "Reserve extra AI review for irreversible or high-harm changes",
+   "tip": "Apply extra AI code-review passes selectively to changes whose harm cannot be undone instead of running heavy review on every routine diff.",
+   "author": "garrytan",
+   "credit": "Quoted by @dexhorthy",
+   "date": "2026-12-24",
+   "source_url": "https://x.com/garrytan/status/2136219911873855935",
+   "source_type": "post",
+   "source_id": "x-2136219911873855935",
+   "posted_at": "2026-12-24T21:58:10.000Z",
+   "tags": [
+    "code review",
+    "risk"
+   ],
+   "added_at": "2026-12-26T05:09:23-07:00",
+   "edition": "2026-12-26"
+  },
+  {
+   "id": "x-2136219911873855935-6",
+   "topic": "Models & evaluation",
+   "subcategory": "Model picks",
+   "title": "Tier models by task: cheap models for small fixes and research, stronger models for review",
+   "tip": "Use a cheaper, faster model (such as particle-1) to write small fixes or grind through research, and have a stronger model (such as Opus) read the fix once or review the research notes.",
+   "author": "garrytan",
+   "credit": "Quoted by @dexhorthy",
+   "date": "2026-12-24",
+   "source_url": "https://x.com/garrytan/status/2136219911873855935",
+   "source_type": "post",
+   "source_id": "x-2136219911873855935",
+   "posted_at": "2026-12-24T21:58:10.000Z",
+   "tags": [
+    "model routing",
+    "cost",
+    "research"
+   ],
+   "added_at": "2026-12-26T05:09:23-07:00",
+   "edition": "2026-12-26"
+  },
+  {
+   "id": "x-2136603389522001983-1",
+   "topic": "Workflows",
+   "subcategory": "Automation loops",
+   "title": "Pair each build agent with a periodic trajectory-monitoring automation",
+   "tip": "For each unit of work, run a main /goal build agent alongside a second automation every 15 minutes (using the same model) that studies the main thread's trajectory, reports what has been built, checks directional alignment and next roadmap steps, identifies where the main agent is struggling, and sends guidance when helpful.",
+   "author": "GeoffreyHuntley",
+   "date": "2026-12-25",
+   "source_url": "https://x.com/GeoffreyHuntley/status/2136603389522001983",
+   "source_type": "thread",
+   "source_id": "x-2136603389522001983",
+   "posted_at": "2026-12-25T23:21:58.000Z",
+   "tags": [
+    "automation",
+    "monitoring",
+    "multi-agent"
+   ],
+   "added_at": "2026-12-26T05:09:23-07:00",
+   "edition": "2026-12-26"
+  },
+  {
+   "id": "x-2136628882191303143",
+   "topic": "Workflows",
+   "subcategory": "Delegation & agent teams",
+   "title": "Keep critic and analysis agents out-of-loop and feed findings to the backlog",
+   "tip": "Avoid putting critics inside the build loop or actively steering the current goal; have the external analysis agent detect missing abstractions and instruct the main agent to add them at the right spot in the backlog.",
+   "author": "GeoffreyHuntley",
+   "date": "2026-12-26",
+   "source_url": "https://x.com/GeoffreyHuntley/status/2136628882191303143",
+   "source_type": "thread",
+   "source_id": "x-2136603389522001983",
+   "posted_at": "2026-12-26T01:03:16.000Z",
+   "tags": [
+    "critics",
+    "backlog",
+    "trajectory"
+   ],
+   "added_at": "2026-12-26T05:09:23-07:00",
+   "edition": "2026-12-26"
+  },
+  {
+   "id": "x-2136632327136801236",
+   "topic": "Workflows",
+   "subcategory": "Automation loops",
+   "title": "Run autoresearch as an external post-loop optimizer",
+   "tip": "Place autoresearch outside the main build loop to optimize results once the loop finishes, rather than running it inside the loop.",
+   "author": "GeoffreyHuntley",
+   "date": "2026-12-26",
+   "source_url": "https://x.com/GeoffreyHuntley/status/2136632327136801236",
+   "source_type": "thread",
+   "source_id": "x-2136603389522001983",
+   "posted_at": "2026-12-26T01:16:58.000Z",
+   "tags": [
+    "autoresearch",
+    "optimization",
+    "loops"
+   ],
+   "added_at": "2026-12-26T05:09:23-07:00",
+   "edition": "2026-12-26"
+  },
+  {
+   "id": "x-2136770295642079721",
+   "topic": "Code quality",
+   "subcategory": "Codebase structure",
+   "title": "Inline loop discoveries as reusable abstractions once a second app reveals shared structure",
+   "tip": "Use a reflective learning cycle where a first application builds a needed capability, a second application reveals common structure, and an automated pass extracts a reusable abstraction so future applications inherit it without re-deriving it with external intelligence.",
+   "author": "GeoffreyHuntley",
+   "date": "2026-12-26",
+   "source_url": "https://x.com/GeoffreyHuntley/status/2136770295642079721",
+   "source_type": "thread",
+   "source_id": "x-2136770295642079721",
+   "posted_at": "2026-12-26T10:25:12.000Z",
+   "tags": [
+    "abstractions",
+    "reflective learning",
+    "architecture"
+   ],
+   "added_at": "2026-12-26T05:09:23-07:00",
+   "edition": "2026-12-26"
+  },
+  {
+   "id": "x-2136771580651065360",
+   "topic": "Testing & verification",
+   "subcategory": "Property-based, fuzzing & formal",
+   "title": "Encode newly discovered engineering distinctions in the type system and test with counterexamples",
+   "tip": "When an engineering problem exposes a missing distinction, represent that distinction directly in the type system, challenge it with counterexamples, and reuse the resulting verified knowledge.",
+   "author": "GeoffreyHuntley",
+   "date": "2026-12-26",
+   "source_url": "https://x.com/GeoffreyHuntley/status/2136771580651065360",
+   "source_type": "thread",
+   "source_id": "x-2136770295642079721",
+   "posted_at": "2026-12-26T10:30:18.000Z",
+   "tags": [
+    "types",
+    "counterexamples",
+    "verification"
+   ],
+   "added_at": "2026-12-26T05:09:23-07:00",
+   "edition": "2026-12-26"
+  },
+  {
+   "id": "x-2136643928019423700",
+   "topic": "Grok Bot",
+   "subcategory": "Releases & features",
+   "title": "Start separate Grok Bot chats without losing prior context",
+   "tip": "Individual Grok Bot chats already carry memory from your previous chats, making separate chats behave very similarly to messaging the main bot for each conversation.",
+   "author": "Baconbrix",
+   "date": "2026-12-26",
+   "source_url": "https://x.com/Baconbrix/status/2136643928019423700",
+   "source_type": "post",
+   "source_id": "x-2136643928019423700",
+   "posted_at": "2026-12-26T02:03:04.000Z",
+   "tags": [
+    "Grok Bot",
+    "memory",
+    "chats"
+   ],
+   "added_at": "2026-12-26T05:09:23-07:00",
+   "edition": "2026-12-26"
+  },
+  {
+   "id": "x-2136657882795962569",
+   "topic": "Grok Bot",
+   "subcategory": "Releases & features",
+   "title": "Enable notifications in the standalone Grok Bot app to get alerts and new features first",
+   "tip": "Turn on notifications specifically for the standalone Grok Bot app so bot alerts appear there first instead of the main Grok app; the standalone app also receives the latest Grok Bot features first.",
+   "author": "Baconbrix",
+   "date": "2026-12-26",
+   "source_url": "https://x.com/Baconbrix/status/2136657882795962569",
+   "source_type": "post",
+   "source_id": "x-2136657882795962569",
+   "posted_at": "2026-12-26T02:58:31.000Z",
+   "tags": [
+    "Grok Bot",
+    "notifications",
+    "iOS"
+   ],
+   "added_at": "2026-12-26T05:09:23-07:00",
+   "edition": "2026-12-26"
+  },
+  {
+   "id": "x-2136500060636749989",
+   "topic": "Workflows",
+   "subcategory": "Remixable software",
+   "title": "Feed short videos to an agent frame by frame to prototype playable games",
+   "tip": "Ask an agent to study a short video clip (such as a Red Bull TikTok) frame by frame and turn it into a playable web game; this can produce working multiplayer prototypes in roughly three iterations.",
+   "author": "GeoffreyHuntley",
+   "date": "2026-12-25",
+   "source_url": "https://x.com/GeoffreyHuntley/status/2136503387588071550",
+   "source_type": "post",
+   "source_id": "x-2136500060636749989",
+   "posted_at": "2026-12-25T16:44:36.000Z",
+   "tags": [
+    "video",
+    "multimodal",
+    "prototyping",
+    "games"
+   ],
+   "added_at": "2026-12-26T05:09:23-07:00",
+   "edition": "2026-12-26"
   }
  ],
  "sources": [
@@ -20162,6 +20456,70 @@
    "date": "2026-12-25",
    "added_at": "2026-12-25T05:17:47-07:00",
    "edition": "2026-12-25"
+  },
+  {
+   "id": "x-2136219911873855935",
+   "type": "post",
+   "title": "Cutting agent swarm bureaucracy: fewer threads, no handoffs, shorter instructions",
+   "author": "garrytan",
+   "url": "https://x.com/garrytan/status/2136219911873855935",
+   "posted_in": "https://x.com/dexhorthy/status/2136553953068466184",
+   "date": "2026-12-24",
+   "summary": "Quoted by @dexhorthy: Garry Tan's software-factory reset after dropping from 165 simultaneous coding agent threads to 24 — capping active threads, eliminating handoffs, adding WIP limits and runaway-swarm detection, shrinking instructions and pruning skills, targeting extra AI review to irreversible harm, and tiering models by task.",
+   "added_at": "2026-12-26T05:09:23-07:00",
+   "edition": "2026-12-26"
+  },
+  {
+   "id": "x-2136603389522001983",
+   "type": "thread",
+   "title": "Two-agent pattern: main goal agent + 15-minute trajectory monitor",
+   "author": "GeoffreyHuntley",
+   "url": "https://x.com/GeoffreyHuntley/status/2136603389522001983",
+   "date": "2026-12-25",
+   "summary": "Pairing every /goal build agent with a periodic 15-minute monitoring automation on the same model that tracks trajectory and missing abstractions without putting critics in-loop, plus running autoresearch externally after the loop.",
+   "added_at": "2026-12-26T05:09:23-07:00",
+   "edition": "2026-12-26"
+  },
+  {
+   "id": "x-2136770295642079721",
+   "type": "thread",
+   "title": "Reflective learning loops: extract abstractions and encode distinctions in types",
+   "author": "GeoffreyHuntley",
+   "url": "https://x.com/GeoffreyHuntley/status/2136770295642079721",
+   "date": "2026-12-26",
+   "summary": "Automated reflective learning loop that turns repeated capability needs into reusable abstractions and encodes newly discovered engineering distinctions into the type system, challenged by counterexamples.",
+   "added_at": "2026-12-26T05:09:23-07:00",
+   "edition": "2026-12-26"
+  },
+  {
+   "id": "x-2136643928019423700",
+   "type": "post",
+   "title": "Grok Bot chats share memory across conversations",
+   "author": "Baconbrix",
+   "url": "https://x.com/Baconbrix/status/2136643928019423700",
+   "date": "2026-12-26",
+   "added_at": "2026-12-26T05:09:23-07:00",
+   "edition": "2026-12-26"
+  },
+  {
+   "id": "x-2136657882795962569",
+   "type": "post",
+   "title": "Use the standalone Grok Bot app for notifications and newest features",
+   "author": "Baconbrix",
+   "url": "https://x.com/Baconbrix/status/2136657882795962569",
+   "date": "2026-12-26",
+   "added_at": "2026-12-26T05:09:23-07:00",
+   "edition": "2026-12-26"
+  },
+  {
+   "id": "x-2136500060636749989",
+   "type": "post",
+   "title": "Convert short videos into playable games via frame-by-frame agent study",
+   "author": "GeoffreyHuntley",
+   "url": "https://x.com/GeoffreyHuntley/status/2136500060636749989",
+   "date": "2026-12-25",
+   "added_at": "2026-12-26T05:09:23-07:00",
+   "edition": "2026-12-26"
   }
  ],
  "schema_version": 2

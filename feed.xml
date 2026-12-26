@@ -5,8 +5,85 @@
   <link rel="self" type="application/atom+xml" href="https://cfmayer.github.io/ai-tips-watch/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/"/>
   <id>https://cfmayer.github.io/ai-tips-watch/</id>
-  <updated>2026-12-25T05:17:47-07:00</updated>
+  <updated>2026-12-26T05:09:23-07:00</updated>
   <author><name>Grok Bot Tips Watch</name></author>
+  <entry>
+    <title>Code quality › Codebase structure: Reflective learning loops: extract abstractions and encode distinctions in types</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2136770295642079721"/>
+    <link rel="related" href="https://x.com/GeoffreyHuntley/status/2136770295642079721"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2136770295642079721</id>
+    <published>2026-12-26T10:25:12.000Z</published>
+    <updated>2026-12-26T05:09:23-07:00</updated>
+    <author><name>@GeoffreyHuntley</name></author>
+    <category term="edition-2026-12-26"/>
+    <summary>Automated reflective learning loop that turns repeated capability needs into reusable abstractions and encodes newly discovered engineering distinctions into the type system, challenged by counterexamples.
+• Inline loop discoveries as reusable abstractions once a second app reveals shared structure: Use a reflective learning cycle where a first application builds a needed capability, a second application reveals common structure, and an automated pass extracts a reusable abstraction so future applications inherit it without re-deriving it with external intelligence.
+• Encode newly discovered engineering distinctions in the type system and test with counterexamples: When an engineering problem exposes a missing distinction, represent that distinction directly in the type system, challenge it with counterexamples, and reuse the resulting verified knowledge. (Source: https://x.com/GeoffreyHuntley/status/2136770295642079721)</summary>
+  </entry>
+  <entry>
+    <title>Grok Bot › Releases &amp; features: Use the standalone Grok Bot app for notifications and newest features</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2136657882795962569"/>
+    <link rel="related" href="https://x.com/Baconbrix/status/2136657882795962569"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2136657882795962569</id>
+    <published>2026-12-26T02:58:31.000Z</published>
+    <updated>2026-12-26T05:09:23-07:00</updated>
+    <author><name>@Baconbrix</name></author>
+    <category term="edition-2026-12-26"/>
+    <summary>• Enable notifications in the standalone Grok Bot app to get alerts and new features first: Turn on notifications specifically for the standalone Grok Bot app so bot alerts appear there first instead of the main Grok app; the standalone app also receives the latest Grok Bot features first. (Source: https://x.com/Baconbrix/status/2136657882795962569)</summary>
+  </entry>
+  <entry>
+    <title>Grok Bot › Releases &amp; features: Grok Bot chats share memory across conversations</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2136643928019423700"/>
+    <link rel="related" href="https://x.com/Baconbrix/status/2136643928019423700"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2136643928019423700</id>
+    <published>2026-12-26T02:03:04.000Z</published>
+    <updated>2026-12-26T05:09:23-07:00</updated>
+    <author><name>@Baconbrix</name></author>
+    <category term="edition-2026-12-26"/>
+    <summary>• Start separate Grok Bot chats without losing prior context: Individual Grok Bot chats already carry memory from your previous chats, making separate chats behave very similarly to messaging the main bot for each conversation. (Source: https://x.com/Baconbrix/status/2136643928019423700)</summary>
+  </entry>
+  <entry>
+    <title>Workflows › Automation loops: Two-agent pattern: main goal agent + 15-minute trajectory monitor</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2136603389522001983"/>
+    <link rel="related" href="https://x.com/GeoffreyHuntley/status/2136603389522001983"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2136603389522001983</id>
+    <published>2026-12-25T23:21:58.000Z</published>
+    <updated>2026-12-26T05:09:23-07:00</updated>
+    <author><name>@GeoffreyHuntley</name></author>
+    <category term="edition-2026-12-26"/>
+    <summary>Pairing every /goal build agent with a periodic 15-minute monitoring automation on the same model that tracks trajectory and missing abstractions without putting critics in-loop, plus running autoresearch externally after the loop.
+• Pair each build agent with a periodic trajectory-monitoring automation: For each unit of work, run a main /goal build agent alongside a second automation every 15 minutes (using the same model) that studies the main thread&#x27;s trajectory, reports what has been built, checks directional alignment and next roadmap steps, identifies where the main agent is struggling, and sends guidance when helpful.
+• Keep critic and analysis agents out-of-loop and feed findings to the backlog: Avoid putting critics inside the build loop or actively steering the current goal; have the external analysis agent detect missing abstractions and instruct the main agent to add them at the right spot in the backlog.
+• Run autoresearch as an external post-loop optimizer: Place autoresearch outside the main build loop to optimize results once the loop finishes, rather than running it inside the loop. (Source: https://x.com/GeoffreyHuntley/status/2136603389522001983)</summary>
+  </entry>
+  <entry>
+    <title>Workflows › Remixable software: Convert short videos into playable games via frame-by-frame agent study</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2136500060636749989"/>
+    <link rel="related" href="https://x.com/GeoffreyHuntley/status/2136500060636749989"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2136500060636749989</id>
+    <published>2026-12-25T16:44:36.000Z</published>
+    <updated>2026-12-26T05:09:23-07:00</updated>
+    <author><name>@GeoffreyHuntley</name></author>
+    <category term="edition-2026-12-26"/>
+    <summary>• Feed short videos to an agent frame by frame to prototype playable games: Ask an agent to study a short video clip (such as a Red Bull TikTok) frame by frame and turn it into a playable web game; this can produce working multiplayer prototypes in roughly three iterations. (Source: https://x.com/GeoffreyHuntley/status/2136500060636749989)</summary>
+  </entry>
+  <entry>
+    <title>Software factories › Architecture &amp; orchestration: Cutting agent swarm bureaucracy: fewer threads, no handoffs, shorter instructions</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2136219911873855935"/>
+    <link rel="related" href="https://x.com/garrytan/status/2136219911873855935"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2136219911873855935</id>
+    <published>2026-12-24T21:58:10.000Z</published>
+    <updated>2026-12-26T05:09:23-07:00</updated>
+    <author><name>@garrytan</name></author>
+    <category term="edition-2026-12-26"/>
+    <summary>Quoted by @dexhorthy: Garry Tan&#x27;s software-factory reset after dropping from 165 simultaneous coding agent threads to 24 — capping active threads, eliminating handoffs, adding WIP limits and runaway-swarm detection, shrinking instructions and pruning skills, targeting extra AI review to irreversible harm, and tiering models by task.
+• Cap active coding agent threads to reduce churn and test waste: Set a hard cap on concurrent coding agent threads (such as 10 active threads); dropping from 165 simultaneous threads to 24 merged the same volume (87 vs. 86 changes over 17 hours) with 69% fewer test runs (237 vs. 775).
+• Require single-agent ownership through merge and enforce a queue WIP limit: Have whichever agent writes a change land it with no handoffs, and pause starting new work whenever finished changes pile up waiting to merge (for example, more than 10 waiting).
+• Add a runaway-swarm detector to halt unproductive token burn: Run an automated runaway-swarm detector that stops spawning new agents whenever active agents are burning tokens without landing work.
+• Keep agent instructions short and delete skills that do not earn their cost: Aggressively trim the instruction page that drives your agents (for example, shrinking 27 KB down to 6 KB) and delete skills that add bloat without paying for themselves (such as removing 3 skills totaling 23,869 lines).
+• Reserve extra AI review for irreversible or high-harm changes: Apply extra AI code-review passes selectively to changes whose harm cannot be undone instead of running heavy review on every routine diff.
+• Tier models by task: cheap models for small fixes and research, stronger models for review: Use a cheaper, faster model (such as particle-1) to write small fixes or grind through research, and have a stronger model (such as Opus) read the fix once or review the research notes. (Source: https://x.com/garrytan/status/2136219911873855935)</summary>
+  </entry>
   <entry>
     <title>Testing &amp; verification › Property-based, fuzzing &amp; formal: Executable mathematics and falsification loops for self-improving compilers (Seed)</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2136372669805379975"/>
@@ -679,84 +756,5 @@
     <author><name>@ericzakariasson</name></author>
     <category term="edition-2026-12-18"/>
     <summary>• Scroll left in chat to reveal message timestamps: Scroll left in a Grok Bot chat thread to display timestamps along the right side of messages. (Source: https://x.com/ericzakariasson/status/2133643900220997926)</summary>
-  </entry>
-  <entry>
-    <title>Models &amp; evaluation › Benchmarking &amp; evaluation: Neon vs Opus: we measured what benchmarks can&#x27;t tell you</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2133643515230085501"/>
-    <link rel="related" href="https://x.com/lucaskamadakim/status/2133643515230085501"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2133643515230085501</id>
-    <published>2026-12-17T19:20:29.000Z</published>
-    <updated>2026-12-18T05:22:50-07:00</updated>
-    <author><name>@lucaskamadakim</name></author>
-    <category term="edition-2026-12-18"/>
-    <summary>Cognition&#x27;s live-traffic evaluation of Devin Bot sessions (shared by @swyx): measuring automated LLM-judged interaction signals (task completion, user corrections, scope overreach, external blockers, repeated instructions, status nudges) beyond static coding benchmarks.
-• Evaluate models on live interaction signals, not just coding benchmarks: Models with similar coding benchmark scores can feel very different in live sessions. Pair PR merge rates with automated LLM-judged interaction metrics: full task completion, user corrections, scope overreach complaints, external blockers, repeated instructions, and status nudges. (Source: https://x.com/lucaskamadakim/status/2133643515230085501)</summary>
-  </entry>
-  <entry>
-    <title>Workflows › Automation loops: Autoresearch in Factory Workstreams</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2133638788597600540"/>
-    <link rel="related" href="https://x.com/factory/status/2133638788597600540"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2133638788597600540</id>
-    <published>2026-12-17T19:01:42.000Z</published>
-    <updated>2026-12-18T05:22:50-07:00</updated>
-    <author><name>@factory</name></author>
-    <category term="edition-2026-12-18"/>
-    <summary>62-second intro to Autoresearch in Workstreams: bounding parallel experiment fleets with one metric, explicit guardrails, and a spend budget, tracking failed attempts, and requiring verification before shipping.
-• Bound autonomous multi-agent optimization with one metric, guardrails, and a budget: Before fanning out parallel agent experiment fleets, agree on three strict constraints: one target metric (e.g., latency, eval score, or error rate, 0:04), explicit guardrails, and a spend budget. Track every failed experiment and require verification before shipping a win so agents don&#x27;t drift, settle for a small local win, or burn runaway budget. (Source: https://x.com/factory/status/2133638788597600540)</summary>
-  </entry>
-  <entry>
-    <title>Grok Bot › Releases &amp; features: Grok Bot 1.12.1: PR cards, 3D cross-sections, and exit shortcuts</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-url-grok-bot-1-12-1"/>
-    <link rel="related" href="https://grok.com/product/bot/changelog"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-url-grok-bot-1-12-1</id>
-    <published>2026-12-17T18:51:47.000Z</published>
-    <updated>2026-12-18T05:22:50-07:00</updated>
-    <author><name>@ericzakariasson</name></author>
-    <category term="edition-2026-12-18"/>
-    <summary>Grok Bot 1.12.1 release (includes 1.12.0): live PR cards in chat, code block line-wrap toggle, 3D viewer cross-sections with comment pins, configurable fullscreen computer exit shortcut, cloud agents on Ubuntu/blank machines, Slack Team Bot upgrades, and zip file listing without a computer.
-• Live PR cards in chat and code block line wrap: Grok Bot 1.12.1 renders pull request links in chat as live cards showing title, status, repository, author, branches, and added/removed lines, and adds a Wrap lines toggle to code blocks.
-• Slice 3D models with cross-sections and comment pins: In the fullscreen 3D viewer, use Cross-section to cut a model along the X, Y, or Z axis so you can inspect the interior and place comment pins directly on the cut face.
-• Customize fullscreen computer exit shortcut and focus chat with Ctrl/Cmd+L: Choose your fullscreen computer exit shortcut in Settings › General › Input (double-tap Option/Alt, double-tap Control, or Shift+Escape), and press Ctrl+L or Cmd+L to focus chat or add selected text to your prompt.
-• Start cloud agents on Ubuntu or blank machines and inspect zips without a computer: A Bot can launch a cloud agent on Ubuntu or on a blank machine with no repository (the approval card names the platform), and on a turn with no computer it can list file names and sizes inside an uploaded zip.
-• Team Bots can message other Team Bots in Slack and share a computer across chats: A team Bot in Slack can message another team Bot you chat with, owners and managers can edit a team Bot&#x27;s name, title, description, or picture from Slack, and a team Bot can work on its shared computer in both its main chat and 1:1 chats. (Source: https://grok.com/product/bot/changelog)</summary>
-  </entry>
-  <entry>
-    <title>Workflows › Delegation &amp; agent teams: The State of Agent Engineering (Harrison Chase &amp; Julia Schottenstein)</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-yt-SX1e13JPYvA"/>
-    <link rel="related" href="https://www.youtube.com/watch?v=SX1e13JPYvA"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-yt-SX1e13JPYvA</id>
-    <published>2026-12-17T18:42:20.000Z</published>
-    <updated>2026-12-18T05:22:50-07:00</updated>
-    <author><name>@latentspacepod</name></author>
-    <category term="edition-2026-12-18"/>
-    <summary>80-minute Latent Space podcast with LangChain&#x27;s Harrison Chase and Julia Schottenstein (replied to by @swyx): bounded goals vs. rigid tasks, live Org Harnesses instead of stale vector lakes, per-user cost/identity governance, scoped memory, and procedural skills vs. context facts.
-• Orient agents around bounded goals with explicit success guardrails: Move from rigid step-by-step tasks to broader goals (12:31), but always define explicit success criteria and guardrails so an open-ended goal like &#x27;eliminate all bugs&#x27; doesn&#x27;t misalign (18:19, 19:30). Treat agents like interns with feedback loops focused on tacit human knowledge (15:34, 17:12).
-• Build a live Org Harness instead of cloning company data into a vector lake: Give agents skills and tools to query live systems of record on demand instead of syncing company data into a stale vector database (24:43), backed by per-user/team cost limits and explicit identity/authorization controls (6:55).
-• Separate memory by scope and update procedural skills rather than stuffing facts: Separate user-level memory (personal preferences) from agent/org-level memory (institutional knowledge, 38:31), and when an agent needs to learn how to perform a new task reliably, update its procedural skills (code and tool logic) rather than stuffing more facts into context-window memory (45:19). (Source: https://www.youtube.com/watch?v=SX1e13JPYvA)</summary>
-  </entry>
-  <entry>
-    <title>Grok Bot › Connectors &amp; apps: Avoiding duplicate Slack runs in Grok Bot</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2133622427288739912"/>
-    <link rel="related" href="https://x.com/ericzakariasson/status/2133622427288739912"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2133622427288739912</id>
-    <published>2026-12-17T17:56:41.000Z</published>
-    <updated>2026-12-18T05:22:50-07:00</updated>
-    <author><name>@ericzakariasson</name></author>
-    <category term="edition-2026-12-18"/>
-    <summary>• Use only a listener routine in Slack to avoid double-firing: Slack channel chats run in separate sessions from the Grok Bot app, so enabling both the Slack app and a listener routine causes duplicate runs. Stick to just the listener routine to prevent double-firing while keeping teammates in the loop. (Source: https://x.com/ericzakariasson/status/2133622427288739912)</summary>
-  </entry>
-  <entry>
-    <title>Software factories › Architecture &amp; orchestration: Hands-on With Factory Workstreams</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-broadcast-2ZBJgKBapeErgW"/>
-    <link rel="related" href="https://x.com/i/broadcasts/2ZBJgKBapeErgW"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-broadcast-2ZBJgKBapeErgW</id>
-    <published>2026-12-17T17:23:14.000Z</published>
-    <updated>2026-12-18T05:22:50-07:00</updated>
-    <author><name>@dexhorthy</name></author>
-    <category term="edition-2026-12-18"/>
-    <summary>37-minute broadcast by @dexhorthy exploring Factory Workstreams: hierarchical orchestrator/worker/subagent swarms, shared Task objects and structured markdown state, pairing CVE remediation with inbound PR gates, conceptual PR pushback, and permission boundaries for parallel experiments.
-• Coordinate agent swarms through shared Tasks and structured markdown tables: Structure multi-agent swarms hierarchically—orchestrator → workers → read-only subagents (9:02)—and share state laterally via centralized Task objects and structured markdown documents (such as dependency/CVE upgrade tables, 11:18) instead of isolated chat contexts.
-• Pair threshold-based CVE remediation with an inbound PR security gate: When automating backlog remediation with explicit thresholds (e.g., keep high/critical CVEs under 10 and proactively open PRs when exceeded, 5:59) plus scheduled cron audits (14:33), turn on automated security review on all new PRs simultaneously so humans don&#x27;t merge fresh regressions while the agent cleans up.
-• Steer agent PRs with high-level architectural pushback and permission gates: Pause high-risk changes (like security configs) in an `IN REVIEW` gate (17:38), give high-level conceptual feedback instead of line-by-line edits and send it back to the swarm to redesign (22:17), and require agents to confirm execution boundaries before fanning out large parallel experiment batches (28:09). (Source: https://x.com/i/broadcasts/2ZBJgKBapeErgW)</summary>
   </entry>
 </feed>
