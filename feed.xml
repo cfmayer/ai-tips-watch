@@ -5,8 +5,46 @@
   <link rel="self" type="application/atom+xml" href="https://cfmayer.github.io/ai-tips-watch/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/"/>
   <id>https://cfmayer.github.io/ai-tips-watch/</id>
-  <updated>2026-12-26T05:09:23-07:00</updated>
+  <updated>2026-12-27T05:08:20-07:00</updated>
   <author><name>Grok Bot Tips Watch</name></author>
+  <entry>
+    <title>Testing &amp; verification › Property-based, fuzzing &amp; formal: Seed&#x27;s self-repair loop keeps the failed spec in an evidence ledger</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2137057788715303211"/>
+    <link rel="related" href="https://x.com/GeoffreyHuntley/status/2137057788715303211"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2137057788715303211</id>
+    <published>2026-12-27T05:27:36.000Z</published>
+    <updated>2026-12-27T05:08:20-07:00</updated>
+    <author><name>@GeoffreyHuntley</name></author>
+    <category term="edition-2026-12-27"/>
+    <summary>Screenshot of a Seed agent report: a byte-handling repair tested across all 256 byte values failed at 0x80, the failed specification was kept, a new one was introduced, and a byte type was separated from a token type so the compiler rejects the mix-up.
+• Keep failed specs next to revised ones so later agents see what guarantee changed: When an exhaustive check (here, all 256 byte values) breaks an agent&#x27;s repair, keep the failed specification and add a revised one instead of overwriting it; record both judgments in an evidence ledger so a future agent can see which guarantee changed before deciding whether to adopt the repair.
+• Split look-alike values into distinct types so the compiler catches the mix-up: When a bug comes from two concepts sharing one representation (a single byte vs a whole token), give each its own type (WantedByte vs WantedToken) so the compiler rejects one where the other is required; note any constructor that still accepts arbitrary input as a remaining gap. (Source: https://x.com/GeoffreyHuntley/status/2137057788715303211)</summary>
+  </entry>
+  <entry>
+    <title>Workflows › Delegation &amp; agent teams: Fork slow-moving upstreams and let an agent maintain the fork</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2136905216138350966"/>
+    <link rel="related" href="https://x.com/GeoffreyHuntley/status/2136905216138350966"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2136905216138350966</id>
+    <published>2026-12-26T19:21:19.000Z</published>
+    <updated>2026-12-27T05:08:20-07:00</updated>
+    <author><name>@GeoffreyHuntley</name></author>
+    <category term="edition-2026-12-27"/>
+    <summary>• Fork slow-moving upstreams and let an agent maintain the fork: When an upstream language or tool moves at committee pace, fork it, make the improvements you need, and have an agent keep your fork maintained automatically. (Source: https://x.com/GeoffreyHuntley/status/2136905216138350966)</summary>
+  </entry>
+  <entry>
+    <title>Grok Bot › Teams &amp; delegation: Handing game builds and deploys to a bot with @bot replies</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2136828244716638708"/>
+    <link rel="related" href="https://x.com/GeoffreyHuntley/status/2136828244716638708"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2136828244716638708</id>
+    <published>2026-12-26T14:13:04.000Z</published>
+    <updated>2026-12-27T05:08:20-07:00</updated>
+    <author><name>@GeoffreyHuntley</name></author>
+    <category term="edition-2026-12-27"/>
+    <summary>@GeoffreyHuntley replies to posts with @bot instructions that route work to the agent on his labs VM (and on to pi): build a base-jumping game from a video, package and serve a repo at a domain via Cloudflare, and how to sample frames when turning movies into games. About two hours after the game request he posted the result, Wing Line, a Dubai wingsuit-racing web game (15 s gameplay clip, watched; it shows no prompts or tool UI).
+• Ask the bot to deploy by pointing at an existing setup and to report DNS changes: To get a repo deployed, tell the bot to package it and serve it at a domain &quot;similar to&quot; a site already running on the same VM, name the provider (Cloudflare), and ask it to tell you what DNS changes are required, if any, so the step only you can do comes back to you.
+• Write @bot handoffs as a full brief: who does it, the input, the skill, the bar: When you hand a build to your bot from an X reply, name the agent or machine that should do it (&quot;tell labs.ghuntley.com to tell pi...&quot;), the input (&quot;study this video frame by frame&quot;), the skill to use (&quot;use the steam trailer skill&quot;), and the requirements (AAA visual quality, multiplayer through the multiplayer SDK).
+• Turning a movie into a game: sample every 5th frame plus the subtitles: When asking an agent to rebuild a film as a playable game, tell it to deliberately study every 5 frames and the subtitles rather than the whole video at once. (Source: https://x.com/GeoffreyHuntley/status/2136828244716638708)</summary>
+  </entry>
   <entry>
     <title>Code quality › Codebase structure: Reflective learning loops: extract abstractions and encode distinctions in types</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2136770295642079721"/>
@@ -715,46 +753,5 @@
     <summary>72-second walkthrough of Warp&#x27;s engineering and growth factories defined as declarative state machines in factory.yaml, when to split factories (teams, MCPs, secrets), and their scheduled computer-use QA pipeline.
 • Model factory workflows as YAML state machines and split only by team, MCPs, or secrets: Define multi-stage pipelines (`triage → spec → implement → security-check → review → deploy`, 0:36) as declarative state machines in a repo-managed `factory.yaml` (Open Factory Spec) rather than loose prompts. Keep one unified factory per broad team—with downstream teams extending a stable config—and split into separate factories only when teams, required MCP tools, or secrets diverge (0:28).
 • Schedule a computer-use QA pipeline that files bugs back into your engineering factory: Add a disconnected scheduled QA workflow inside your engineering factory that navigates staging with computer use a couple times a week to uncover bugs and automatically file issues for the main pipeline to triage and fix (0:56). (Source: https://x.com/BHolmesDev/status/2133711672233877708)</summary>
-  </entry>
-  <entry>
-    <title>Prompting › Prompt templates: AI That Works: Reviewing @xQc&#x27;s vibecoding highlights &amp; patterns</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-yt-Ruyvq86I-AE"/>
-    <link rel="related" href="https://www.youtube.com/watch?v=Ruyvq86I-AE"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-yt-Ruyvq86I-AE</id>
-    <published>2026-12-17T23:18:47.000Z</published>
-    <updated>2026-12-18T05:22:50-07:00</updated>
-    <author><name>@dexhorthy</name></author>
-    <category term="edition-2026-12-18"/>
-    <summary>44-minute AI That Works episode with @dexhorthy and @vaibcode analyzing @xQc&#x27;s vibecoding workflow: Design Shotgun iteration, native voice transcription, letting models pick sub-agent counts, muting interim updates, optimizing flow over utilization, live playtesting, decision review queues, and project glossaries.
-• Use the Design Shotgun pattern instead of upfront prompt perfection: Spend your brainpower on iteration, not crafting one perfect upfront prompt (8:16). Ask the model to generate 10 distinct versions on one page—or clearly numbered Options 1, 2, and 3—pick or blend what works visually, and ask for 10 more iterations inspired by your picks (9:40).
-• Use native voice transcription instead of text-polishing tools: When dictating prompts, prefer the model&#x27;s native transcriber over text-polishing wrappers: preserving stutters and filler words gives the model signal about your technical level so it calibrates its explanations appropriately (13:18).
-• Let the model pick sub-agent count and mute interim updates on long runs: Prompt &#x27;you decide how to break up the work and how many agents to use&#x27; instead of micromanaging sub-agent counts (18:30), keep one main thread active to steer background agents (21:46), and tell sub-agents to turn off interim status messages on long unattended runs—progress chatter can burn ~5% of time and tokens (23:31).
-• Optimize for flow over maximum parallel agent utilization and playtest live: Avoid overclocking parallel agents just to maximize utilization—it piles up unreviewed work-in-progress at your bottlenecks (26:26). Sync parallel agents through Git (29:21) and split your time between prompting and actively playtesting the running app to break it and surface bugs immediately (31:28).
-• Use a decision review queue, live glossary, and conversational translator: Avoid question fatigue by having the agent queue multiple-choice decisions or proceed with reviewable defaults (32:48), keep a visible project glossary so your terminology stays consistent across sessions (33:20), and use a conversational model as a translator—or prompt &#x27;talk back to me like I talk to you&#x27; (40:53)—when a specialized coding model gets too technical (37:49). (Source: https://www.youtube.com/watch?v=Ruyvq86I-AE)</summary>
-  </entry>
-  <entry>
-    <title>Testing &amp; verification › Runtime &amp; end-to-end checks: Warp Learn Unit 3: Evaluating coding agent quality</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2133665670822756472"/>
-    <link rel="related" href="https://x.com/BHolmesDev/status/2133665670822756472"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2133665670822756472</id>
-    <published>2026-12-17T20:48:32.000Z</published>
-    <updated>2026-12-18T05:22:50-07:00</updated>
-    <author><name>@BHolmesDev</name></author>
-    <category term="edition-2026-12-18"/>
-    <summary>69-second overview of Warp Learn Unit 3: visual proof in PRs, Compute/Platform/Inference spend tracking, LLM-judged efficiency rubrics, self-improvement PRs for SKILL.md and runner configs, and replay benchmarks plotting correctness vs. cost.
-• Have agents attach a Visual proof section to UI pull requests: Require agents to verify their own UI changes step by step and embed screenshots and video recordings in a &#x27;Visual proof&#x27; PR section (0:11) so human reviewers can confirm behavior without checking out the branch.
-• Score factory runs on efficiency and let agents PR their own skill/runner fixes: Track Compute, Platform, and Inference spend (0:33), score past runs with an LLM judge efficiency rubric that penalizes rework and extra iteration cycles across the task tree (0:39), and run a self-improvement loop where agents mine failed runs to open PRs fixing `SKILL.md` and runner configs—for example enforcing build-before-test order and `grep` fallbacks when semantic search fails (0:44).
-• Replay historical factory tasks to plot correctness against average cost: Benchmark model and worker config changes by replaying real past factory tasks and plotting correctness vs. average cost on a scatter plot (0:54) to pick the right quality-cost trade-off for your team. (Source: https://x.com/BHolmesDev/status/2133665670822756472)</summary>
-  </entry>
-  <entry>
-    <title>Grok Bot › Releases &amp; features: Viewing message timestamps in Grok Bot</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2133643900220997926"/>
-    <link rel="related" href="https://x.com/ericzakariasson/status/2133643900220997926"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2133643900220997926</id>
-    <published>2026-12-17T19:22:01.000Z</published>
-    <updated>2026-12-18T05:22:50-07:00</updated>
-    <author><name>@ericzakariasson</name></author>
-    <category term="edition-2026-12-18"/>
-    <summary>• Scroll left in chat to reveal message timestamps: Scroll left in a Grok Bot chat thread to display timestamps along the right side of messages. (Source: https://x.com/ericzakariasson/status/2133643900220997926)</summary>
   </entry>
 </feed>

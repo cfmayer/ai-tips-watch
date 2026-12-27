@@ -6,7 +6,7 @@
   "scope_short": "Grok Bot, Cursor, agent skills, prompting and AI coding workflows",
   "scope_about": "Grok Bot and other AI tools (coding agents, Cursor, Claude Code, Codex, agent skills, prompting and workflows)"
  },
- "last_run": "2026-12-26T05:09:23-07:00",
+ "last_run": "2026-12-27T05:08:20-07:00",
  "window": {
   "start": "2026-11-12",
   "end": "2026-11-19"
@@ -323,6 +323,14 @@
    "window": "2026-12-25T12:05Z/2026-12-26T12:06Z",
    "tips_added": 14,
    "sources_added": 6,
+   "source_summaries_updated": 0
+  },
+  {
+   "at": "2026-12-27T05:08:20-07:00",
+   "edition": "2026-12-27",
+   "window": "2026-12-26T12:06Z/2026-12-27T12:06Z",
+   "tips_added": 6,
+   "sources_added": 3,
    "source_summaries_updated": 0
   }
  ],
@@ -16074,6 +16082,131 @@
    ],
    "added_at": "2026-12-26T05:09:23-07:00",
    "edition": "2026-12-26"
+  },
+  {
+   "id": "x-2136828244716638708",
+   "topic": "Grok Bot",
+   "subcategory": "Teams & delegation",
+   "title": "Write @bot handoffs as a full brief: who does it, the input, the skill, the bar",
+   "tip": "When you hand a build to your bot from an X reply, name the agent or machine that should do it (\"tell labs.ghuntley.com to tell pi...\"), the input (\"study this video frame by frame\"), the skill to use (\"use the steam trailer skill\"), and the requirements (AAA visual quality, multiplayer through the multiplayer SDK).",
+   "author": "GeoffreyHuntley",
+   "date": "2026-12-26",
+   "source_url": "https://x.com/GeoffreyHuntley/status/2136828244716638708",
+   "source_type": "post",
+   "source_id": "x-2136828244716638708",
+   "posted_at": "2026-12-26T14:15:28.000Z",
+   "tags": [
+    "@bot",
+    "delegation",
+    "skills",
+    "games"
+   ],
+   "added_at": "2026-12-27T05:08:20-07:00",
+   "edition": "2026-12-27"
+  },
+  {
+   "id": "x-2136827640627794311",
+   "topic": "Grok Bot",
+   "subcategory": "Teams & delegation",
+   "title": "Ask the bot to deploy by pointing at an existing setup and to report DNS changes",
+   "tip": "To get a repo deployed, tell the bot to package it and serve it at a domain \"similar to\" a site already running on the same VM, name the provider (Cloudflare), and ask it to tell you what DNS changes are required, if any, so the step only you can do comes back to you.",
+   "author": "GeoffreyHuntley",
+   "date": "2026-12-26",
+   "source_url": "https://x.com/GeoffreyHuntley/status/2136827640627794311",
+   "source_type": "post",
+   "source_id": "x-2136828244716638708",
+   "posted_at": "2026-12-26T14:13:04.000Z",
+   "tags": [
+    "@bot",
+    "deploy",
+    "DNS",
+    "Cloudflare"
+   ],
+   "added_at": "2026-12-27T05:08:20-07:00",
+   "edition": "2026-12-27"
+  },
+  {
+   "id": "x-2136860243187610060",
+   "topic": "Workflows",
+   "subcategory": "Remixable software",
+   "title": "Turning a movie into a game: sample every 5th frame plus the subtitles",
+   "tip": "When asking an agent to rebuild a film as a playable game, tell it to deliberately study every 5 frames and the subtitles rather than the whole video at once.",
+   "author": "GeoffreyHuntley",
+   "date": "2026-12-26",
+   "source_url": "https://x.com/GeoffreyHuntley/status/2136860243187610060",
+   "source_type": "post",
+   "source_id": "x-2136828244716638708",
+   "posted_at": "2026-12-26T16:22:37.000Z",
+   "tags": [
+    "video",
+    "frames",
+    "subtitles",
+    "games"
+   ],
+   "added_at": "2026-12-27T05:08:20-07:00",
+   "edition": "2026-12-27"
+  },
+  {
+   "id": "x-2136905216138350966",
+   "topic": "Workflows",
+   "subcategory": "Delegation & agent teams",
+   "title": "Fork slow-moving upstreams and let an agent maintain the fork",
+   "tip": "When an upstream language or tool moves at committee pace, fork it, make the improvements you need, and have an agent keep your fork maintained automatically.",
+   "credit": "Quoting @zeeg on Rust compile times",
+   "author": "GeoffreyHuntley",
+   "date": "2026-12-26",
+   "source_url": "https://x.com/GeoffreyHuntley/status/2136905216138350966",
+   "source_type": "post",
+   "source_id": "x-2136905216138350966",
+   "posted_at": "2026-12-26T19:21:19.000Z",
+   "tags": [
+    "forks",
+    "maintenance",
+    "agents"
+   ],
+   "added_at": "2026-12-27T05:08:20-07:00",
+   "edition": "2026-12-27"
+  },
+  {
+   "id": "x-2137057788715303211",
+   "topic": "Testing & verification",
+   "subcategory": "Property-based, fuzzing & formal",
+   "title": "Keep failed specs next to revised ones so later agents see what guarantee changed",
+   "tip": "When an exhaustive check (here, all 256 byte values) breaks an agent's repair, keep the failed specification and add a revised one instead of overwriting it; record both judgments in an evidence ledger so a future agent can see which guarantee changed before deciding whether to adopt the repair.",
+   "author": "GeoffreyHuntley",
+   "date": "2026-12-27",
+   "source_url": "https://x.com/GeoffreyHuntley/status/2137057788715303211",
+   "source_type": "post",
+   "source_id": "x-2137057788715303211",
+   "posted_at": "2026-12-27T05:27:36.000Z",
+   "tags": [
+    "specs",
+    "evidence",
+    "exhaustive testing",
+    "self-repair"
+   ],
+   "added_at": "2026-12-27T05:08:20-07:00",
+   "edition": "2026-12-27"
+  },
+  {
+   "id": "x-2137057788715303211-2",
+   "topic": "Code quality",
+   "subcategory": "Codebase structure",
+   "title": "Split look-alike values into distinct types so the compiler catches the mix-up",
+   "tip": "When a bug comes from two concepts sharing one representation (a single byte vs a whole token), give each its own type (WantedByte vs WantedToken) so the compiler rejects one where the other is required; note any constructor that still accepts arbitrary input as a remaining gap.",
+   "author": "GeoffreyHuntley",
+   "date": "2026-12-27",
+   "source_url": "https://x.com/GeoffreyHuntley/status/2137057788715303211",
+   "source_type": "post",
+   "source_id": "x-2137057788715303211",
+   "posted_at": "2026-12-27T05:27:36.000Z",
+   "tags": [
+    "types",
+    "compiler",
+    "self-repair"
+   ],
+   "added_at": "2026-12-27T05:08:20-07:00",
+   "edition": "2026-12-27"
   }
  ],
  "sources": [
@@ -20520,6 +20653,38 @@
    "date": "2026-12-25",
    "added_at": "2026-12-26T05:09:23-07:00",
    "edition": "2026-12-26"
+  },
+  {
+   "id": "x-2136828244716638708",
+   "type": "thread",
+   "title": "Handing game builds and deploys to a bot with @bot replies",
+   "author": "GeoffreyHuntley",
+   "url": "https://x.com/GeoffreyHuntley/status/2136828244716638708",
+   "date": "2026-12-26",
+   "summary": "@GeoffreyHuntley replies to posts with @bot instructions that route work to the agent on his labs VM (and on to pi): build a base-jumping game from a video, package and serve a repo at a domain via Cloudflare, and how to sample frames when turning movies into games. About two hours after the game request he posted the result, Wing Line, a Dubai wingsuit-racing web game (15 s gameplay clip, watched; it shows no prompts or tool UI).",
+   "note": "Result post: https://x.com/GeoffreyHuntley/status/2136860164016034296",
+   "added_at": "2026-12-27T05:08:20-07:00",
+   "edition": "2026-12-27"
+  },
+  {
+   "id": "x-2136905216138350966",
+   "type": "post",
+   "author": "GeoffreyHuntley",
+   "url": "https://x.com/GeoffreyHuntley/status/2136905216138350966",
+   "date": "2026-12-26",
+   "added_at": "2026-12-27T05:08:20-07:00",
+   "edition": "2026-12-27"
+  },
+  {
+   "id": "x-2137057788715303211",
+   "type": "post",
+   "title": "Seed's self-repair loop keeps the failed spec in an evidence ledger",
+   "author": "GeoffreyHuntley",
+   "url": "https://x.com/GeoffreyHuntley/status/2137057788715303211",
+   "date": "2026-12-27",
+   "summary": "Screenshot of a Seed agent report: a byte-handling repair tested across all 256 byte values failed at 0x80, the failed specification was kept, a new one was introduced, and a byte type was separated from a token type so the compiler rejects the mix-up.",
+   "added_at": "2026-12-27T05:08:20-07:00",
+   "edition": "2026-12-27"
   }
  ],
  "schema_version": 2
