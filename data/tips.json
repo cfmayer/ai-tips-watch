@@ -6,7 +6,7 @@
   "scope_short": "Grok Bot, Cursor, agent skills, prompting and AI coding workflows",
   "scope_about": "Grok Bot and other AI tools (coding agents, Cursor, Claude Code, Codex, agent skills, prompting and workflows)"
  },
- "last_run": "2026-12-27T05:08:20-07:00",
+ "last_run": "2026-12-28T05:04:01-07:00",
  "window": {
   "start": "2026-11-12",
   "end": "2026-11-19"
@@ -330,6 +330,14 @@
    "edition": "2026-12-27",
    "window": "2026-12-26T12:06Z/2026-12-27T12:06Z",
    "tips_added": 6,
+   "sources_added": 3,
+   "source_summaries_updated": 0
+  },
+  {
+   "at": "2026-12-28T05:04:01-07:00",
+   "edition": "2026-12-28",
+   "window": "2026-12-27T12:06Z/2026-12-28T12:05Z",
+   "tips_added": 3,
    "sources_added": 3,
    "source_summaries_updated": 0
   }
@@ -16207,6 +16215,64 @@
    ],
    "added_at": "2026-12-27T05:08:20-07:00",
    "edition": "2026-12-27"
+  },
+  {
+   "id": "x-2137384919827664984",
+   "topic": "Agent skills & setup",
+   "subcategory": "Skill packs & updates",
+   "title": "Retire a skill once its judgment has become an exact check",
+   "tip": "Build so skills can be deleted automatically: when a skill's judgment (for example, \"does this generator cover its intended domain?\") can be replaced by an exact, executable check, run the check instead and let the system drop the skill.",
+   "author": "GeoffreyHuntley",
+   "date": "2026-12-28",
+   "source_url": "https://x.com/GeoffreyHuntley/status/2137384919827664984",
+   "source_type": "post",
+   "source_id": "x-2137384919827664984",
+   "posted_at": "2026-12-28T03:07:00.000Z",
+   "tags": [
+    "skills",
+    "verification"
+   ],
+   "added_at": "2026-12-28T05:04:01-07:00",
+   "edition": "2026-12-28"
+  },
+  {
+   "id": "x-2137233357679608167",
+   "topic": "Software factories",
+   "subcategory": "Measurement & improvement",
+   "title": "Spend intelligence on a hard problem once, then make it checkable",
+   "tip": "After an agent works through a hard problem, turn the part you now understand into something the next computer can check and run, so the project gets better even when the model doesn't change.",
+   "author": "GeoffreyHuntley",
+   "date": "2026-12-27",
+   "source_url": "https://x.com/GeoffreyHuntley/status/2137233357679608167",
+   "source_type": "post",
+   "source_id": "x-2137233357679608167",
+   "posted_at": "2026-12-27T17:05:00.000Z",
+   "tags": [
+    "verification",
+    "compounding"
+   ],
+   "added_at": "2026-12-28T05:04:01-07:00",
+   "edition": "2026-12-28"
+  },
+  {
+   "id": "x-2137367698933956905",
+   "topic": "Testing & verification",
+   "subcategory": "Property-based, fuzzing & formal",
+   "title": "Ask what-if failure questions and let the agent simulate them",
+   "tip": "Pose a load-and-failure question (\"what if 10,000 clients upload at once and the disk fills halfway?\") and have the agent build an isolated world with simulated clients, virtual storage, injected faults and required properties; shrink any failure to the smallest reproducer, fix it, and keep it as an executable regression test.",
+   "author": "GeoffreyHuntley",
+   "date": "2026-12-28",
+   "source_url": "https://x.com/GeoffreyHuntley/status/2137367698933956905",
+   "source_type": "post",
+   "source_id": "x-2137367698933956905",
+   "posted_at": "2026-12-28T01:59:00.000Z",
+   "tags": [
+    "simulation",
+    "fault-injection",
+    "regression"
+   ],
+   "added_at": "2026-12-28T05:04:01-07:00",
+   "edition": "2026-12-28"
   }
  ],
  "sources": [
@@ -20685,6 +20751,37 @@
    "summary": "Screenshot of a Seed agent report: a byte-handling repair tested across all 256 byte values failed at 0x80, the failed specification was kept, a new one was introduced, and a byte type was separated from a token type so the compiler rejects the mix-up.",
    "added_at": "2026-12-27T05:08:20-07:00",
    "edition": "2026-12-27"
+  },
+  {
+   "id": "x-2137384919827664984",
+   "type": "post",
+   "author": "GeoffreyHuntley",
+   "url": "https://x.com/GeoffreyHuntley/status/2137384919827664984",
+   "date": "2026-12-28",
+   "title": "Skill hygiene: let the system delete skills it has turned into exact checks",
+   "summary": "Screenshot of a Seed report, \"4. Skill hygiene\": an agent used to reason about whether a generator covered its intended domain; Seed now runs an exact check for that domain across two experimental callers, which the report calls transferring engineering judgment into executable knowledge.",
+   "added_at": "2026-12-28T05:04:01-07:00",
+   "edition": "2026-12-28"
+  },
+  {
+   "id": "x-2137233357679608167",
+   "type": "post",
+   "author": "GeoffreyHuntley",
+   "url": "https://x.com/GeoffreyHuntley/status/2137233357679608167",
+   "date": "2026-12-27",
+   "added_at": "2026-12-28T05:04:01-07:00",
+   "edition": "2026-12-28"
+  },
+  {
+   "id": "x-2137367698933956905",
+   "type": "post",
+   "author": "GeoffreyHuntley",
+   "url": "https://x.com/GeoffreyHuntley/status/2137367698933956905",
+   "date": "2026-12-28",
+   "title": "Ask the agent to build a simulated failure world and shrink the counterexample",
+   "summary": "Sketch of an experiment spec (StorageExhaustion: 10,000 clients, 100GiB storage, injected diskFull/clientDisconnect/delayedWrites/partialReads, required properties such as noFalseSuccess and boundedMemory). The system finds a smallest reproducer, the agent repairs the code, and the failure is kept as an executable regression.",
+   "added_at": "2026-12-28T05:04:01-07:00",
+   "edition": "2026-12-28"
   }
  ],
  "schema_version": 2
