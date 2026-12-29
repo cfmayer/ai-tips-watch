@@ -5,8 +5,73 @@
   <link rel="self" type="application/atom+xml" href="https://cfmayer.github.io/ai-tips-watch/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/"/>
   <id>https://cfmayer.github.io/ai-tips-watch/</id>
-  <updated>2026-12-28T05:04:01-07:00</updated>
+  <updated>2026-12-29T05:09:55-07:00</updated>
   <author><name>Grok Bot Tips Watch</name></author>
+  <entry>
+    <title>Agent skills &amp; setup › Alignment &amp; domain docs: Three elemental skills, and a project run from a coordinator Project</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2137630422595231887"/>
+    <link rel="related" href="https://x.com/poteto/status/2137630422595231887"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2137630422595231887</id>
+    <published>2026-12-28T19:23:02.000Z</published>
+    <updated>2026-12-29T05:09:55-07:00</updated>
+    <author><name>@poteto</name></author>
+    <category term="edition-2026-12-29"/>
+    <summary>poteto&#x27;s three skills for more autonomous agents, a reply on shifting left, and a follow-up with stats from his new project run in Grok @build (10 screenshots).
+• Three elemental skills: design principles, project goals, empirical research: Give agents three skills: /design-principles (the durable principles you use to make decisions), /project-goals (how success is measured for the whole project and each subsystem) and /empirical-research (check new asks and ideas against your principles and skills, empirically). Stay in the loop at first while you flesh out the principles and goals. Once you have enough and have evaluated them, models get very good at making decisions on your behalf.
+• Shift left until the only skills left teach decisions: Shift as far left as possible, turning rules into mechanical checks, so the only skills you still need are the ones that teach agents how to make decisions on your behalf.
+• Run a project from a coordinator Project that manages others: Manage a large project in Grok @build with one coordinator Project that manages other Projects (poteto has a dedicated performance Project he calls the Perf Demon). Stay in the loop on the coordinator while you research and set direction, and invite collaborators into the Projects (multiplayer). Keep skills and unstructured text light and lean on mechanical enforcement and aggressive shift-left checks. (Source: https://x.com/poteto/status/2137630422595231887)</summary>
+  </entry>
+  <entry>
+    <title>Workflows › Automation loops: Agent-built loss summary videos for an SC2 ladder bot</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2137707382692286695"/>
+    <link rel="related" href="https://x.com/dexhorthy/status/2137707382692286695"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2137707382692286695</id>
+    <published>2026-12-29T00:28:51.000Z</published>
+    <updated>2026-12-29T05:09:55-07:00</updated>
+    <author><name>@dexhorthy</name></author>
+    <category term="edition-2026-12-29"/>
+    <summary>A generated summary for one lost game: a title card with the result, matchup, game length and key stats (peak workers, peak army supply, losses), then side-by-side top-down replays of both players during the decisive moments, with a casualty log.
+• 0:00 Have the agent render summary videos of its failures for you to review: When an agent is iterating on something hard to judge from logs (here, an SC2 ladder bot), have it build short loss-summary videos so you can review them and give guidance: a title card with the result and key stats (0:00), then side-by-side replays of the decisive moments with a casualty log (0:03). (Source: https://x.com/dexhorthy/status/2137707382692286695)</summary>
+  </entry>
+  <entry>
+    <title>Testing &amp; verification › Property-based, fuzzing &amp; formal: Counterexample lab: have the agent mutate one decision and keep the first disagreement</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2137664228400251311"/>
+    <link rel="related" href="https://x.com/GeoffreyHuntley/status/2137664228400251311"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2137664228400251311</id>
+    <published>2026-12-28T21:37:22.000Z</published>
+    <updated>2026-12-29T05:09:55-07:00</updated>
+    <author><name>@GeoffreyHuntley</name></author>
+    <category term="edition-2026-12-29"/>
+    <summary>Defines mutants, counterexamples and replayable witnesses, and shares a fill-in-the-blanks prompt. Longer write-up: https://labs.ghuntley.com/agentic/counterexample-lab
+• Counterexample prompt: mutate one decision, keep the first disagreement: Models are good at the scientific method: have them make a mutant (a copy with one deliberate mistake) and hunt for a counterexample (an input that disproves the rule), then save the example and expected outcome as a replayable witness. Prompt: &quot;In an isolated copy, challenge [rule] in [function]. Run [baseline command] first. Mutate only [one decision]. Compare against [trusted reference] over [inputs] within [budget]. Use no live services. Preserve the first disagreement. Reduce it while keeping [specific failure]. Return a regression test, exact commands, expected and actual outputs, unaffected controls and open questions. Do not ship the mutant or change the oracle.&quot; (Source: https://x.com/GeoffreyHuntley/status/2137664228400251311)</summary>
+  </entry>
+  <entry>
+    <title>Grok Bot › Releases &amp; features: What&#x27;s new in Grok Bot – holiday edition</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2137600478431064481"/>
+    <link rel="related" href="https://x.com/mattyp/status/2137600478431064481"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2137600478431064481</id>
+    <published>2026-12-28T17:24:03.000Z</published>
+    <updated>2026-12-29T05:09:55-07:00</updated>
+    <author><name>@mattyp</name></author>
+    <category term="edition-2026-12-29"/>
+    <summary>6m47s feature tour: iMessage, tagging your primary Bot in Slack, watching a web page, doubled usage limits through Jan 4, referrals, read aloud, editing skill files, and Grok Bot Wrapped.
+• 1:06 Tag your primary Bot in a Slack thread: Mention your own Bot in any Slack thread to act on it without leaving Slack. In the demo, &quot;@Mike&#x27;s Bot save this off as inspo&quot; saves the thread&#x27;s images to an Inspo page (1:17).
+• 1:40 Ask your Bot to watch a web page for meaningful changes: Ask your Bot to watch a page, for example &quot;Watch Apple&#x27;s developer news and tell me when it changes&quot; (2:06). It offers a suggested routine you can Add or Dismiss (hourly in the demo). Small edits such as timestamps, footers and menus get ignored, and when the page layout changes it updates what it checks (2:12). You can also say what you care about, like new features on a changelog, and it skips typo fixes and date changes (2:28).
+• 4:02 Refer friends for a two-week trial and credits: From the Referrals page you can invite by email, share on X or copy a link (4:03). Friends get a 14-day free trial (4:12). The page says you earn $25 in credits per friend who signs up and connects a valid email, up to $500 (terms apply).
+• 5:59 Grok Bot Wrapped: your year in review: Open Grok Bot Wrapped and press Start for a recap of your biggest moments and busiest days of the year (6:15). It ends with suggestions for the new year, such as &quot;Build my 2027 game plan&quot; or bots to install (6:34). (Source: https://x.com/mattyp/status/2137600478431064481)</summary>
+  </entry>
+  <entry>
+    <title>Testing &amp; verification › Runtime &amp; end-to-end checks: Agent preview URLs in Warp Factories</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2137593958390010352"/>
+    <link rel="related" href="https://x.com/warpdotdev/status/2137593958390010352"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2137593958390010352</id>
+    <published>2026-12-28T16:58:08.000Z</published>
+    <updated>2026-12-29T05:09:55-07:00</updated>
+    <author><name>@warpdotdev</name></author>
+    <category term="edition-2026-12-29"/>
+    <summary>An agent posts a factory update with an expiring preview link. The reviewer opens the live sandbox, asks the agent inside it to add a test migration, sees tests pass, then approves in the thread.
+• 0:02 Three levels of agent verification, up to live preview URLs: Give your agent three levels of verification: (1) tools to run the app itself, (2) a recorded video of each change, (3) a live running version you can try. In the level-3 demo, the agent&#x27;s update links an expiring preview of its sandbox; the reviewer opens it, asks the agent there to add a test migration, sees tests pass (0:02–0:08), then approves in the thread (0:09). Zach Lloyd&#x27;s take: give agents a cloud machine and give engineers a way to preview what&#x27;s happening on it. (Source: https://x.com/warpdotdev/status/2137593958390010352)</summary>
+  </entry>
   <entry>
     <title>Agent skills &amp; setup › Skill packs &amp; updates: Skill hygiene: let the system delete skills it has turned into exact checks</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2137384919827664984"/>
@@ -685,66 +750,5 @@
     <author><name>@zachlloydtweets</name></author>
     <category term="edition-2026-12-19"/>
     <summary>• Three prerequisites for a self-improving software factory: To let agents run automatic retros on defects and A/B-test factory improvements themselves, put three pieces in place first: (1) define your software factory as code so agents can branch and edit it, (2) record all prior agent runs, and (3) run online evals and benchmarks to measure whether changes actually improve results. (Source: https://x.com/zachlloydtweets/status/2133970569779638723)</summary>
-  </entry>
-  <entry>
-    <title>Software factories › Security &amp; identity: Factory CVE Remediation Workstream</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2133969948087300419"/>
-    <link rel="related" href="https://x.com/factory/status/2133969948087300419"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2133969948087300419</id>
-    <published>2026-12-18T16:57:37.000Z</published>
-    <updated>2026-12-19T05:11:20-07:00</updated>
-    <author><name>@factory</name></author>
-    <category term="edition-2026-12-19"/>
-    <summary>50-second concept overview of Factory&#x27;s CVE Remediation Workstream (shared by @EnoReyes and @dexhorthy): routing vulnerability alerts to parallel isolated Droid agents through Triage, Trace Code, Fix, Sandbox, and Pull Request for human approval.
-• Automate CVE remediation as a 5-stage sandboxed fleet with human PR approval: Instead of turning scanner alerts into backlog tickets, route each vulnerability to a parallel fleet of isolated agents that run Triage → Trace Code → Fix → Sandbox verification → Pull Request (0:19–0:37), keeping a human engineer at the PR approval gate. Doing this reliably requires isolated environments at scale, persistent event-driven orchestration, and flexibility to swap frontier models across providers. (Source: https://x.com/factory/status/2133969948087300419)</summary>
-  </entry>
-  <entry>
-    <title>Models &amp; evaluation › Model releases: OpenAI GPT-Live-1.2</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2133960979360985268"/>
-    <link rel="related" href="https://x.com/OpenAI/status/2133960979360985268"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2133960979360985268</id>
-    <published>2026-12-18T16:21:59.000Z</published>
-    <updated>2026-12-19T05:11:20-07:00</updated>
-    <author><name>@OpenAI</name></author>
-    <category term="edition-2026-12-19"/>
-    <summary>76-second demo of GPT-Live-1.2 (endorsed by @jkup): simultaneous voice, live smartphone camera troubleshooting, screen sharing, stronger reasoning, and 15 new ChatGPT voices.
-• GPT-Live-1.2 adds simultaneous live video, screen sharing, and 15 new voices: OpenAI&#x27;s GPT-Live-1.2 listens, speaks, and sees simultaneously—supporting real-time smartphone camera troubleshooting (0:24–1:00), phone screen sharing, stronger reasoning and instruction following, and 15 new ChatGPT voices. (Source: https://x.com/OpenAI/status/2133960979360985268)</summary>
-  </entry>
-  <entry>
-    <title>Prompting › Steering &amp; context: Screenshot + &#x27;pls fix&#x27; in Codex</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2133955744223691071"/>
-    <link rel="related" href="https://x.com/ajambrosino/status/2133955744223691071"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2133955744223691071</id>
-    <published>2026-12-18T16:01:11.000Z</published>
-    <updated>2026-12-19T05:11:20-07:00</updated>
-    <author><name>@ajambrosino</name></author>
-    <category term="edition-2026-12-19"/>
-    <summary>• Drop a UI screenshot into Codex with a minimal prompt: For straightforward visual or UI bugs, dropping a screenshot directly into Codex with a brief &quot;pls fix&quot; is often enough without writing a long prose bug report. (Source: https://x.com/ajambrosino/status/2133955744223691071)</summary>
-  </entry>
-  <entry>
-    <title>Workflows › Remixable software: Atlassian Story Factory &amp; Jira agent sessions (clip)</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2133952036786110841"/>
-    <link rel="related" href="https://x.com/swyx/status/2133952036786110841"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2133952036786110841</id>
-    <published>2026-12-18T15:46:27.000Z</published>
-    <updated>2026-12-19T05:11:20-07:00</updated>
-    <author><name>@swyx</name></author>
-    <category term="edition-2026-12-19"/>
-    <summary>82-second clip of Atlassian CEO Mike Cannon-Brookes showing Story Factory (a token-backed React replica of Loom&#x27;s Swift client for programmatic 4K demo videos) and a Jira board tracking Claude Code and Codex sessions.
-• Rebuild native apps as token-backed React replicas to generate product demos programmatically: Atlassian&#x27;s internal Story Factory used coding agents to rebuild Loom&#x27;s Swift desktop app as a 100%-fidelity React/HTML/CSS replica wired to design system tokens (0:01–0:20, 1:01–1:18). Teams then write text prompts (&quot;stories&quot;) to render 4K product demos, toggle dark mode, or localize videos without manual screen recording (0:39–1:18), while Jira tracks linked and &quot;Unlinked agent sessions&quot; from Claude Code and Codex alongside PRs (0:26–0:39). (Source: https://x.com/swyx/status/2133952036786110841)</summary>
-  </entry>
-  <entry>
-    <title>Agent skills &amp; setup › Harnesses &amp; tools: Why Software Factories still need Human Teams (Mike Cannon-Brookes)</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-yt-5AC_gIAjrtg"/>
-    <link rel="related" href="https://www.youtube.com/watch?v=5AC_gIAjrtg"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-yt-5AC_gIAjrtg</id>
-    <published>2026-12-18T15:18:04.000Z</published>
-    <updated>2026-12-19T05:11:20-07:00</updated>
-    <author><name>@latentspacepod</name></author>
-    <category term="edition-2026-12-19"/>
-    <summary>56-minute Latent Space interview with Atlassian CEO Mike Cannon-Brookes (transcript-based; full video hit video-model resource limits): Teamwork Graph context selection and CLI vs. MCP token savings, line-level AI code survivorship, CI bottlenecks, living vs. dark software factories, and pulling AI wizards into the town square.
-• Pre-index org context into a graph and prefer a CLI over MCP to cut token spend: Instead of letting a harness spider links one document at a time, pre-index permissioned code, tickets, and docs and serve only the relevant fragment—yielding 20–40%+ token savings (24:12). Prefer a CLI over MCP where available for extra token savings, and use CLI hooks to feed completed agent sessions back into memory for future context queries (24:54–25:35).
-• Track line-level AI code survivorship and decouple fast-merge checks from full CI: Move beyond token leaderboards by tracking line-level survivorship of AI-generated code to see whether output actually sticks rather than creating rework (32:52–34:53). When higher PR volume backlogs CI, test running a fast subset of checks per merge while running the full suite continuously with automated rollback on breaks (35:38–36:13).
-• Build a &#x27;living factory&#x27; with explicit review tiers and pull AI wizards into the town square: Treat your software factory as a &quot;living factory&quot; you continually evolve rather than a hands-off &quot;dark factory,&quot; focusing on deciding which changes need human review and which can safely skip it (45:18–46:22). To lift the whole team, pull top AI practitioners out of the &quot;wizard tower&quot; into the town square so their workflows and unlocks diffuse across everyone (41:17–42:09). (Source: https://www.youtube.com/watch?v=5AC_gIAjrtg)</summary>
   </entry>
 </feed>
