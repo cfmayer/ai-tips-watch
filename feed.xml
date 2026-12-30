@@ -5,8 +5,82 @@
   <link rel="self" type="application/atom+xml" href="https://cfmayer.github.io/ai-tips-watch/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/"/>
   <id>https://cfmayer.github.io/ai-tips-watch/</id>
-  <updated>2026-12-29T05:09:55-07:00</updated>
+  <updated>2026-12-30T05:11:56-07:00</updated>
   <author><name>Grok Bot Tips Watch</name></author>
+  <entry>
+    <title>Agent skills &amp; setup › Harnesses &amp; tools: 2027: engineering swarms tied to KPIs and SLOs</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2138234452514086934"/>
+    <link rel="related" href="https://x.com/GeoffreyHuntley/status/2138234452514086934"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2138234452514086934</id>
+    <published>2026-12-30T11:23:14.000Z</published>
+    <updated>2026-12-30T05:11:56-07:00</updated>
+    <author><name>@GeoffreyHuntley</name></author>
+    <category term="edition-2026-12-30"/>
+    <summary>20 s concept animation (music only, no real tool UI) of an agent swarm chasing a latency SLO. In replies Huntley argues for one harness that gives different models different roles.
+• Give models roles in one harness instead of a model picker: Each model has its own strengths, so give them roles: the best image model becomes a tool, another model is the main agent, and a different one acts as judge. Put all of them in one harness with no model selector.
+• 0:04 Tie agent loops to KPIs and SLOs: Huntley expects 2027 automations to run loops attached to business KPIs and technical SLOs/SLIs. His animation shows the idea: a swarm sees search p95 at 840 ms against a 200 ms target (0:04), traces it to a cache key that included a per-request trace ID (0:09), drops the ID from the key (0:12), and verifies by replaying 10,000 queries (0:14). (Source: https://x.com/GeoffreyHuntley/status/2138234452514086934)</summary>
+  </entry>
+  <entry>
+    <title>Testing &amp; verification › Test suite hygiene &amp; speed: It&#x27;s time to fix your coding agent&#x27;s verification loop</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2138010573598032078"/>
+    <link rel="related" href="https://x.com/BHolmesDev/status/2138010573598032078"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2138010573598032078</id>
+    <published>2026-12-29T20:33:37.000Z</published>
+    <updated>2026-12-30T05:11:56-07:00</updated>
+    <author><name>@BHolmesDev</name></author>
+    <category term="edition-2026-12-30"/>
+    <summary>Ben Holmes (Warp) on why distrust in the test suite slows agent code review, and how to make tests lean, fast and robust: prune the suite, speed up linting and test runs, add a QA agent, and reach for property testing and model checking.
+• Prune the test suite, because agents copy what they see: Agents copy the testing patterns already in your codebase, so make those tests worth copying. Delete tests tightly coupled to the implementation (like snapshot-style HTML/CSS assertions), replace agent-invented mock setups with a real E2E tool like Playwright for critical flows such as signup and pricing, and drop tests for surfaces you never agreed to test. Warp used Matt Pocock&#x27;s /tdd skill to find these buckets and cut its marketing site from 340 tests to 122, with CI going from 102 s to 17.5 s.
+• Make lint and tests fast enough to run on every turn: Agents rerun checks on every turn, so speed matters: move web apps from Jest to Vitest, turn on linter caching (eslint --cache), offload rules to faster linters like Oxlint or Biome, and have an agent hill-climb your CI time to find the right amount of parallelization.
+• Give agents a QA agent with access to staging: Agent PRs are easier to trust when the agent has QA&#x27;d its own work. Set up a computer-use agent with access to your staging environment and have it click through common user flows to test new features and catch problems before they reach production.
+• Start with property tests; use TLA+ for critical backends: Ordinary tests only cover the edge cases you think of. Property testing (fast-check, Go fuzzing) is a good starting point for checking thousands of scenarios, and a model checker like TLA+ is worth exploring for mission-critical backends to find race conditions. (Source: https://x.com/BHolmesDev/status/2138010573598032078)</summary>
+  </entry>
+  <entry>
+    <title>Software factories › Measurement &amp; improvement: A debugger for coding agents in Warp Factories</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2137957395875893253"/>
+    <link rel="related" href="https://x.com/warpdotdev/status/2137957395875893253"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2137957395875893253</id>
+    <published>2026-12-29T17:02:19.000Z</published>
+    <updated>2026-12-30T05:11:56-07:00</updated>
+    <author><name>@warpdotdev</name></author>
+    <category term="edition-2026-12-30"/>
+    <summary>Silent 15 s UI demo: a run timeline across the foreman and its subagents, with latency and inference-cost popovers and per-subagent trace panels. Zach Lloyd: software engineering is now about building systems of agents, not driving individual agents to a PR.
+• 0:00 Debug a multi-agent run on a timeline: Warp Factories now has a debugger for agent runs. Scrub a timeline across the foreman and its subagents with the log following along (0:00), hover a block for a latency breakdown such as sandbox start, session start and environment setup (0:05), hover a foreman turn for its inference cost by model (0:08), and click a subagent to open its trace and context handoffs (0:10). (Source: https://x.com/warpdotdev/status/2137957395875893253)</summary>
+  </entry>
+  <entry>
+    <title>Software factories › Architecture &amp; orchestration: A 3D tour of a software factory</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2137954127598522795"/>
+    <link rel="related" href="https://x.com/zachlloydtweets/status/2137954127598522795"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2137954127598522795</id>
+    <published>2026-12-29T16:49:19.000Z</published>
+    <updated>2026-12-30T05:11:56-07:00</updated>
+    <author><name>@zachlloydtweets</name></author>
+    <category term="edition-2026-12-30"/>
+    <summary>Silent 34 s demo: a factory&#x27;s state diagram turned into a walkable 3D &#x27;factory tour&#x27; with one station per pipeline stage.
+• 0:10 Example stage layout for an engineering factory: Warp&#x27;s demo factory (eng-factory-slim, 11 stations and 37 transitions) gives each stage an owner role: a Foreman for orchestration (engineering), post-merge live QA and a production feature-flag wakeup, and Task-workers for work, spec and review. The spec stage has scoping and approval gates (0:10–0:32). (Source: https://x.com/zachlloydtweets/status/2137954127598522795)</summary>
+  </entry>
+  <entry>
+    <title>Workflows › Automation loops: Why Ralph does one item and then exits</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2137889662211690534"/>
+    <link rel="related" href="https://x.com/GeoffreyHuntley/status/2137889662211690534"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2137889662211690534</id>
+    <published>2026-12-29T12:33:10.000Z</published>
+    <updated>2026-12-30T05:11:56-07:00</updated>
+    <author><name>@GeoffreyHuntley</name></author>
+    <category term="edition-2026-12-30"/>
+    <summary>• Why Ralph does one item and then exits: Long-running goal loops depend on compaction and can still drift off track because LLMs are autoregressive. Ralph picks one item from the backlog, does just that, and terminates, so a run never lasts long enough to reach that drift. (Source: https://x.com/GeoffreyHuntley/status/2137889662211690534)</summary>
+  </entry>
+  <entry>
+    <title>Grok Bot › Teams &amp; delegation: Tag @bot on X to direct one of your named bots</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2137884234274725940"/>
+    <link rel="related" href="https://x.com/GeoffreyHuntley/status/2137884234274725940"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2137884234274725940</id>
+    <published>2026-12-29T12:11:36.000Z</published>
+    <updated>2026-12-30T05:11:56-07:00</updated>
+    <author><name>@GeoffreyHuntley</name></author>
+    <category term="edition-2026-12-30"/>
+    <summary>• Tag @bot on X to direct one of your named bots: Huntley replies on X with &quot;dear @bot tell the backups bot to run and give me private updates. what&#x27;s the status of existing backups&quot;, which hands the job to a specific bot of his and asks for the status back privately, not in the public thread. (Source: https://x.com/GeoffreyHuntley/status/2137884234274725940)</summary>
+  </entry>
   <entry>
     <title>Agent skills &amp; setup › Alignment &amp; domain docs: Three elemental skills, and a project run from a coordinator Project</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2137630422595231887"/>
@@ -677,78 +751,5 @@
     <author><name>@ajambrosino</name></author>
     <category term="edition-2026-12-19"/>
     <summary>• Turn a /page todo list into a live autonomous queue: Type `/page` to create a todo list, then tell your Bot that this is your shared todo list and it should work through everything on it and check each item off as it finishes. (Source: https://x.com/ajambrosino/status/2134076245679706167)</summary>
-  </entry>
-  <entry>
-    <title>Agent skills &amp; setup › Harnesses &amp; tools: Open-source sub-200 ms voice + video browser agent</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2134033376902627837"/>
-    <link rel="related" href="https://x.com/riti_agarwal084/status/2134033376902627837"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2134033376902627837</id>
-    <published>2026-12-18T21:09:40.000Z</published>
-    <updated>2026-12-19T05:11:20-07:00</updated>
-    <author><name>@riti_agarwal084</name></author>
-    <category term="edition-2026-12-19"/>
-    <summary>2-minute 1x-speed Chrome demo (shared by @EnoReyes) of an open-source full-duplex voice + vision browser agent built with Droid workstreams and Neon: mid-action barge-in, zero-DOM HTML5 canvas interaction, visual target circling, and cross-tab spreadsheet-to-email context.
-• Pair pure-vision grounding with full-duplex barge-in for interactive browser agents: An open-source Chrome browser agent built with Droid workstreams and Neon demonstrates sub-200 ms full-duplex voice interruption (mid-action barge-in at 0:05 and 1:00–1:14), pure-vision interaction on zero-DOM HTML5 canvases and games (0:24–0:52), live visual annotations circling targets before clicking (0:18, 0:35), and cross-tab workflow memory from spreadsheet charts to email attachments (1:23–2:05). (Source: https://x.com/riti_agarwal084/status/2134033376902627837)</summary>
-  </entry>
-  <entry>
-    <title>Models &amp; evaluation › Model releases: OpenAI Skydive for Windows</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2134029835479499198"/>
-    <link rel="related" href="https://x.com/ChatGPT/status/2134029835479499198"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2134029835479499198</id>
-    <published>2026-12-18T20:55:35.000Z</published>
-    <updated>2026-12-19T05:11:20-07:00</updated>
-    <author><name>@ChatGPT</name></author>
-    <category term="edition-2026-12-19"/>
-    <summary>5-second promotional animation announcing Skydive in the ChatGPT desktop app for Windows (shared by @ajambrosino), plus up to 1 free hour/week through Jan 2 for Plus and Business Standard users on Windows and Mac.
-• OpenAI Skydive rolls out to the ChatGPT Windows desktop app: Skydive is now available in the ChatGPT desktop app for Windows, and Plus and Business Standard users on both Windows and Mac get up to one hour per week free (usage included) through January 2. (Source: https://x.com/ChatGPT/status/2134029835479499198)</summary>
-  </entry>
-  <entry>
-    <title>Grok Bot › Releases &amp; features: Grok Bot 1.13.1 release &amp; Dec 18 changelog</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2134017753946448033"/>
-    <link rel="related" href="https://x.com/ericzakariasson/status/2134017753946448033"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2134017753946448033</id>
-    <published>2026-12-18T20:07:35.000Z</published>
-    <updated>2026-12-19T05:11:20-07:00</updated>
-    <author><name>@ericzakariasson</name></author>
-    <category term="edition-2026-12-19"/>
-    <summary>Grok Bot 1.13.1 rollout and Dec 18 changelog: right-click Read aloud, editable/rollbackable skill files, Point and Chat chips in Composer, Microsoft Teams channel listening, Slack workspace access switch, Send to bot insights, persistent Bot background, and 15-minute routine continuation.
-• Read aloud, edit/roll back skill files, and Point and Chat in Grok Bot 1.13.1: Right-click any Bot reply (or open its menu) to Read aloud or Stop reading; open, edit, and roll back files stored inside saved skills without turning the Bot&#x27;s computer on; and pick UI elements with Point and Chat from the Composer actions menu to attach them as chips with the app&#x27;s icon and name.
-• Microsoft Teams channel listening, Slack workspace access, and Send to bot insights: Once a team owner or admin approves it, a Bot in Microsoft Teams hears every post in its channel so channel routines run without an @-mention. Team admins also get a Slack workspace access switch for non-team members (excluding guests and Slack Connect) and a Send to bot action on noisy routine insights so the Bot can fix itself.
-• Give Bots persistent background and continue routines firing within 15 minutes: Attach links, files, or chat text as persistent background for a Bot (and remove them later), press pictures on a Page to open them full screen with captions, and let a Grok-powered routine that runs again within 15 minutes continue directly from its previous run. (Source: https://x.com/ericzakariasson/status/2134017753946448033)</summary>
-  </entry>
-  <entry>
-    <title>Mobile &amp; app building › Cloud simulators: Grok Build &amp; Grok Bot Cloud Agents on macOS</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2133990381687918854"/>
-    <link rel="related" href="https://x.com/build/status/2133990381687918854"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2133990381687918854</id>
-    <published>2026-12-18T18:18:49.000Z</published>
-    <updated>2026-12-19T05:11:20-07:00</updated>
-    <author><name>@build</name></author>
-    <category term="edition-2026-12-19"/>
-    <summary>38-second demo of Cloud Agents in beta on macOS VMs (shared by @Baconbrix and @aninibread): building an iOS app in Xcode, verifying checkout in a live iPhone 16 Pro Simulator in the Desktop tab, and opening a merge-ready PR.
-• Build, test, and record iOS simulator demos in macOS Cloud Agents: Cloud Agents in Grok Build and Grok Bot now run in beta on macOS VMs alongside Linux and Windows. Pick `Cloud` and `macOS` in the environment selector (0:04) so an agent can compile Xcode projects, verify flows in a live iPhone Simulator under the `Desktop` tab (0:10–0:23), and open a PR with recorded demos ready to merge (0:24–0:28). (Source: https://x.com/build/status/2133990381687918854)</summary>
-  </entry>
-  <entry>
-    <title>Grok Bot › Releases &amp; features: Grok Bot for Apple CarPlay</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2133975379274551591"/>
-    <link rel="related" href="https://x.com/bot/status/2133975379274551591"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2133975379274551591</id>
-    <published>2026-12-18T17:19:12.000Z</published>
-    <updated>2026-12-19T05:11:20-07:00</updated>
-    <author><name>@bot</name></author>
-    <category term="edition-2026-12-19"/>
-    <summary>16-second demo of Grok Bot on Apple CarPlay (shared by @poteto and @Baconbrix, also noting Apple HomeView support): hands-free voice call to reschedule a calendar meeting with live transcription and spoken confirmation.
-• Talk to Grok Bot hands-free in Apple CarPlay and Apple HomeView: Grok Bot now works on Apple CarPlay and Apple HomeView alongside Windows, Mac, Linux, iOS, Android, Apple Watch, and Tesla. Launch the CarPlay app to call your Bot by voice and handle tasks like rescheduling a calendar meeting (&quot;I&#x27;m running late. Move my 10 to 10:30&quot;, 0:03–0:09) with live transcription and spoken confirmation. (Source: https://x.com/bot/status/2133975379274551591)</summary>
-  </entry>
-  <entry>
-    <title>Software factories › Measurement &amp; improvement: Prerequisites for self-improving software factories</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2133970569779638723"/>
-    <link rel="related" href="https://x.com/zachlloydtweets/status/2133970569779638723"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2133970569779638723</id>
-    <published>2026-12-18T17:00:05.000Z</published>
-    <updated>2026-12-19T05:11:20-07:00</updated>
-    <author><name>@zachlloydtweets</name></author>
-    <category term="edition-2026-12-19"/>
-    <summary>• Three prerequisites for a self-improving software factory: To let agents run automatic retros on defects and A/B-test factory improvements themselves, put three pieces in place first: (1) define your software factory as code so agents can branch and edit it, (2) record all prior agent runs, and (3) run online evals and benchmarks to measure whether changes actually improve results. (Source: https://x.com/zachlloydtweets/status/2133970569779638723)</summary>
   </entry>
 </feed>

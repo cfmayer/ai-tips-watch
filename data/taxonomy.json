@@ -276,6 +276,10 @@
     "formal",
     "bugs"
    ]
+  },
+  {
+   "name": "Test suite hygiene & speed",
+   "keywords": []
   }
  ],
  "Workflows": [
