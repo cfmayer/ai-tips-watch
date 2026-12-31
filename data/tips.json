@@ -6,7 +6,7 @@
   "scope_short": "Grok Bot, Cursor, agent skills, prompting and AI coding workflows",
   "scope_about": "Grok Bot and other AI tools (coding agents, Cursor, Claude Code, Codex, agent skills, prompting and workflows)"
  },
- "last_run": "2026-12-30T05:11:56-07:00",
+ "last_run": "2026-12-31T05:07:13-07:00",
  "window": {
   "start": "2026-11-12",
   "end": "2026-11-19"
@@ -355,6 +355,14 @@
    "window": "2026-12-29T12:07:00Z/2026-12-30T12:08:00Z",
    "tips_added": 10,
    "sources_added": 6,
+   "source_summaries_updated": 0
+  },
+  {
+   "at": "2026-12-31T05:07:13-07:00",
+   "edition": "2026-12-31",
+   "window": "2026-12-30T12:08:00Z/2026-12-31T12:05:00Z",
+   "tips_added": 5,
+   "sources_added": 5,
    "source_summaries_updated": 0
   }
  ],
@@ -16693,6 +16701,105 @@
    "added_at": "2026-12-30T05:11:56-07:00",
    "edition": "2026-12-30",
    "source_id": "x-2137884234274725940"
+  },
+  {
+   "date": "2026-12-31",
+   "source_type": "post",
+   "id": "x-2138460115108057535-0",
+   "topic": "Prompting",
+   "subcategory": "Prompt templates",
+   "title": "Ask the agent whether it would stake its life on its recommendations",
+   "tip": "poteto is trying this prompt: \"do you have high conviction in your recommendations? would you be willing to risk your life for these decisions?\" He uses it as shorthand to make his project coordinator research its recommendations before it brings him a proposal from one of its agents. He adds that it's a good question to ask your teammates too.",
+   "author": "poteto",
+   "source_url": "https://x.com/poteto/status/2138460115108057535",
+   "source_id": "x-2138460115108057535",
+   "posted_at": "2026-12-31T02:19:56.000Z",
+   "tags": [
+    "prompting",
+    "conviction",
+    "coordinator"
+   ],
+   "added_at": "2026-12-31T05:07:13-07:00",
+   "edition": "2026-12-31"
+  },
+  {
+   "date": "2026-12-31",
+   "source_type": "post",
+   "id": "x-2138537400406331705-0",
+   "topic": "Code quality",
+   "subcategory": "Review & judgment",
+   "title": "Spot-check random files for slop",
+   "tip": "To catch slop, open files at random in PRs or on main and spot-check them. Where to look depends on your codebase and your intuition for where slop might hide; there isn't a set pattern.",
+   "author": "poteto",
+   "source_url": "https://x.com/poteto/status/2138537400406331705",
+   "source_id": "x-2138537400406331705",
+   "posted_at": "2026-12-31T07:27:03.017Z",
+   "tags": [
+    "review",
+    "slop"
+   ],
+   "added_at": "2026-12-31T05:07:13-07:00",
+   "edition": "2026-12-31"
+  },
+  {
+   "date": "2026-12-30",
+   "source_type": "post",
+   "id": "x-2138356254074347761-0",
+   "topic": "Prompting",
+   "subcategory": "Steering & context",
+   "title": "Name the real physics you want simulated",
+   "tip": "To make a 3D underwater scene more realistic, poteto named Navier-Stokes (the fluid-dynamics equations) in his prompt instead of just asking for realism.",
+   "author": "poteto",
+   "source_url": "https://x.com/poteto/status/2138356254074347761",
+   "source_id": "x-2138356254074347761",
+   "posted_at": "2026-12-30T19:27:14.366Z",
+   "tags": [
+    "prompting",
+    "3d",
+    "simulation"
+   ],
+   "added_at": "2026-12-31T05:07:13-07:00",
+   "edition": "2026-12-31"
+  },
+  {
+   "date": "2026-12-30",
+   "source_type": "post",
+   "id": "x-2138352911411458296-0",
+   "topic": "Grok Bot",
+   "subcategory": "Teams & delegation",
+   "title": "Hand a fix to another bot and have it retry daily until it's fixed",
+   "tip": "Geoffrey Huntley delegates through @bot to a named bot with a standing until-done instruction: \"tell homelab bot to update nixpins and deploy if not already deployed/updated. let me know if fixed; if not fixed keep updating everyday until fixed. also update proxmox too.\"",
+   "author": "GeoffreyHuntley",
+   "source_url": "https://x.com/GeoffreyHuntley/status/2138352911411458296",
+   "source_id": "x-2138352911411458296",
+   "posted_at": "2026-12-30T19:13:57.413Z",
+   "tags": [
+    "bot",
+    "delegation",
+    "homelab"
+   ],
+   "added_at": "2026-12-31T05:07:13-07:00",
+   "edition": "2026-12-31"
+  },
+  {
+   "date": "2026-12-30",
+   "source_type": "post",
+   "id": "x-2138359123838464262-0",
+   "topic": "Agent skills & setup",
+   "subcategory": "Harnesses & tools",
+   "title": "Harnesses need debuggers",
+   "tip": "Huntley's screenshot shows a Thread Debugger for an agent harness: a scrubbable timeline of a thread's events in lanes per actor (Owner, Pi, Subagent, Tool, VM) with play/step controls, a selected event's prompt, children and transcript, and a Delegation panel comparing parent and child tasks (one child marked Failure), next to a live activity log of tool and subagent start/finish/fail events.",
+   "author": "GeoffreyHuntley",
+   "source_url": "https://x.com/GeoffreyHuntley/status/2138359123838464262",
+   "source_id": "x-2138359123838464262",
+   "posted_at": "2026-12-30T19:38:38.000Z",
+   "tags": [
+    "harness",
+    "debugger",
+    "observability"
+   ],
+   "added_at": "2026-12-31T05:07:13-07:00",
+   "edition": "2026-12-31"
   }
  ],
  "sources": [
@@ -21344,6 +21451,56 @@
    "date": "2026-12-29",
    "added_at": "2026-12-30T05:11:56-07:00",
    "edition": "2026-12-30"
+  },
+  {
+   "id": "x-2138460115108057535",
+   "type": "post",
+   "title": null,
+   "author": "poteto",
+   "url": "https://x.com/poteto/status/2138460115108057535",
+   "date": "2026-12-31",
+   "added_at": "2026-12-31T05:07:13-07:00",
+   "edition": "2026-12-31"
+  },
+  {
+   "id": "x-2138537400406331705",
+   "type": "post",
+   "title": null,
+   "author": "poteto",
+   "url": "https://x.com/poteto/status/2138537400406331705",
+   "date": "2026-12-31",
+   "added_at": "2026-12-31T05:07:13-07:00",
+   "edition": "2026-12-31"
+  },
+  {
+   "id": "x-2138356254074347761",
+   "type": "post",
+   "title": null,
+   "author": "poteto",
+   "url": "https://x.com/poteto/status/2138356254074347761",
+   "date": "2026-12-30",
+   "added_at": "2026-12-31T05:07:13-07:00",
+   "edition": "2026-12-31"
+  },
+  {
+   "id": "x-2138352911411458296",
+   "type": "post",
+   "title": null,
+   "author": "GeoffreyHuntley",
+   "url": "https://x.com/GeoffreyHuntley/status/2138352911411458296",
+   "date": "2026-12-30",
+   "added_at": "2026-12-31T05:07:13-07:00",
+   "edition": "2026-12-31"
+  },
+  {
+   "id": "x-2138359123838464262",
+   "type": "post",
+   "title": null,
+   "author": "GeoffreyHuntley",
+   "url": "https://x.com/GeoffreyHuntley/status/2138359123838464262",
+   "date": "2026-12-30",
+   "added_at": "2026-12-31T05:07:13-07:00",
+   "edition": "2026-12-31"
   }
  ],
  "schema_version": 2

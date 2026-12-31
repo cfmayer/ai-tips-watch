@@ -5,8 +5,63 @@
   <link rel="self" type="application/atom+xml" href="https://cfmayer.github.io/ai-tips-watch/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/"/>
   <id>https://cfmayer.github.io/ai-tips-watch/</id>
-  <updated>2026-12-30T05:11:56-07:00</updated>
+  <updated>2026-12-31T05:07:13-07:00</updated>
   <author><name>Grok Bot Tips Watch</name></author>
+  <entry>
+    <title>Code quality › Review &amp; judgment: Spot-check random files for slop</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2138537400406331705"/>
+    <link rel="related" href="https://x.com/poteto/status/2138537400406331705"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2138537400406331705</id>
+    <published>2026-12-31T07:27:03.017Z</published>
+    <updated>2026-12-31T05:07:13-07:00</updated>
+    <author><name>@poteto</name></author>
+    <category term="edition-2026-12-31"/>
+    <summary>• Spot-check random files for slop: To catch slop, open files at random in PRs or on main and spot-check them. Where to look depends on your codebase and your intuition for where slop might hide; there isn&#x27;t a set pattern. (Source: https://x.com/poteto/status/2138537400406331705)</summary>
+  </entry>
+  <entry>
+    <title>Prompting › Prompt templates: Ask the agent whether it would stake its life on its recommendations</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2138460115108057535"/>
+    <link rel="related" href="https://x.com/poteto/status/2138460115108057535"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2138460115108057535</id>
+    <published>2026-12-31T02:19:56.000Z</published>
+    <updated>2026-12-31T05:07:13-07:00</updated>
+    <author><name>@poteto</name></author>
+    <category term="edition-2026-12-31"/>
+    <summary>• Ask the agent whether it would stake its life on its recommendations: poteto is trying this prompt: &quot;do you have high conviction in your recommendations? would you be willing to risk your life for these decisions?&quot; He uses it as shorthand to make his project coordinator research its recommendations before it brings him a proposal from one of its agents. He adds that it&#x27;s a good question to ask your teammates too. (Source: https://x.com/poteto/status/2138460115108057535)</summary>
+  </entry>
+  <entry>
+    <title>Agent skills &amp; setup › Harnesses &amp; tools: Harnesses need debuggers</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2138359123838464262"/>
+    <link rel="related" href="https://x.com/GeoffreyHuntley/status/2138359123838464262"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2138359123838464262</id>
+    <published>2026-12-30T19:38:38.000Z</published>
+    <updated>2026-12-31T05:07:13-07:00</updated>
+    <author><name>@GeoffreyHuntley</name></author>
+    <category term="edition-2026-12-31"/>
+    <summary>• Harnesses need debuggers: Huntley&#x27;s screenshot shows a Thread Debugger for an agent harness: a scrubbable timeline of a thread&#x27;s events in lanes per actor (Owner, Pi, Subagent, Tool, VM) with play/step controls, a selected event&#x27;s prompt, children and transcript, and a Delegation panel comparing parent and child tasks (one child marked Failure), next to a live activity log of tool and subagent start/finish/fail events. (Source: https://x.com/GeoffreyHuntley/status/2138359123838464262)</summary>
+  </entry>
+  <entry>
+    <title>Prompting › Steering &amp; context: Name the real physics you want simulated</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2138356254074347761"/>
+    <link rel="related" href="https://x.com/poteto/status/2138356254074347761"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2138356254074347761</id>
+    <published>2026-12-30T19:27:14.366Z</published>
+    <updated>2026-12-31T05:07:13-07:00</updated>
+    <author><name>@poteto</name></author>
+    <category term="edition-2026-12-31"/>
+    <summary>• Name the real physics you want simulated: To make a 3D underwater scene more realistic, poteto named Navier-Stokes (the fluid-dynamics equations) in his prompt instead of just asking for realism. (Source: https://x.com/poteto/status/2138356254074347761)</summary>
+  </entry>
+  <entry>
+    <title>Grok Bot › Teams &amp; delegation: Hand a fix to another bot and have it retry daily until it&#x27;s fixed</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2138352911411458296"/>
+    <link rel="related" href="https://x.com/GeoffreyHuntley/status/2138352911411458296"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2138352911411458296</id>
+    <published>2026-12-30T19:13:57.413Z</published>
+    <updated>2026-12-31T05:07:13-07:00</updated>
+    <author><name>@GeoffreyHuntley</name></author>
+    <category term="edition-2026-12-31"/>
+    <summary>• Hand a fix to another bot and have it retry daily until it&#x27;s fixed: Geoffrey Huntley delegates through @bot to a named bot with a standing until-done instruction: &quot;tell homelab bot to update nixpins and deploy if not already deployed/updated. let me know if fixed; if not fixed keep updating everyday until fixed. also update proxmox too.&quot; (Source: https://x.com/GeoffreyHuntley/status/2138352911411458296)</summary>
+  </entry>
   <entry>
     <title>Agent skills &amp; setup › Harnesses &amp; tools: 2027: engineering swarms tied to KPIs and SLOs</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2138234452514086934"/>
@@ -687,69 +742,5 @@
     <summary>41-second demo shared by @Baconbrix (quoting @RobinhoodApp) showing the Robinhood connector on Grok Bot: a TradeBot agent checks buying power, schedules a weekday 6:30 AM MST X news-scan routine, and places market buy orders directly in the Robinhood app.
 • 0:00 Connect Robinhood to Grok Bot and trade from X: The Robinhood connector is now on Grok Bot (rbnhd.co/GrokPlugin), letting you set up an agent to check buying power, research trends on X, place orders, and trade right from X by tagging @bot.
 • 0:06 Pair the Robinhood connector with a morning monitoring routine: Ask a Robinhood-connected Grok Bot agent to schedule a daily pre-market X scan routine (e.g., weekday mornings at 6:30 AM MST) that monitors news sentiment, rebalances positions, and posts a brief. (Source: https://x.com/Baconbrix/status/2135034698304995699)</summary>
-  </entry>
-  <entry>
-    <title>Grok Bot › Releases &amp; features: Grok Bot builds itself a 3D-printed smart lamp body</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2135030531222093850"/>
-    <link rel="related" href="https://x.com/Baconbrix/status/2135030531222093850"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2135030531222093850</id>
-    <published>2026-12-21T15:12:00.000Z</published>
-    <updated>2026-12-22T05:10:40-07:00</updated>
-    <author><name>@Baconbrix</name></author>
-    <category term="edition-2026-12-22"/>
-    <summary>13-second demo of a 3D-printed articulated robotic desk lamp that tracks the camera after Grok Bot modeled it in CAD, printed the parts, ordered the electronics, and guided assembly.
-• 0:00 Have Grok Bot model CAD, order parts, and guide hardware assembly: Grok Bot can handle end-to-end physical hardware projects: model a design in CAD, prepare 3D-printable parts, purchase the electronics, walk you through assembly, and connect to the finished device (shown with a camera-tracking robotic smart lamp). (Source: https://x.com/Baconbrix/status/2135030531222093850)</summary>
-  </entry>
-  <entry>
-    <title>Software factories › Concepts &amp; adoption: A &quot;personal partner&quot; Droid session to set up Factory</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2134762125180772653"/>
-    <link rel="related" href="https://x.com/dexhorthy/status/2134762125180772653"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2134762125180772653</id>
-    <published>2026-12-20T21:25:27.000Z</published>
-    <updated>2026-12-21T05:10:41-07:00</updated>
-    <author><name>@dexhorthy</name></author>
-    <category term="edition-2026-12-21"/>
-    <summary>110-second demo: start a Factory cloud session on the default droid-environment and give it a prompt telling it to use its FACTORY_API_KEY, the docs and the OpenAPI spec to help configure the platform. Dex calls this session his &quot;meta-droid&quot; or &quot;personal partner&quot; and comes back to it with questions like &quot;this thing is broken in this way, what can I do about it&quot;. The post adds a follow-up prompt that turns the session into a recurring usage review.
-• Have the partner session review your Droid usage: Once you&#x27;re rolling, ask that same session: &quot;create an automation that runs every [day|week] that reviews my usage of droid, where things get stuck waiting, what the bottlenecks are, and suggests new droid features or how to better leverage the platform&quot;.
-• 0:26 Set up a &quot;personal partner&quot; Droid session: If you&#x27;re trying Factory for the first time, start a new session or workstream and prompt it: &quot;you are gonna use your FACTORY_API_KEY to help me configure and integrate with the factory platform, setting up environments, connectors, service accounts, etc - you should use docs and the openAPI spec to help&quot;. Then ask it how to do things in Droid, like configure an org-wide plugin or &quot;bake a new computer for me with $SETUP_STEPS&quot;.
-• 0:26 Run it in a cloud environment to get the API key: Run that session in an on-demand cloud sandbox (an &quot;environment&quot; in Droid, e.g. droid-environment) so it automatically gets a FACTORY_API_KEY; you can also run it locally and put a key on your machine for it to use. (Source: https://x.com/dexhorthy/status/2134762125180772653)</summary>
-  </entry>
-  <entry>
-    <title>Grok Bot › Releases &amp; features: Grok Bot 1.14.0: Point and Chat stays on top, inline app connecting, Erase computer</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2134736446410064000"/>
-    <link rel="related" href="https://x.com/ericzakariasson/status/2134736446410064000"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2134736446410064000</id>
-    <published>2026-12-20T19:43:24.000Z</published>
-    <updated>2026-12-21T05:10:41-07:00</updated>
-    <author><name>@ericzakariasson</name></author>
-    <category term="edition-2026-12-21"/>
-    <summary>Grok Bot 1.14.0 rollout, with the Dec 20 changelog entries it links: Point and Chat stays on top, connecting apps from the @ menu, Erase computer, a Tailscale key expiry warning, and fixes for attachments, the Esc key and flight currencies.
-• Point and Chat stays on top: Point and Chat stays pinned on top while you work in other apps (Desktop 1.14.0+).
-• Connect apps inline from the @ menu: Connect apps inline from the @ menu: typing @ and an app&#x27;s name in the message box also finds apps you have not connected, with a Connect option.
-• Erase your bot&#x27;s computer to start fresh: Erase your bot&#x27;s computer in Settings anytime to start fresh. Use it if you or your bot mess something up on its computer, install something you regret, or get it into a bad state; wiping it starts fresh in one click and keeps your chats and connected apps intact.
-• Tailscale key expiry warning: When your Tailscale key is close to expiring, your Bot warns you and offers to reconnect.
-• Other 1.14.0 fixes: Other 1.14.0 fixes: files you attach send even on networks that block the app&#x27;s usual upload; pressing Esc once closes the details sidebar, even while you are typing in the message box; flight searches in another currency also show fares priced in US dollars, labeled by currency. (Source: https://x.com/ericzakariasson/status/2134736446410064000)</summary>
-  </entry>
-  <entry>
-    <title>Prompting › Steering &amp; context: Tell your agent to &quot;shift left&quot; when you correct it</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2134680206749352047"/>
-    <link rel="related" href="https://x.com/poteto/status/2134680206749352047"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2134680206749352047</id>
-    <published>2026-12-20T15:59:56.000Z</published>
-    <updated>2026-12-21T05:10:41-07:00</updated>
-    <author><name>@poteto</name></author>
-    <category term="edition-2026-12-21"/>
-    <summary>• Tell your agent to &quot;shift left&quot; when you correct it: Whenever you find yourself correcting your agent, tell it to &quot;shift left&quot;. (Source: https://x.com/poteto/status/2134680206749352047)</summary>
-  </entry>
-  <entry>
-    <title>Grok Bot › Automation &amp; routines: Magic todo list with /page</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2134076245679706167"/>
-    <link rel="related" href="https://x.com/ajambrosino/status/2134076245679706167"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2134076245679706167</id>
-    <published>2026-12-19T00:00:00.000Z</published>
-    <updated>2026-12-19T05:11:20-07:00</updated>
-    <author><name>@ajambrosino</name></author>
-    <category term="edition-2026-12-19"/>
-    <summary>• Turn a /page todo list into a live autonomous queue: Type `/page` to create a todo list, then tell your Bot that this is your shared todo list and it should work through everything on it and check each item off as it finishes. (Source: https://x.com/ajambrosino/status/2134076245679706167)</summary>
   </entry>
 </feed>
