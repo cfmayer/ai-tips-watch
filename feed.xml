@@ -5,8 +5,50 @@
   <link rel="self" type="application/atom+xml" href="https://cfmayer.github.io/ai-tips-watch/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/"/>
   <id>https://cfmayer.github.io/ai-tips-watch/</id>
-  <updated>2026-12-31T05:07:13-07:00</updated>
+  <updated>2027-01-01T05:19:12-07:00</updated>
   <author><name>Grok Bot Tips Watch</name></author>
+  <entry>
+    <title>Testing &amp; verification › Property-based, fuzzing &amp; formal: 7 things I messed about with on pat leave</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2138921198729719829"/>
+    <link rel="related" href="https://x.com/mattpocockuk/status/2138921198729719829"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2138921198729719829</id>
+    <published>2027-01-01T08:52:00.000Z</published>
+    <updated>2027-01-01T05:19:12-07:00</updated>
+    <author><name>@mattpocockuk</name></author>
+    <category term="edition-2027-01-01"/>
+    <summary>Matt Pocock&#x27;s notes from a month off: spec-driven development with property tests, his cookout agent board, decision reviews, a renamed skill, and an agent-curated talk playlist.
+• Layer property tests on a spec to prevent drift: Matt Pocock found formal verification (TLA+, Quint) promising but full of pitfalls. The part he backs is a spec-driven development variant, with property testing layered on top to keep the spec and the code from drifting apart.
+• cookout: a collaboration board for your agents: Matt Pocock built cookout (github.com/mattpocock/cookout), a collaboration board for agents running locally or remotely. It has run all of his agent sessions since late November.
+• Review decisions instead of blocking on code review: Matt Pocock is trialling decision reviews in place of all blocking code review: decisions, not code, become the unit of review (mattpocock/skills PR #1622). He likes it so far but says it needs tuning.
+• /chief-of-staff is now /ea: Matt Pocock renamed his /chief-of-staff skill to /ea.
+• Have an agent curate a daily talk playlist instead of scrolling X: Matt Pocock stayed off X for a month. An agent running daily on cookout curated a YouTube playlist of talks for him, and he says he felt more up to date than when he checked X every day. (Source: https://x.com/mattpocockuk/status/2138921198729719829)</summary>
+  </entry>
+  <entry>
+    <title>Software factories › Architecture &amp; orchestration: Open Factory Spec: The open format for defining software factories as code</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2138680056377401591"/>
+    <link rel="related" href="https://x.com/BHolmesDev/status/2138680056377401591"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2138680056377401591</id>
+    <published>2026-12-31T16:53:54.000Z</published>
+    <updated>2027-01-01T05:19:12-07:00</updated>
+    <author><name>@BHolmesDev</name></author>
+    <category term="edition-2027-01-01"/>
+    <summary>Ben Holmes (Warp) walks through the Open Factory Spec: factory.yaml and blueprints, workers, automations, webhooks, runners, skills, scorers with self-improvement, and benchmarks. Zach Lloyd called it a great reference for teams starting to build systems of agents.
+• Give each worker its own runner: In Warp Factories every worker agent runs in its own cloud environment, so secret and MCP server access stay separated between agents. Runners can differ per worker: Warp&#x27;s mobile team runs the foreman on Linux for chat and investigation and the task-worker on a macOS box for implementation and testing.
+• Warp&#x27;s default worker lineup: Warp&#x27;s default factory uses a foreman that takes tasks and chats with the developer, a task-worker for triage through spec writing and implementation, a researcher on a lightweight model to save cost, and an auto-merge worker that judges a PR&#x27;s risk in a separate context window and decides whether it needs human approval. They picked this lineup by running evals on different configurations.
+• Score a sample of runs and watch for wasted tool calls: A scorer is an eval agent that grades finished conversations (transcript plus code) using labels scored 0 to 1, a passingScore cutoff, and a samplingRate (100 scores every run, lower values score a random sample). An efficiency scorer can flag tool calls spent learning the environment (add a skill) or installing missing dependencies (fix the runner config). With self-improvement on, an agent reviews the failed runs on a schedule, such as every 24 hours, and proposes fixes as PRs.
+• Split factories by product surface: Warp runs separate factories per product surface: Engineering (the Warp Factories codebase), Marketing (sites and learning resources), Data Science (analytics pipelines) and DevEx (task board and community automations). (Source: https://x.com/BHolmesDev/status/2138680056377401591)</summary>
+  </entry>
+  <entry>
+    <title>Workflows › Planning &amp; process: Let agents drive Figma, and keep Figma for collaboration</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2138639222756041139"/>
+    <link rel="related" href="https://x.com/zachlloydtweets/status/2138639222756041139"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2138639222756041139</id>
+    <published>2026-12-31T14:11:00.000Z</published>
+    <updated>2027-01-01T05:19:12-07:00</updated>
+    <author><name>@zachlloydtweets</name></author>
+    <category term="edition-2027-01-01"/>
+    <summary>• Let agents drive Figma, and keep Figma for collaboration: Most of Zach Lloyd&#x27;s team at Warp now edits Figma almost only through agents and rarely touches the hand-editing tools. They keep designing in Figma instead of going straight to code because its collaboration features (p2p sharing, comments, organization, access control, live shared previews) are still more awkward in source code. (Source: https://x.com/zachlloydtweets/status/2138639222756041139)</summary>
+  </entry>
   <entry>
     <title>Code quality › Review &amp; judgment: Spot-check random files for slop</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2138537400406331705"/>
@@ -705,42 +747,5 @@
     <summary>64-second walkthrough by @BHolmesDev (quoted by @zachlloydtweets) comparing Solo, Foreman + worker, and Multi-agent setups: consolidating triage, spec, implementation, security check, and review into one shared sandbox cut costs 75% while keeping a separate real-time foreman sandbox.
 • 0:17 Avoid the orchestration tax: share one context window for core coding stages: Evals showed that assigning separate agents and models to every stage (triage, spec, implementation, security check, review) doubled or tripled token spend (over $11 vs ~$4 on hard tasks) with little gain; consolidating core work and code review into a single context window and sandbox cut costs 75% while keeping code quality high.
 • 0:50 Keep multi-agent only for a real-time foreman and lightweight research: Separate a coordinating &quot;foreman&quot; agent into its own sandbox so status questions get answered in seconds without interrupting the background worker, and optionally delegate codebase research to a lightweight model in a separate context window (trading some latency for lower token cost and higher quality). (Source: https://x.com/zachlloydtweets/status/2135058470005006754)</summary>
-  </entry>
-  <entry>
-    <title>Software factories › Measurement &amp; improvement: Expanding coding agents to the product lifecycle needs value metrics beyond PRs shipped</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2135057727177228539"/>
-    <link rel="related" href="https://x.com/zachlloydtweets/status/2135057727177228539"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2135057727177228539</id>
-    <published>2026-12-21T17:00:04.000Z</published>
-    <updated>2026-12-22T05:10:40-07:00</updated>
-    <author><name>@zachlloydtweets</name></author>
-    <category term="edition-2026-12-22"/>
-    <summary>• Give autonomous product agents value metrics beyond &quot;PRs shipped&quot;: Expanding coding agents into suggesting, defining, and testing features from customer signals depends on reliable outcome metrics that measure whether shipped code actually solved customer problems, paired with human taste and user empathy rather than optimizing for PR count. (Source: https://x.com/zachlloydtweets/status/2135057727177228539)</summary>
-  </entry>
-  <entry>
-    <title>Software factories › Concepts &amp; adoption: An application in Lisp you grow by talking to it (Jiti)</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-url-ghuntley-lisp"/>
-    <link rel="related" href="https://ghuntley.com/lisp/"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-url-ghuntley-lisp</id>
-    <published>2026-12-21T15:31:12.000Z</published>
-    <updated>2026-12-22T05:10:40-07:00</updated>
-    <author><name>@GeoffreyHuntley</name></author>
-    <category term="edition-2026-12-22"/>
-    <summary>Essay and open-source Common Lisp kernel (ghuntley/jiti) showing how to grow a running application live through LLM conversation using separate develop_form and execute_form tools with persistent revisions and no compile/CI loop.
-• Grow the product inside the running product instead of only automating CI/CD: Treat a software factory as an embedded substrate where anyone on the team can extend a running application live through conversation, avoiding costly external compile-and-deploy loops.
-• Split `develop_form` and `execute_form` when letting an LLM extend a live runtime: In Jiti (github.com/ghuntley/jiti), separate agent tools into `develop_form` (add, redefine, or remove Lisp functions) and `execute_form` (call or compose existing functions) over a transactional evaluator; once accepted, functions execute natively without another LLM call and build a reusable vocabulary. (Source: https://ghuntley.com/lisp/)</summary>
-  </entry>
-  <entry>
-    <title>Grok Bot › Connectors &amp; apps: Robinhood connector on Grok Bot: research, routines, and trading from X</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2135034698304995699"/>
-    <link rel="related" href="https://x.com/Baconbrix/status/2135034698304995699"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2135034698304995699</id>
-    <published>2026-12-21T15:28:33.000Z</published>
-    <updated>2026-12-22T05:10:40-07:00</updated>
-    <author><name>@Baconbrix</name></author>
-    <category term="edition-2026-12-22"/>
-    <summary>41-second demo shared by @Baconbrix (quoting @RobinhoodApp) showing the Robinhood connector on Grok Bot: a TradeBot agent checks buying power, schedules a weekday 6:30 AM MST X news-scan routine, and places market buy orders directly in the Robinhood app.
-• 0:00 Connect Robinhood to Grok Bot and trade from X: The Robinhood connector is now on Grok Bot (rbnhd.co/GrokPlugin), letting you set up an agent to check buying power, research trends on X, place orders, and trade right from X by tagging @bot.
-• 0:06 Pair the Robinhood connector with a morning monitoring routine: Ask a Robinhood-connected Grok Bot agent to schedule a daily pre-market X scan routine (e.g., weekday mornings at 6:30 AM MST) that monitors news sentiment, rebalances positions, and posts a brief. (Source: https://x.com/Baconbrix/status/2135034698304995699)</summary>
   </entry>
 </feed>

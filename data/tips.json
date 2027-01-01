@@ -6,7 +6,7 @@
   "scope_short": "Grok Bot, Cursor, agent skills, prompting and AI coding workflows",
   "scope_about": "Grok Bot and other AI tools (coding agents, Cursor, Claude Code, Codex, agent skills, prompting and workflows)"
  },
- "last_run": "2026-12-31T05:07:13-07:00",
+ "last_run": "2027-01-01T05:19:12-07:00",
  "window": {
   "start": "2026-11-12",
   "end": "2026-11-19"
@@ -363,6 +363,14 @@
    "window": "2026-12-30T12:08:00Z/2026-12-31T12:05:00Z",
    "tips_added": 5,
    "sources_added": 5,
+   "source_summaries_updated": 0
+  },
+  {
+   "at": "2027-01-01T05:19:12-07:00",
+   "edition": "2027-01-01",
+   "window": "2026-12-31T12:05:00Z/2027-01-01T12:10:00Z",
+   "tips_added": 10,
+   "sources_added": 3,
    "source_summaries_updated": 0
   }
  ],
@@ -16800,6 +16808,207 @@
    ],
    "added_at": "2026-12-31T05:07:13-07:00",
    "edition": "2026-12-31"
+  },
+  {
+   "id": "x-2138921198729719829-0",
+   "topic": "Testing & verification",
+   "subcategory": "Property-based, fuzzing & formal",
+   "title": "Layer property tests on a spec to prevent drift",
+   "tip": "Matt Pocock found formal verification (TLA+, Quint) promising but full of pitfalls. The part he backs is a spec-driven development variant, with property testing layered on top to keep the spec and the code from drifting apart.",
+   "author": "mattpocockuk",
+   "source_url": "https://x.com/mattpocockuk/status/2138921198729719829",
+   "source_id": "x-2138921198729719829",
+   "source_type": "post",
+   "posted_at": "2027-01-01T08:52:00.000Z",
+   "date": "2027-01-01",
+   "tags": [
+    "formal verification",
+    "property testing",
+    "spec"
+   ],
+   "added_at": "2027-01-01T05:19:12-07:00",
+   "edition": "2027-01-01"
+  },
+  {
+   "id": "x-2138921198729719829-1",
+   "topic": "Agent skills & setup",
+   "subcategory": "Harnesses & tools",
+   "title": "cookout: a collaboration board for your agents",
+   "tip": "Matt Pocock built cookout (github.com/mattpocock/cookout), a collaboration board for agents running locally or remotely. It has run all of his agent sessions since late November.",
+   "author": "mattpocockuk",
+   "source_url": "https://x.com/mattpocockuk/status/2138921198729719829",
+   "source_id": "x-2138921198729719829",
+   "source_type": "post",
+   "posted_at": "2027-01-01T08:52:00.000Z",
+   "date": "2027-01-01",
+   "tags": [
+    "cookout",
+    "agents",
+    "board"
+   ],
+   "added_at": "2027-01-01T05:19:12-07:00",
+   "edition": "2027-01-01"
+  },
+  {
+   "id": "x-2138921198729719829-2",
+   "topic": "Code quality",
+   "subcategory": "Review & judgment",
+   "title": "Review decisions instead of blocking on code review",
+   "tip": "Matt Pocock is trialling decision reviews in place of all blocking code review: decisions, not code, become the unit of review (mattpocock/skills PR #1622). He likes it so far but says it needs tuning.",
+   "author": "mattpocockuk",
+   "source_url": "https://x.com/mattpocockuk/status/2138921198729719829",
+   "source_id": "x-2138921198729719829",
+   "source_type": "post",
+   "posted_at": "2027-01-01T08:52:00.000Z",
+   "date": "2027-01-01",
+   "tags": [
+    "review",
+    "decisions"
+   ],
+   "added_at": "2027-01-01T05:19:12-07:00",
+   "edition": "2027-01-01"
+  },
+  {
+   "id": "x-2138921198729719829-3",
+   "topic": "Agent skills & setup",
+   "subcategory": "Skill packs & updates",
+   "title": "/chief-of-staff is now /ea",
+   "tip": "Matt Pocock renamed his /chief-of-staff skill to /ea.",
+   "author": "mattpocockuk",
+   "source_url": "https://x.com/mattpocockuk/status/2138921198729719829",
+   "source_id": "x-2138921198729719829",
+   "source_type": "post",
+   "posted_at": "2027-01-01T08:52:00.000Z",
+   "date": "2027-01-01",
+   "tags": [
+    "skills",
+    "rename"
+   ],
+   "added_at": "2027-01-01T05:19:12-07:00",
+   "edition": "2027-01-01"
+  },
+  {
+   "id": "x-2138921198729719829-4",
+   "topic": "Workflows",
+   "subcategory": "Automation loops",
+   "title": "Have an agent curate a daily talk playlist instead of scrolling X",
+   "tip": "Matt Pocock stayed off X for a month. An agent running daily on cookout curated a YouTube playlist of talks for him, and he says he felt more up to date than when he checked X every day.",
+   "author": "mattpocockuk",
+   "source_url": "https://x.com/mattpocockuk/status/2138921198729719829",
+   "source_id": "x-2138921198729719829",
+   "source_type": "post",
+   "posted_at": "2027-01-01T08:52:00.000Z",
+   "date": "2027-01-01",
+   "tags": [
+    "curation",
+    "daily agent",
+    "news"
+   ],
+   "added_at": "2027-01-01T05:19:12-07:00",
+   "edition": "2027-01-01"
+  },
+  {
+   "id": "x-2138639222756041139-0",
+   "topic": "Workflows",
+   "subcategory": "Planning & process",
+   "title": "Let agents drive Figma, and keep Figma for collaboration",
+   "tip": "Most of Zach Lloyd's team at Warp now edits Figma almost only through agents and rarely touches the hand-editing tools. They keep designing in Figma instead of going straight to code because its collaboration features (p2p sharing, comments, organization, access control, live shared previews) are still more awkward in source code.",
+   "author": "zachlloydtweets",
+   "source_url": "https://x.com/zachlloydtweets/status/2138639222756041139",
+   "source_id": "x-2138639222756041139",
+   "source_type": "post",
+   "posted_at": "2026-12-31T14:11:00.000Z",
+   "date": "2026-12-31",
+   "tags": [
+    "figma",
+    "design",
+    "agents"
+   ],
+   "added_at": "2027-01-01T05:19:12-07:00",
+   "edition": "2027-01-01"
+  },
+  {
+   "id": "x-2138680056377401591-0",
+   "topic": "Software factories",
+   "subcategory": "Architecture & orchestration",
+   "title": "Give each worker its own runner",
+   "tip": "In Warp Factories every worker agent runs in its own cloud environment, so secret and MCP server access stay separated between agents. Runners can differ per worker: Warp's mobile team runs the foreman on Linux for chat and investigation and the task-worker on a macOS box for implementation and testing.",
+   "author": "BHolmesDev",
+   "source_url": "https://x.com/BHolmesDev/status/2138680056377401591",
+   "source_id": "x-2138680056377401591",
+   "source_type": "article",
+   "posted_at": "2026-12-31T16:53:54.000Z",
+   "date": "2026-12-31",
+   "tags": [
+    "runners",
+    "sandbox",
+    "workers"
+   ],
+   "credit": "Shared by @zachlloydtweets",
+   "added_at": "2027-01-01T05:19:12-07:00",
+   "edition": "2027-01-01"
+  },
+  {
+   "id": "x-2138680056377401591-1",
+   "topic": "Software factories",
+   "subcategory": "Architecture & orchestration",
+   "title": "Warp's default worker lineup",
+   "tip": "Warp's default factory uses a foreman that takes tasks and chats with the developer, a task-worker for triage through spec writing and implementation, a researcher on a lightweight model to save cost, and an auto-merge worker that judges a PR's risk in a separate context window and decides whether it needs human approval. They picked this lineup by running evals on different configurations.",
+   "author": "BHolmesDev",
+   "source_url": "https://x.com/BHolmesDev/status/2138680056377401591",
+   "source_id": "x-2138680056377401591",
+   "source_type": "article",
+   "posted_at": "2026-12-31T16:53:54.000Z",
+   "date": "2026-12-31",
+   "tags": [
+    "workers",
+    "delegation",
+    "auto-merge"
+   ],
+   "credit": "Shared by @zachlloydtweets",
+   "added_at": "2027-01-01T05:19:12-07:00",
+   "edition": "2027-01-01"
+  },
+  {
+   "id": "x-2138680056377401591-2",
+   "topic": "Software factories",
+   "subcategory": "Measurement & improvement",
+   "title": "Score a sample of runs and watch for wasted tool calls",
+   "tip": "A scorer is an eval agent that grades finished conversations (transcript plus code) using labels scored 0 to 1, a passingScore cutoff, and a samplingRate (100 scores every run, lower values score a random sample). An efficiency scorer can flag tool calls spent learning the environment (add a skill) or installing missing dependencies (fix the runner config). With self-improvement on, an agent reviews the failed runs on a schedule, such as every 24 hours, and proposes fixes as PRs.",
+   "author": "BHolmesDev",
+   "source_url": "https://x.com/BHolmesDev/status/2138680056377401591",
+   "source_id": "x-2138680056377401591",
+   "source_type": "article",
+   "posted_at": "2026-12-31T16:53:54.000Z",
+   "date": "2026-12-31",
+   "tags": [
+    "scorers",
+    "evals",
+    "self-improvement"
+   ],
+   "credit": "Shared by @zachlloydtweets",
+   "added_at": "2027-01-01T05:19:12-07:00",
+   "edition": "2027-01-01"
+  },
+  {
+   "id": "x-2138680056377401591-3",
+   "topic": "Software factories",
+   "subcategory": "Concepts & adoption",
+   "title": "Split factories by product surface",
+   "tip": "Warp runs separate factories per product surface: Engineering (the Warp Factories codebase), Marketing (sites and learning resources), Data Science (analytics pipelines) and DevEx (task board and community automations).",
+   "author": "BHolmesDev",
+   "source_url": "https://x.com/BHolmesDev/status/2138680056377401591",
+   "source_id": "x-2138680056377401591",
+   "source_type": "article",
+   "posted_at": "2026-12-31T16:53:54.000Z",
+   "date": "2026-12-31",
+   "tags": [
+    "factories",
+    "teams"
+   ],
+   "credit": "Shared by @zachlloydtweets",
+   "added_at": "2027-01-01T05:19:12-07:00",
+   "edition": "2027-01-01"
   }
  ],
  "sources": [
@@ -21501,6 +21710,39 @@
    "date": "2026-12-30",
    "added_at": "2026-12-31T05:07:13-07:00",
    "edition": "2026-12-31"
+  },
+  {
+   "id": "x-2138921198729719829",
+   "type": "post",
+   "title": "7 things I messed about with on pat leave",
+   "author": "mattpocockuk",
+   "url": "https://x.com/mattpocockuk/status/2138921198729719829",
+   "date": "2027-01-01",
+   "summary": "Matt Pocock's notes from a month off: spec-driven development with property tests, his cookout agent board, decision reviews, a renamed skill, and an agent-curated talk playlist.",
+   "added_at": "2027-01-01T05:19:12-07:00",
+   "edition": "2027-01-01"
+  },
+  {
+   "id": "x-2138680056377401591",
+   "type": "article",
+   "title": "Open Factory Spec: The open format for defining software factories as code",
+   "author": "BHolmesDev",
+   "url": "https://x.com/BHolmesDev/status/2138680056377401591",
+   "posted_in": "https://x.com/zachlloydtweets/status/2138680696478843081",
+   "date": "2026-12-31",
+   "summary": "Ben Holmes (Warp) walks through the Open Factory Spec: factory.yaml and blueprints, workers, automations, webhooks, runners, skills, scorers with self-improvement, and benchmarks. Zach Lloyd called it a great reference for teams starting to build systems of agents.",
+   "added_at": "2027-01-01T05:19:12-07:00",
+   "edition": "2027-01-01"
+  },
+  {
+   "id": "x-2138639222756041139",
+   "type": "post",
+   "title": null,
+   "author": "zachlloydtweets",
+   "url": "https://x.com/zachlloydtweets/status/2138639222756041139",
+   "date": "2026-12-31",
+   "added_at": "2027-01-01T05:19:12-07:00",
+   "edition": "2027-01-01"
   }
  ],
  "schema_version": 2
