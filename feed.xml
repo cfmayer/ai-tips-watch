@@ -5,8 +5,32 @@
   <link rel="self" type="application/atom+xml" href="https://cfmayer.github.io/ai-tips-watch/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/"/>
   <id>https://cfmayer.github.io/ai-tips-watch/</id>
-  <updated>2027-01-01T05:19:12-07:00</updated>
+  <updated>2027-01-02T05:12:16-07:00</updated>
   <author><name>Grok Bot Tips Watch</name></author>
+  <entry>
+    <title>Models &amp; evaluation › Model picks: Route reasoning effort by task, and have the coordinator do it</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2139152560208703686"/>
+    <link rel="related" href="https://x.com/poteto/status/2139152560208703686"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2139152560208703686</id>
+    <published>2027-01-02T00:11:28.000Z</published>
+    <updated>2027-01-02T05:12:16-07:00</updated>
+    <author><name>@poteto</name></author>
+    <category term="edition-2027-01-02"/>
+    <summary>• Route reasoning effort by task, and have the coordinator do it: poteto defaults to medium effort, uses high only for hard tasks, and max when he needs the extra power (for example photorealistic 3D work). In Grok Build Projects, tell your coordinator to follow the same routing when it dispatches agents. (Source: https://x.com/poteto/status/2139152560208703686)</summary>
+  </entry>
+  <entry>
+    <title>Prompting › Prompt templates: Favorite Grok 5 perf prompts</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2139142978375463208"/>
+    <link rel="related" href="https://x.com/poteto/status/2139142978375463208"/>
+    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2139142978375463208</id>
+    <published>2027-01-01T23:33:24.000Z</published>
+    <updated>2027-01-02T05:12:16-07:00</updated>
+    <author><name>@poteto</name></author>
+    <category term="edition-2027-01-02"/>
+    <summary>Two prompts poteto uses with Grok 5 for performance work: fix root causes instead of adding workarounds, and push hot paths toward measured hardware limits.
+• Perf prompt: do the hard, right thing: poteto&#x27;s prompt: &quot;Do the hard, right thing. Reject workarounds, embrace the pain, and fix root causes. Caching, timeouts, limits, caps are a crutch until the code is fast.&quot;
+• Perf prompt: push to the limits of physics: poteto&#x27;s second prompt: &quot;Push to the limits of physics. On hot paths and scale, never accept the first working result. Compute hardware limits in bandwidth, cycles, cores, or frame time, iterate hard until near them, and keep only measured gains. Leave cold bugfixes simple.&quot; (Source: https://x.com/poteto/status/2139142978375463208)</summary>
+  </entry>
   <entry>
     <title>Testing &amp; verification › Property-based, fuzzing &amp; formal: 7 things I messed about with on pat leave</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2138921198729719829"/>
@@ -722,30 +746,5 @@
     <author><name>@Baconbrix</name></author>
     <category term="edition-2026-12-22"/>
     <summary>• Use Grok Build&#x27;s new Mac support to build Expo apps: With macOS support in @build, you can build and port Expo apps on Mac cloud agents (example repo: github.com/EvanBacon/geist-mono-highlight-expo). (Source: https://x.com/Baconbrix/status/2135091745444741307)</summary>
-  </entry>
-  <entry>
-    <title>Workflows › Planning &amp; process: When to use AI instead of your brain</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2135072814604435579"/>
-    <link rel="related" href="https://x.com/dexhorthy/status/2135072814604435579"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2135072814604435579</id>
-    <published>2026-12-21T18:00:01.000Z</published>
-    <updated>2026-12-22T05:10:40-07:00</updated>
-    <author><name>@dexhorthy</name></author>
-    <category term="edition-2026-12-22"/>
-    <summary>61-second clip with @vaibcode arguing that taste, bigger ambition, and saving human brainpower for iteration loops—rather than upfront manual crafting—separates expert AI users from generic output.
-• 0:42 Apply your brain during iteration loops, not upfront manual crafting: Because everyone has the same models, generic prompts produce the same generic output; let the model spin up initial ideas and drafts first, then apply your taste, judgment, and bigger ambition during the iteration and refinement loops instead of burning effort crafting everything upfront. (Source: https://x.com/dexhorthy/status/2135072814604435579)</summary>
-  </entry>
-  <entry>
-    <title>Workflows › Delegation &amp; agent teams: The Orchestration Tax: cutting agent costs 75% with evals and a single context window</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/ai-tips-watch/#s-x-2135058470005006754"/>
-    <link rel="related" href="https://x.com/zachlloydtweets/status/2135058470005006754"/>
-    <id>https://cfmayer.github.io/ai-tips-watch/#s-x-2135058470005006754</id>
-    <published>2026-12-21T17:03:01.000Z</published>
-    <updated>2026-12-22T05:10:40-07:00</updated>
-    <author><name>@zachlloydtweets</name></author>
-    <category term="edition-2026-12-22"/>
-    <summary>64-second walkthrough by @BHolmesDev (quoted by @zachlloydtweets) comparing Solo, Foreman + worker, and Multi-agent setups: consolidating triage, spec, implementation, security check, and review into one shared sandbox cut costs 75% while keeping a separate real-time foreman sandbox.
-• 0:17 Avoid the orchestration tax: share one context window for core coding stages: Evals showed that assigning separate agents and models to every stage (triage, spec, implementation, security check, review) doubled or tripled token spend (over $11 vs ~$4 on hard tasks) with little gain; consolidating core work and code review into a single context window and sandbox cut costs 75% while keeping code quality high.
-• 0:50 Keep multi-agent only for a real-time foreman and lightweight research: Separate a coordinating &quot;foreman&quot; agent into its own sandbox so status questions get answered in seconds without interrupting the background worker, and optionally delegate codebase research to a lightweight model in a separate context window (trading some latency for lower token cost and higher quality). (Source: https://x.com/zachlloydtweets/status/2135058470005006754)</summary>
   </entry>
 </feed>

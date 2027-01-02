@@ -6,7 +6,7 @@
   "scope_short": "Grok Bot, Cursor, agent skills, prompting and AI coding workflows",
   "scope_about": "Grok Bot and other AI tools (coding agents, Cursor, Claude Code, Codex, agent skills, prompting and workflows)"
  },
- "last_run": "2027-01-01T05:19:12-07:00",
+ "last_run": "2027-01-02T05:12:16-07:00",
  "window": {
   "start": "2026-11-12",
   "end": "2026-11-19"
@@ -371,6 +371,14 @@
    "window": "2026-12-31T12:05:00Z/2027-01-01T12:10:00Z",
    "tips_added": 10,
    "sources_added": 3,
+   "source_summaries_updated": 0
+  },
+  {
+   "at": "2027-01-02T05:12:16-07:00",
+   "edition": "2027-01-02",
+   "window": "2027-01-01T12:10Z/2027-01-02T12:07Z",
+   "tips_added": 3,
+   "sources_added": 2,
    "source_summaries_updated": 0
   }
  ],
@@ -17009,6 +17017,70 @@
    "credit": "Shared by @zachlloydtweets",
    "added_at": "2027-01-01T05:19:12-07:00",
    "edition": "2027-01-01"
+  },
+  {
+   "id": "x-2139142978375463208-0",
+   "topic": "Prompting",
+   "subcategory": "Prompt templates",
+   "title": "Perf prompt: do the hard, right thing",
+   "tip": "poteto's prompt: \"Do the hard, right thing. Reject workarounds, embrace the pain, and fix root causes. Caching, timeouts, limits, caps are a crutch until the code is fast.\"",
+   "author": "poteto",
+   "source_url": "https://x.com/poteto/status/2139142978375463208",
+   "source_id": "x-2139142978375463208",
+   "source_type": "post",
+   "posted_at": "2027-01-01T23:33:24.000Z",
+   "date": "2027-01-01",
+   "tags": [
+    "performance",
+    "prompt",
+    "root cause",
+    "Grok 5"
+   ],
+   "added_at": "2027-01-02T05:12:16-07:00",
+   "edition": "2027-01-02"
+  },
+  {
+   "id": "x-2139142978375463208-1",
+   "topic": "Prompting",
+   "subcategory": "Prompt templates",
+   "title": "Perf prompt: push to the limits of physics",
+   "tip": "poteto's second prompt: \"Push to the limits of physics. On hot paths and scale, never accept the first working result. Compute hardware limits in bandwidth, cycles, cores, or frame time, iterate hard until near them, and keep only measured gains. Leave cold bugfixes simple.\"",
+   "author": "poteto",
+   "source_url": "https://x.com/poteto/status/2139142978375463208",
+   "source_id": "x-2139142978375463208",
+   "source_type": "post",
+   "posted_at": "2027-01-01T23:33:24.000Z",
+   "date": "2027-01-01",
+   "tags": [
+    "performance",
+    "prompt",
+    "benchmarking",
+    "Grok 5"
+   ],
+   "added_at": "2027-01-02T05:12:16-07:00",
+   "edition": "2027-01-02"
+  },
+  {
+   "id": "x-2139152560208703686",
+   "topic": "Models & evaluation",
+   "subcategory": "Model picks",
+   "title": "Route reasoning effort by task, and have the coordinator do it",
+   "tip": "poteto defaults to medium effort, uses high only for hard tasks, and max when he needs the extra power (for example photorealistic 3D work). In Grok Build Projects, tell your coordinator to follow the same routing when it dispatches agents.",
+   "author": "poteto",
+   "source_url": "https://x.com/poteto/status/2139152560208703686",
+   "source_type": "post",
+   "posted_at": "2027-01-02T00:11:28.000Z",
+   "date": "2027-01-02",
+   "tags": [
+    "effort",
+    "reasoning",
+    "Grok Build",
+    "Projects",
+    "coordinator"
+   ],
+   "added_at": "2027-01-02T05:12:16-07:00",
+   "edition": "2027-01-02",
+   "source_id": "x-2139152560208703686"
   }
  ],
  "sources": [
@@ -21743,6 +21815,27 @@
    "date": "2026-12-31",
    "added_at": "2027-01-01T05:19:12-07:00",
    "edition": "2027-01-01"
+  },
+  {
+   "id": "x-2139142978375463208",
+   "type": "post",
+   "title": "Favorite Grok 5 perf prompts",
+   "author": "poteto",
+   "url": "https://x.com/poteto/status/2139142978375463208",
+   "date": "2027-01-01",
+   "summary": "Two prompts poteto uses with Grok 5 for performance work: fix root causes instead of adding workarounds, and push hot paths toward measured hardware limits.",
+   "added_at": "2027-01-02T05:12:16-07:00",
+   "edition": "2027-01-02"
+  },
+  {
+   "id": "x-2139152560208703686",
+   "type": "post",
+   "title": null,
+   "author": "poteto",
+   "url": "https://x.com/poteto/status/2139152560208703686",
+   "date": "2027-01-02",
+   "added_at": "2027-01-02T05:12:16-07:00",
+   "edition": "2027-01-02"
   }
  ],
  "schema_version": 2
